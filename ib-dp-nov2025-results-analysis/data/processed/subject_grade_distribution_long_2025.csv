@@ -1,0 +1,833 @@
+label,group,level,students,grade,pct,est_count
+Chinese A: Lang & Lit HL,Language & Literature,HL,36,N,0.0,0.0
+Chinese A: Lang & Lit SL,Language & Literature,SL,169,N,0.6,1.0
+Chinese A: Literature HL,Language & Literature,HL,10,N,0.0,0.0
+Chinese A: Literature SL,Language & Literature,SL,49,N,0.0,0.0
+English A: Lang & Lit HL,Language & Literature,HL,3366,N,1.4,47.0
+English A: Lang & Lit SL,Language & Literature,SL,2730,N,1.8,49.0
+English A: Literature HL,Language & Literature,HL,874,N,1.5,13.0
+English A: Literature SL,Language & Literature,SL,513,N,1.8,9.0
+French A: Lang & Lit HL,Language & Literature,HL,43,N,11.6,5.0
+French A: Lang & Lit SL,Language & Literature,SL,74,N,2.7,2.0
+French A: Literature SL,Language & Literature,SL,19,N,5.3,1.0
+German A: Lang & Lit HL,Language & Literature,HL,26,N,7.7,2.0
+German A: Lang & Lit SL,Language & Literature,SL,14,N,14.3,2.0
+German A: Literature SL,Language & Literature,SL,17,N,0.0,0.0
+Indonesian A: Literature SL,Language & Literature,SL,10,N,0.0,0.0
+Japanese A: Lang & Lit HL,Language & Literature,HL,169,N,3.0,5.0
+Japanese A: Lang & Lit SL,Language & Literature,SL,148,N,0.0,0.0
+Japanese A: Literature HL,Language & Literature,HL,165,N,0.0,0.0
+Japanese A: Literature SL,Language & Literature,SL,117,N,0.9,1.0
+Korean A: Lang & Lit HL,Language & Literature,HL,115,N,0.0,0.0
+Korean A: Lang & Lit SL,Language & Literature,SL,35,N,0.0,0.0
+Korean A: Literature HL,Language & Literature,HL,24,N,4.2,1.0
+Korean A: Literature SL,Language & Literature,SL,52,N,0.0,0.0
+Portuguese A: Lang & Lit HL,Language & Literature,HL,116,N,2.6,3.0
+Portuguese A: Lang & Lit SL,Language & Literature,SL,79,N,1.3,1.0
+Portuguese A: Literature HL,Language & Literature,HL,38,N,2.6,1.0
+Portuguese A: Literature SL,Language & Literature,SL,10,N,0.0,0.0
+Spanish A: Lang & Lit HL,Language & Literature,HL,5535,N,0.4,22.0
+Spanish A: Lang & Lit SL,Language & Literature,SL,261,N,0.8,2.0
+Spanish A: Literature HL,Language & Literature,HL,2686,N,1.0,27.0
+Spanish A: Literature SL,Language & Literature,SL,368,N,2.2,8.0
+Turkish A: Literature HL,Language & Literature,HL,241,N,3.3,8.0
+Turkish A: Literature SL,Language & Literature,SL,398,N,3.0,12.0
+Latin HL,Language Acquisition,HL,16,N,0.0,0.0
+Latin SL,Language Acquisition,SL,65,N,0.0,0.0
+English ab initio SL,Language Acquisition,SL,122,N,1.6,2.0
+French ab initio SL,Language Acquisition,SL,759,N,2.0,15.0
+Indonesian ab initio SL,Language Acquisition,SL,151,N,0.0,0.0
+Japanese ab initio SL,Language Acquisition,SL,75,N,0.0,0.0
+Mandarin ab initio SL,Language Acquisition,SL,171,N,0.6,1.0
+Spanish ab initio SL,Language Acquisition,SL,1177,N,1.3,15.0
+Chinese B HL,Language Acquisition,HL,161,N,0.6,1.0
+Chinese B SL,Language Acquisition,SL,1457,N,0.8,12.0
+English B HL,Language Acquisition,HL,8820,N,0.9,79.0
+English B SL,Language Acquisition,SL,1183,N,0.6,7.0
+French B HL,Language Acquisition,HL,223,N,1.3,3.0
+French B SL,Language Acquisition,SL,829,N,0.8,7.0
+German B HL,Language Acquisition,HL,604,N,2.0,12.0
+German B SL,Language Acquisition,SL,194,N,1.0,2.0
+Indonesian B SL,Language Acquisition,SL,23,N,4.3,1.0
+Japanese B HL,Language Acquisition,HL,55,N,0.0,0.0
+Japanese B SL,Language Acquisition,SL,198,N,0.5,1.0
+Malay B SL,Language Acquisition,SL,96,N,0.0,0.0
+Spanish B HL,Language Acquisition,HL,78,N,2.6,2.0
+Spanish B SL,Language Acquisition,SL,193,N,2.1,4.0
+Tamil B SL,Language Acquisition,SL,146,N,0.7,1.0
+Brazilian Social Studies SL,Individuals & Societies,SL,82,N,3.7,3.0
+Business Management HL,Individuals & Societies,HL,3609,N,1.6,58.0
+Business Management SL,Individuals & Societies,SL,2661,N,1.1,29.0
+Digital Society HL,Individuals & Societies,HL,891,N,0.8,7.0
+Digital Society SL,Individuals & Societies,SL,952,N,0.7,7.0
+Economics HL,Individuals & Societies,HL,2266,N,2.3,52.0
+Economics SL,Individuals & Societies,SL,1151,N,2.2,25.0
+Geography HL,Individuals & Societies,HL,657,N,1.7,11.0
+Geography SL,Individuals & Societies,SL,382,N,1.6,6.0
+Global Politics HL,Individuals & Societies,HL,655,N,1.2,8.0
+Global Politics SL,Individuals & Societies,SL,609,N,1.8,11.0
+History HL,Individuals & Societies,HL,4997,N,0.9,45.0
+History SL,Individuals & Societies,SL,1826,N,1.5,27.0
+Philosophy HL,Individuals & Societies,HL,180,N,1.1,2.0
+Philosophy SL,Individuals & Societies,SL,139,N,3.6,5.0
+Psychology HL,Individuals & Societies,HL,1304,N,1.8,23.0
+Psychology SL,Individuals & Societies,SL,495,N,1.8,9.0
+Social & Cultural Anthropology HL,Individuals & Societies,HL,62,N,1.6,1.0
+Social & Cultural Anthropology SL,Individuals & Societies,SL,51,N,2.0,1.0
+Biology HL,Sciences,HL,3355,N,2.5,84.0
+Biology SL,Sciences,SL,5123,N,1.2,61.0
+Chemistry HL,Sciences,HL,2907,N,2.1,61.0
+Chemistry SL,Sciences,SL,3099,N,1.4,43.0
+Computer Science HL,Sciences,HL,369,N,6.5,24.0
+Computer Science SL,Sciences,SL,350,N,2.3,8.0
+Design Technology HL,Sciences,HL,183,N,2.2,4.0
+Design Technology SL,Sciences,SL,221,N,2.7,6.0
+Physics HL,Sciences,HL,2354,N,3.2,75.0
+Physics SL,Sciences,SL,2327,N,1.2,28.0
+"Sports, Exercise & Health Science HL",Sciences,HL,500,N,0.6,3.0
+"Sports, Exercise & Health Science SL",Sciences,SL,713,N,1.1,8.0
+Maths: Analysis & Approaches HL,Mathematics,HL,3389,N,2.8,95.0
+Maths: Analysis & Approaches SL,Mathematics,SL,7900,N,1.3,103.0
+Maths: Applications & Interpretation HL,Mathematics,HL,642,N,3.1,20.0
+Maths: Applications & Interpretation SL,Mathematics,SL,5400,N,1.9,103.0
+Dance HL,The Arts,HL,81,N,1.2,1.0
+Dance SL,The Arts,SL,105,N,11.4,12.0
+Film HL,The Arts,HL,227,N,0.9,2.0
+Film SL,The Arts,SL,91,N,3.3,3.0
+Literary Arts SL,The Arts,SL,15,N,6.7,1.0
+Music HL,The Arts,HL,261,N,1.1,3.0
+Music SL,The Arts,SL,149,N,2.0,3.0
+Theatre HL,The Arts,HL,260,N,1.2,3.0
+Theatre SL,The Arts,SL,273,N,0.7,2.0
+Visual Arts HL,The Arts,HL,885,N,1.0,9.0
+Visual Arts SL,The Arts,SL,1366,N,1.2,16.0
+Environmental Systems & Societies SL,Interdisciplinary,SL,2514,N,1.8,45.0
+Literature & Performance SL,Interdisciplinary,SL,28,N,0.0,0.0
+Chinese A: Lang & Lit HL,Language & Literature,HL,36,1,0.0,0.0
+Chinese A: Lang & Lit SL,Language & Literature,SL,169,1,0.0,0.0
+Chinese A: Literature HL,Language & Literature,HL,10,1,0.0,0.0
+Chinese A: Literature SL,Language & Literature,SL,49,1,0.0,0.0
+English A: Lang & Lit HL,Language & Literature,HL,3366,1,0.0,0.0
+English A: Lang & Lit SL,Language & Literature,SL,2730,1,0.0,0.0
+English A: Literature HL,Language & Literature,HL,874,1,0.0,0.0
+English A: Literature SL,Language & Literature,SL,513,1,0.0,0.0
+French A: Lang & Lit HL,Language & Literature,HL,43,1,0.0,0.0
+French A: Lang & Lit SL,Language & Literature,SL,74,1,0.0,0.0
+French A: Literature SL,Language & Literature,SL,19,1,0.0,0.0
+German A: Lang & Lit HL,Language & Literature,HL,26,1,0.0,0.0
+German A: Lang & Lit SL,Language & Literature,SL,14,1,0.0,0.0
+German A: Literature SL,Language & Literature,SL,17,1,0.0,0.0
+Indonesian A: Literature SL,Language & Literature,SL,10,1,0.0,0.0
+Japanese A: Lang & Lit HL,Language & Literature,HL,169,1,0.0,0.0
+Japanese A: Lang & Lit SL,Language & Literature,SL,148,1,0.0,0.0
+Japanese A: Literature HL,Language & Literature,HL,165,1,0.0,0.0
+Japanese A: Literature SL,Language & Literature,SL,117,1,0.0,0.0
+Korean A: Lang & Lit HL,Language & Literature,HL,115,1,0.0,0.0
+Korean A: Lang & Lit SL,Language & Literature,SL,35,1,0.0,0.0
+Korean A: Literature HL,Language & Literature,HL,24,1,0.0,0.0
+Korean A: Literature SL,Language & Literature,SL,52,1,0.0,0.0
+Portuguese A: Lang & Lit HL,Language & Literature,HL,116,1,0.0,0.0
+Portuguese A: Lang & Lit SL,Language & Literature,SL,79,1,0.0,0.0
+Portuguese A: Literature HL,Language & Literature,HL,38,1,0.0,0.0
+Portuguese A: Literature SL,Language & Literature,SL,10,1,0.0,0.0
+Spanish A: Lang & Lit HL,Language & Literature,HL,5535,1,0.0,0.0
+Spanish A: Lang & Lit SL,Language & Literature,SL,261,1,0.0,0.0
+Spanish A: Literature HL,Language & Literature,HL,2686,1,0.0,0.0
+Spanish A: Literature SL,Language & Literature,SL,368,1,0.0,0.0
+Turkish A: Literature HL,Language & Literature,HL,241,1,0.0,0.0
+Turkish A: Literature SL,Language & Literature,SL,398,1,0.0,0.0
+Latin HL,Language Acquisition,HL,16,1,0.0,0.0
+Latin SL,Language Acquisition,SL,65,1,0.0,0.0
+English ab initio SL,Language Acquisition,SL,122,1,0.0,0.0
+French ab initio SL,Language Acquisition,SL,759,1,0.0,0.0
+Indonesian ab initio SL,Language Acquisition,SL,151,1,0.0,0.0
+Japanese ab initio SL,Language Acquisition,SL,75,1,0.0,0.0
+Mandarin ab initio SL,Language Acquisition,SL,171,1,0.0,0.0
+Spanish ab initio SL,Language Acquisition,SL,1177,1,0.0,0.0
+Chinese B HL,Language Acquisition,HL,161,1,0.0,0.0
+Chinese B SL,Language Acquisition,SL,1457,1,0.0,0.0
+English B HL,Language Acquisition,HL,8820,1,0.0,0.0
+English B SL,Language Acquisition,SL,1183,1,0.0,0.0
+French B HL,Language Acquisition,HL,223,1,0.0,0.0
+French B SL,Language Acquisition,SL,829,1,0.0,0.0
+German B HL,Language Acquisition,HL,604,1,0.0,0.0
+German B SL,Language Acquisition,SL,194,1,0.0,0.0
+Indonesian B SL,Language Acquisition,SL,23,1,0.0,0.0
+Japanese B HL,Language Acquisition,HL,55,1,0.0,0.0
+Japanese B SL,Language Acquisition,SL,198,1,0.0,0.0
+Malay B SL,Language Acquisition,SL,96,1,0.0,0.0
+Spanish B HL,Language Acquisition,HL,78,1,0.0,0.0
+Spanish B SL,Language Acquisition,SL,193,1,0.0,0.0
+Tamil B SL,Language Acquisition,SL,146,1,0.0,0.0
+Brazilian Social Studies SL,Individuals & Societies,SL,82,1,0.0,0.0
+Business Management HL,Individuals & Societies,HL,3609,1,0.1,4.0
+Business Management SL,Individuals & Societies,SL,2661,1,0.1,3.0
+Digital Society HL,Individuals & Societies,HL,891,1,0.4,4.0
+Digital Society SL,Individuals & Societies,SL,952,1,0.0,0.0
+Economics HL,Individuals & Societies,HL,2266,1,0.1,2.0
+Economics SL,Individuals & Societies,SL,1151,1,0.6,7.0
+Geography HL,Individuals & Societies,HL,657,1,0.0,0.0
+Geography SL,Individuals & Societies,SL,382,1,0.0,0.0
+Global Politics HL,Individuals & Societies,HL,655,1,0.0,0.0
+Global Politics SL,Individuals & Societies,SL,609,1,0.0,0.0
+History HL,Individuals & Societies,HL,4997,1,0.1,5.0
+History SL,Individuals & Societies,SL,1826,1,0.4,7.0
+Philosophy HL,Individuals & Societies,HL,180,1,0.0,0.0
+Philosophy SL,Individuals & Societies,SL,139,1,0.0,0.0
+Psychology HL,Individuals & Societies,HL,1304,1,0.1,1.0
+Psychology SL,Individuals & Societies,SL,495,1,0.2,1.0
+Social & Cultural Anthropology HL,Individuals & Societies,HL,62,1,0.0,0.0
+Social & Cultural Anthropology SL,Individuals & Societies,SL,51,1,0.0,0.0
+Biology HL,Sciences,HL,3355,1,1.0,34.0
+Biology SL,Sciences,SL,5123,1,1.0,51.0
+Chemistry HL,Sciences,HL,2907,1,0.4,12.0
+Chemistry SL,Sciences,SL,3099,1,2.5,77.0
+Computer Science HL,Sciences,HL,369,1,1.1,4.0
+Computer Science SL,Sciences,SL,350,1,0.3,1.0
+Design Technology HL,Sciences,HL,183,1,0.0,0.0
+Design Technology SL,Sciences,SL,221,1,0.0,0.0
+Physics HL,Sciences,HL,2354,1,0.3,7.0
+Physics SL,Sciences,SL,2327,1,0.8,19.0
+"Sports, Exercise & Health Science HL",Sciences,HL,500,1,0.0,0.0
+"Sports, Exercise & Health Science SL",Sciences,SL,713,1,0.1,1.0
+Maths: Analysis & Approaches HL,Mathematics,HL,3389,1,0.8,27.0
+Maths: Analysis & Approaches SL,Mathematics,SL,7900,1,2.3,182.0
+Maths: Applications & Interpretation HL,Mathematics,HL,642,1,0.8,5.0
+Maths: Applications & Interpretation SL,Mathematics,SL,5400,1,3.3,178.0
+Dance HL,The Arts,HL,81,1,0.0,0.0
+Dance SL,The Arts,SL,105,1,1.0,1.0
+Film HL,The Arts,HL,227,1,0.0,0.0
+Film SL,The Arts,SL,91,1,0.0,0.0
+Literary Arts SL,The Arts,SL,15,1,0.0,0.0
+Music HL,The Arts,HL,261,1,0.0,0.0
+Music SL,The Arts,SL,149,1,0.0,0.0
+Theatre HL,The Arts,HL,260,1,0.0,0.0
+Theatre SL,The Arts,SL,273,1,0.0,0.0
+Visual Arts HL,The Arts,HL,885,1,0.0,0.0
+Visual Arts SL,The Arts,SL,1366,1,0.0,0.0
+Environmental Systems & Societies SL,Interdisciplinary,SL,2514,1,0.5,13.0
+Literature & Performance SL,Interdisciplinary,SL,28,1,0.0,0.0
+Chinese A: Lang & Lit HL,Language & Literature,HL,36,2,0.0,0.0
+Chinese A: Lang & Lit SL,Language & Literature,SL,169,2,0.0,0.0
+Chinese A: Literature HL,Language & Literature,HL,10,2,0.0,0.0
+Chinese A: Literature SL,Language & Literature,SL,49,2,0.0,0.0
+English A: Lang & Lit HL,Language & Literature,HL,3366,2,0.2,7.0
+English A: Lang & Lit SL,Language & Literature,SL,2730,2,0.1,3.0
+English A: Literature HL,Language & Literature,HL,874,2,0.0,0.0
+English A: Literature SL,Language & Literature,SL,513,2,0.0,0.0
+French A: Lang & Lit HL,Language & Literature,HL,43,2,0.0,0.0
+French A: Lang & Lit SL,Language & Literature,SL,74,2,0.0,0.0
+French A: Literature SL,Language & Literature,SL,19,2,0.0,0.0
+German A: Lang & Lit HL,Language & Literature,HL,26,2,0.0,0.0
+German A: Lang & Lit SL,Language & Literature,SL,14,2,0.0,0.0
+German A: Literature SL,Language & Literature,SL,17,2,0.0,0.0
+Indonesian A: Literature SL,Language & Literature,SL,10,2,0.0,0.0
+Japanese A: Lang & Lit HL,Language & Literature,HL,169,2,0.0,0.0
+Japanese A: Lang & Lit SL,Language & Literature,SL,148,2,0.0,0.0
+Japanese A: Literature HL,Language & Literature,HL,165,2,0.0,0.0
+Japanese A: Literature SL,Language & Literature,SL,117,2,0.9,1.0
+Korean A: Lang & Lit HL,Language & Literature,HL,115,2,0.0,0.0
+Korean A: Lang & Lit SL,Language & Literature,SL,35,2,2.9,1.0
+Korean A: Literature HL,Language & Literature,HL,24,2,0.0,0.0
+Korean A: Literature SL,Language & Literature,SL,52,2,0.0,0.0
+Portuguese A: Lang & Lit HL,Language & Literature,HL,116,2,0.0,0.0
+Portuguese A: Lang & Lit SL,Language & Literature,SL,79,2,0.0,0.0
+Portuguese A: Literature HL,Language & Literature,HL,38,2,0.0,0.0
+Portuguese A: Literature SL,Language & Literature,SL,10,2,0.0,0.0
+Spanish A: Lang & Lit HL,Language & Literature,HL,5535,2,0.4,22.0
+Spanish A: Lang & Lit SL,Language & Literature,SL,261,2,0.0,0.0
+Spanish A: Literature HL,Language & Literature,HL,2686,2,0.2,5.0
+Spanish A: Literature SL,Language & Literature,SL,368,2,2.4,9.0
+Turkish A: Literature HL,Language & Literature,HL,241,2,0.4,1.0
+Turkish A: Literature SL,Language & Literature,SL,398,2,0.8,3.0
+Latin HL,Language Acquisition,HL,16,2,0.0,0.0
+Latin SL,Language Acquisition,SL,65,2,0.0,0.0
+English ab initio SL,Language Acquisition,SL,122,2,3.3,4.0
+French ab initio SL,Language Acquisition,SL,759,2,1.4,11.0
+Indonesian ab initio SL,Language Acquisition,SL,151,2,2.0,3.0
+Japanese ab initio SL,Language Acquisition,SL,75,2,0.0,0.0
+Mandarin ab initio SL,Language Acquisition,SL,171,2,0.0,0.0
+Spanish ab initio SL,Language Acquisition,SL,1177,2,0.3,4.0
+Chinese B HL,Language Acquisition,HL,161,2,0.0,0.0
+Chinese B SL,Language Acquisition,SL,1457,2,0.0,0.0
+English B HL,Language Acquisition,HL,8820,2,0.7,62.0
+English B SL,Language Acquisition,SL,1183,2,0.6,7.0
+French B HL,Language Acquisition,HL,223,2,1.8,4.0
+French B SL,Language Acquisition,SL,829,2,0.1,1.0
+German B HL,Language Acquisition,HL,604,2,0.3,2.0
+German B SL,Language Acquisition,SL,194,2,0.0,0.0
+Indonesian B SL,Language Acquisition,SL,23,2,0.0,0.0
+Japanese B HL,Language Acquisition,HL,55,2,1.8,1.0
+Japanese B SL,Language Acquisition,SL,198,2,0.0,0.0
+Malay B SL,Language Acquisition,SL,96,2,0.0,0.0
+Spanish B HL,Language Acquisition,HL,78,2,0.0,0.0
+Spanish B SL,Language Acquisition,SL,193,2,0.5,1.0
+Tamil B SL,Language Acquisition,SL,146,2,0.7,1.0
+Brazilian Social Studies SL,Individuals & Societies,SL,82,2,0.0,0.0
+Business Management HL,Individuals & Societies,HL,3609,2,2.0,72.0
+Business Management SL,Individuals & Societies,SL,2661,2,4.4,117.0
+Digital Society HL,Individuals & Societies,HL,891,2,2.4,21.0
+Digital Society SL,Individuals & Societies,SL,952,2,0.4,4.0
+Economics HL,Individuals & Societies,HL,2266,2,2.6,59.0
+Economics SL,Individuals & Societies,SL,1151,2,4.1,47.0
+Geography HL,Individuals & Societies,HL,657,2,0.5,3.0
+Geography SL,Individuals & Societies,SL,382,2,2.6,10.0
+Global Politics HL,Individuals & Societies,HL,655,2,0.0,0.0
+Global Politics SL,Individuals & Societies,SL,609,2,6.2,38.0
+History HL,Individuals & Societies,HL,4997,2,3.9,195.0
+History SL,Individuals & Societies,SL,1826,2,6.6,121.0
+Philosophy HL,Individuals & Societies,HL,180,2,0.6,1.0
+Philosophy SL,Individuals & Societies,SL,139,2,0.7,1.0
+Psychology HL,Individuals & Societies,HL,1304,2,1.3,17.0
+Psychology SL,Individuals & Societies,SL,495,2,2.0,10.0
+Social & Cultural Anthropology HL,Individuals & Societies,HL,62,2,3.2,2.0
+Social & Cultural Anthropology SL,Individuals & Societies,SL,51,2,2.0,1.0
+Biology HL,Sciences,HL,3355,2,6.1,205.0
+Biology SL,Sciences,SL,5123,2,10.9,558.0
+Chemistry HL,Sciences,HL,2907,2,3.7,108.0
+Chemistry SL,Sciences,SL,3099,2,16.3,505.0
+Computer Science HL,Sciences,HL,369,2,8.1,30.0
+Computer Science SL,Sciences,SL,350,2,20.9,73.0
+Design Technology HL,Sciences,HL,183,2,3.8,7.0
+Design Technology SL,Sciences,SL,221,2,3.2,7.0
+Physics HL,Sciences,HL,2354,2,5.1,120.0
+Physics SL,Sciences,SL,2327,2,15.3,356.0
+"Sports, Exercise & Health Science HL",Sciences,HL,500,2,0.8,4.0
+"Sports, Exercise & Health Science SL",Sciences,SL,713,2,4.5,32.0
+Maths: Analysis & Approaches HL,Mathematics,HL,3389,2,7.1,241.0
+Maths: Analysis & Approaches SL,Mathematics,SL,7900,2,19.5,1540.0
+Maths: Applications & Interpretation HL,Mathematics,HL,642,2,15.1,97.0
+Maths: Applications & Interpretation SL,Mathematics,SL,5400,2,21.5,1161.0
+Dance HL,The Arts,HL,81,2,0.0,0.0
+Dance SL,The Arts,SL,105,2,56.2,59.0
+Film HL,The Arts,HL,227,2,0.9,2.0
+Film SL,The Arts,SL,91,2,2.2,2.0
+Literary Arts SL,The Arts,SL,15,2,0.0,0.0
+Music HL,The Arts,HL,261,2,0.0,0.0
+Music SL,The Arts,SL,149,2,4.0,6.0
+Theatre HL,The Arts,HL,260,2,0.0,0.0
+Theatre SL,The Arts,SL,273,2,0.0,0.0
+Visual Arts HL,The Arts,HL,885,2,0.7,6.0
+Visual Arts SL,The Arts,SL,1366,2,0.9,12.0
+Environmental Systems & Societies SL,Interdisciplinary,SL,2514,2,10.0,251.0
+Literature & Performance SL,Interdisciplinary,SL,28,2,0.0,0.0
+Chinese A: Lang & Lit HL,Language & Literature,HL,36,3,0.0,0.0
+Chinese A: Lang & Lit SL,Language & Literature,SL,169,3,1.2,2.0
+Chinese A: Literature HL,Language & Literature,HL,10,3,0.0,0.0
+Chinese A: Literature SL,Language & Literature,SL,49,3,0.0,0.0
+English A: Lang & Lit HL,Language & Literature,HL,3366,3,4.8,162.0
+English A: Lang & Lit SL,Language & Literature,SL,2730,3,4.1,112.0
+English A: Literature HL,Language & Literature,HL,874,3,1.5,13.0
+English A: Literature SL,Language & Literature,SL,513,3,3.5,18.0
+French A: Lang & Lit HL,Language & Literature,HL,43,3,30.2,13.0
+French A: Lang & Lit SL,Language & Literature,SL,74,3,13.5,10.0
+French A: Literature SL,Language & Literature,SL,19,3,5.3,1.0
+German A: Lang & Lit HL,Language & Literature,HL,26,3,7.7,2.0
+German A: Lang & Lit SL,Language & Literature,SL,14,3,14.3,2.0
+German A: Literature SL,Language & Literature,SL,17,3,5.9,1.0
+Indonesian A: Literature SL,Language & Literature,SL,10,3,0.0,0.0
+Japanese A: Lang & Lit HL,Language & Literature,HL,169,3,2.4,4.0
+Japanese A: Lang & Lit SL,Language & Literature,SL,148,3,1.4,2.0
+Japanese A: Literature HL,Language & Literature,HL,165,3,1.8,3.0
+Japanese A: Literature SL,Language & Literature,SL,117,3,4.3,5.0
+Korean A: Lang & Lit HL,Language & Literature,HL,115,3,3.5,4.0
+Korean A: Lang & Lit SL,Language & Literature,SL,35,3,5.7,2.0
+Korean A: Literature HL,Language & Literature,HL,24,3,0.0,0.0
+Korean A: Literature SL,Language & Literature,SL,52,3,0.0,0.0
+Portuguese A: Lang & Lit HL,Language & Literature,HL,116,3,6.0,7.0
+Portuguese A: Lang & Lit SL,Language & Literature,SL,79,3,2.5,2.0
+Portuguese A: Literature HL,Language & Literature,HL,38,3,2.6,1.0
+Portuguese A: Literature SL,Language & Literature,SL,10,3,10.0,1.0
+Spanish A: Lang & Lit HL,Language & Literature,HL,5535,3,7.1,393.0
+Spanish A: Lang & Lit SL,Language & Literature,SL,261,3,8.0,21.0
+Spanish A: Literature HL,Language & Literature,HL,2686,3,6.7,180.0
+Spanish A: Literature SL,Language & Literature,SL,368,3,9.2,34.0
+Turkish A: Literature HL,Language & Literature,HL,241,3,7.1,17.0
+Turkish A: Literature SL,Language & Literature,SL,398,3,3.8,15.0
+Latin HL,Language Acquisition,HL,16,3,0.0,0.0
+Latin SL,Language Acquisition,SL,65,3,4.6,3.0
+English ab initio SL,Language Acquisition,SL,122,3,17.2,21.0
+French ab initio SL,Language Acquisition,SL,759,3,13.8,105.0
+Indonesian ab initio SL,Language Acquisition,SL,151,3,7.3,11.0
+Japanese ab initio SL,Language Acquisition,SL,75,3,9.3,7.0
+Mandarin ab initio SL,Language Acquisition,SL,171,3,4.1,7.0
+Spanish ab initio SL,Language Acquisition,SL,1177,3,3.7,44.0
+Chinese B HL,Language Acquisition,HL,161,3,0.0,0.0
+Chinese B SL,Language Acquisition,SL,1457,3,0.5,7.0
+English B HL,Language Acquisition,HL,8820,3,9.2,811.0
+English B SL,Language Acquisition,SL,1183,3,10.9,129.0
+French B HL,Language Acquisition,HL,223,3,9.4,21.0
+French B SL,Language Acquisition,SL,829,3,1.7,14.0
+German B HL,Language Acquisition,HL,604,3,5.0,30.0
+German B SL,Language Acquisition,SL,194,3,6.7,13.0
+Indonesian B SL,Language Acquisition,SL,23,3,0.0,0.0
+Japanese B HL,Language Acquisition,HL,55,3,1.8,1.0
+Japanese B SL,Language Acquisition,SL,198,3,4.5,9.0
+Malay B SL,Language Acquisition,SL,96,3,9.4,9.0
+Spanish B HL,Language Acquisition,HL,78,3,1.3,1.0
+Spanish B SL,Language Acquisition,SL,193,3,2.6,5.0
+Tamil B SL,Language Acquisition,SL,146,3,0.0,0.0
+Brazilian Social Studies SL,Individuals & Societies,SL,82,3,7.3,6.0
+Business Management HL,Individuals & Societies,HL,3609,3,12.6,455.0
+Business Management SL,Individuals & Societies,SL,2661,3,19.7,524.0
+Digital Society HL,Individuals & Societies,HL,891,3,15.8,141.0
+Digital Society SL,Individuals & Societies,SL,952,3,13.8,131.0
+Economics HL,Individuals & Societies,HL,2266,3,8.1,184.0
+Economics SL,Individuals & Societies,SL,1151,3,10.8,124.0
+Geography HL,Individuals & Societies,HL,657,3,7.8,51.0
+Geography SL,Individuals & Societies,SL,382,3,13.4,51.0
+Global Politics HL,Individuals & Societies,HL,655,3,7.6,50.0
+Global Politics SL,Individuals & Societies,SL,609,3,22.7,138.0
+History HL,Individuals & Societies,HL,4997,3,17.7,884.0
+History SL,Individuals & Societies,SL,1826,3,12.9,236.0
+Philosophy HL,Individuals & Societies,HL,180,3,15.0,27.0
+Philosophy SL,Individuals & Societies,SL,139,3,5.0,7.0
+Psychology HL,Individuals & Societies,HL,1304,3,6.4,83.0
+Psychology SL,Individuals & Societies,SL,495,3,9.7,48.0
+Social & Cultural Anthropology HL,Individuals & Societies,HL,62,3,4.8,3.0
+Social & Cultural Anthropology SL,Individuals & Societies,SL,51,3,31.4,16.0
+Biology HL,Sciences,HL,3355,3,17.9,601.0
+Biology SL,Sciences,SL,5123,3,35.1,1798.0
+Chemistry HL,Sciences,HL,2907,3,10.9,317.0
+Chemistry SL,Sciences,SL,3099,3,23.5,728.0
+Computer Science HL,Sciences,HL,369,3,20.6,76.0
+Computer Science SL,Sciences,SL,350,3,28.0,98.0
+Design Technology HL,Sciences,HL,183,3,11.5,21.0
+Design Technology SL,Sciences,SL,221,3,30.3,67.0
+Physics HL,Sciences,HL,2354,3,16.7,393.0
+Physics SL,Sciences,SL,2327,3,28.4,661.0
+"Sports, Exercise & Health Science HL",Sciences,HL,500,3,4.4,22.0
+"Sports, Exercise & Health Science SL",Sciences,SL,713,3,27.1,193.0
+Maths: Analysis & Approaches HL,Mathematics,HL,3389,3,9.6,325.0
+Maths: Analysis & Approaches SL,Mathematics,SL,7900,3,22.5,1778.0
+Maths: Applications & Interpretation HL,Mathematics,HL,642,3,23.2,149.0
+Maths: Applications & Interpretation SL,Mathematics,SL,5400,3,27.6,1490.0
+Dance HL,The Arts,HL,81,3,21.0,17.0
+Dance SL,The Arts,SL,105,3,17.1,18.0
+Film HL,The Arts,HL,227,3,4.8,11.0
+Film SL,The Arts,SL,91,3,9.9,9.0
+Literary Arts SL,The Arts,SL,15,3,0.0,0.0
+Music HL,The Arts,HL,261,3,4.6,12.0
+Music SL,The Arts,SL,149,3,18.8,28.0
+Theatre HL,The Arts,HL,260,3,0.4,1.0
+Theatre SL,The Arts,SL,273,3,9.9,27.0
+Visual Arts HL,The Arts,HL,885,3,20.9,185.0
+Visual Arts SL,The Arts,SL,1366,3,15.7,214.0
+Environmental Systems & Societies SL,Interdisciplinary,SL,2514,3,25.6,644.0
+Literature & Performance SL,Interdisciplinary,SL,28,3,0.0,0.0
+Chinese A: Lang & Lit HL,Language & Literature,HL,36,4,11.1,4.0
+Chinese A: Lang & Lit SL,Language & Literature,SL,169,4,3.6,6.0
+Chinese A: Literature HL,Language & Literature,HL,10,4,20.0,2.0
+Chinese A: Literature SL,Language & Literature,SL,49,4,4.1,2.0
+English A: Lang & Lit HL,Language & Literature,HL,3366,4,24.5,825.0
+English A: Lang & Lit SL,Language & Literature,SL,2730,4,14.2,388.0
+English A: Literature HL,Language & Literature,HL,874,4,16.0,140.0
+English A: Literature SL,Language & Literature,SL,513,4,15.0,77.0
+French A: Lang & Lit HL,Language & Literature,HL,43,4,25.6,11.0
+French A: Lang & Lit SL,Language & Literature,SL,74,4,37.8,28.0
+French A: Literature SL,Language & Literature,SL,19,4,15.8,3.0
+German A: Lang & Lit HL,Language & Literature,HL,26,4,26.9,7.0
+German A: Lang & Lit SL,Language & Literature,SL,14,4,35.7,5.0
+German A: Literature SL,Language & Literature,SL,17,4,35.3,6.0
+Indonesian A: Literature SL,Language & Literature,SL,10,4,20.0,2.0
+Japanese A: Lang & Lit HL,Language & Literature,HL,169,4,14.2,24.0
+Japanese A: Lang & Lit SL,Language & Literature,SL,148,4,17.6,26.0
+Japanese A: Literature HL,Language & Literature,HL,165,4,27.9,46.0
+Japanese A: Literature SL,Language & Literature,SL,117,4,20.5,24.0
+Korean A: Lang & Lit HL,Language & Literature,HL,115,4,23.5,27.0
+Korean A: Lang & Lit SL,Language & Literature,SL,35,4,20.0,7.0
+Korean A: Literature HL,Language & Literature,HL,24,4,0.0,0.0
+Korean A: Literature SL,Language & Literature,SL,52,4,1.9,1.0
+Portuguese A: Lang & Lit HL,Language & Literature,HL,116,4,24.1,28.0
+Portuguese A: Lang & Lit SL,Language & Literature,SL,79,4,26.6,21.0
+Portuguese A: Literature HL,Language & Literature,HL,38,4,23.7,9.0
+Portuguese A: Literature SL,Language & Literature,SL,10,4,30.0,3.0
+Spanish A: Lang & Lit HL,Language & Literature,HL,5535,4,34.1,1887.0
+Spanish A: Lang & Lit SL,Language & Literature,SL,261,4,21.1,55.0
+Spanish A: Literature HL,Language & Literature,HL,2686,4,36.4,978.0
+Spanish A: Literature SL,Language & Literature,SL,368,4,26.6,98.0
+Turkish A: Literature HL,Language & Literature,HL,241,4,29.0,70.0
+Turkish A: Literature SL,Language & Literature,SL,398,4,20.4,81.0
+Latin HL,Language Acquisition,HL,16,4,6.3,1.0
+Latin SL,Language Acquisition,SL,65,4,20.0,13.0
+English ab initio SL,Language Acquisition,SL,122,4,18.9,23.0
+French ab initio SL,Language Acquisition,SL,759,4,20.6,156.0
+Indonesian ab initio SL,Language Acquisition,SL,151,4,21.9,33.0
+Japanese ab initio SL,Language Acquisition,SL,75,4,22.7,17.0
+Mandarin ab initio SL,Language Acquisition,SL,171,4,12.3,21.0
+Spanish ab initio SL,Language Acquisition,SL,1177,4,20.6,242.0
+Chinese B HL,Language Acquisition,HL,161,4,2.5,4.0
+Chinese B SL,Language Acquisition,SL,1457,4,2.3,34.0
+English B HL,Language Acquisition,HL,8820,4,23.9,2108.0
+English B SL,Language Acquisition,SL,1183,4,19.2,227.0
+French B HL,Language Acquisition,HL,223,4,14.3,32.0
+French B SL,Language Acquisition,SL,829,4,14.7,122.0
+German B HL,Language Acquisition,HL,604,4,26.5,160.0
+German B SL,Language Acquisition,SL,194,4,26.3,51.0
+Indonesian B SL,Language Acquisition,SL,23,4,8.7,2.0
+Japanese B HL,Language Acquisition,HL,55,4,7.3,4.0
+Japanese B SL,Language Acquisition,SL,198,4,17.7,35.0
+Malay B SL,Language Acquisition,SL,96,4,9.4,9.0
+Spanish B HL,Language Acquisition,HL,78,4,6.4,5.0
+Spanish B SL,Language Acquisition,SL,193,4,13.0,25.0
+Tamil B SL,Language Acquisition,SL,146,4,6.8,10.0
+Brazilian Social Studies SL,Individuals & Societies,SL,82,4,19.5,16.0
+Business Management HL,Individuals & Societies,HL,3609,4,26.8,967.0
+Business Management SL,Individuals & Societies,SL,2661,4,26.0,692.0
+Digital Society HL,Individuals & Societies,HL,891,4,33.3,297.0
+Digital Society SL,Individuals & Societies,SL,952,4,38.3,365.0
+Economics HL,Individuals & Societies,HL,2266,4,16.9,383.0
+Economics SL,Individuals & Societies,SL,1151,4,15.2,175.0
+Geography HL,Individuals & Societies,HL,657,4,16.1,106.0
+Geography SL,Individuals & Societies,SL,382,4,12.8,49.0
+Global Politics HL,Individuals & Societies,HL,655,4,29.9,196.0
+Global Politics SL,Individuals & Societies,SL,609,4,33.5,204.0
+History HL,Individuals & Societies,HL,4997,4,42.3,2114.0
+History SL,Individuals & Societies,SL,1826,4,33.0,603.0
+Philosophy HL,Individuals & Societies,HL,180,4,24.4,44.0
+Philosophy SL,Individuals & Societies,SL,139,4,20.1,28.0
+Psychology HL,Individuals & Societies,HL,1304,4,14.6,190.0
+Psychology SL,Individuals & Societies,SL,495,4,18.6,92.0
+Social & Cultural Anthropology HL,Individuals & Societies,HL,62,4,11.3,7.0
+Social & Cultural Anthropology SL,Individuals & Societies,SL,51,4,17.6,9.0
+Biology HL,Sciences,HL,3355,4,20.5,688.0
+Biology SL,Sciences,SL,5123,4,25.1,1286.0
+Chemistry HL,Sciences,HL,2907,4,14.3,416.0
+Chemistry SL,Sciences,SL,3099,4,15.6,483.0
+Computer Science HL,Sciences,HL,369,4,19.5,72.0
+Computer Science SL,Sciences,SL,350,4,19.4,68.0
+Design Technology HL,Sciences,HL,183,4,27.9,51.0
+Design Technology SL,Sciences,SL,221,4,36.7,81.0
+Physics HL,Sciences,HL,2354,4,17.7,417.0
+Physics SL,Sciences,SL,2327,4,22.2,517.0
+"Sports, Exercise & Health Science HL",Sciences,HL,500,4,10.8,54.0
+"Sports, Exercise & Health Science SL",Sciences,SL,713,4,32.7,233.0
+Maths: Analysis & Approaches HL,Mathematics,HL,3389,4,17.2,583.0
+Maths: Analysis & Approaches SL,Mathematics,SL,7900,4,18.5,1462.0
+Maths: Applications & Interpretation HL,Mathematics,HL,642,4,20.6,132.0
+Maths: Applications & Interpretation SL,Mathematics,SL,5400,4,19.2,1037.0
+Dance HL,The Arts,HL,81,4,4.9,4.0
+Dance SL,The Arts,SL,105,4,5.7,6.0
+Film HL,The Arts,HL,227,4,16.3,37.0
+Film SL,The Arts,SL,91,4,25.3,23.0
+Literary Arts SL,The Arts,SL,15,4,0.0,0.0
+Music HL,The Arts,HL,261,4,19.9,52.0
+Music SL,The Arts,SL,149,4,35.6,53.0
+Theatre HL,The Arts,HL,260,4,11.5,30.0
+Theatre SL,The Arts,SL,273,4,37.7,103.0
+Visual Arts HL,The Arts,HL,885,4,35.0,310.0
+Visual Arts SL,The Arts,SL,1366,4,49.1,671.0
+Environmental Systems & Societies SL,Interdisciplinary,SL,2514,4,31.2,784.0
+Literature & Performance SL,Interdisciplinary,SL,28,4,0.0,0.0
+Chinese A: Lang & Lit HL,Language & Literature,HL,36,5,58.3,21.0
+Chinese A: Lang & Lit SL,Language & Literature,SL,169,5,50.3,85.0
+Chinese A: Literature HL,Language & Literature,HL,10,5,40.0,4.0
+Chinese A: Literature SL,Language & Literature,SL,49,5,36.7,18.0
+English A: Lang & Lit HL,Language & Literature,HL,3366,5,36.4,1225.0
+English A: Lang & Lit SL,Language & Literature,SL,2730,5,40.3,1100.0
+English A: Literature HL,Language & Literature,HL,874,5,37.0,323.0
+English A: Literature SL,Language & Literature,SL,513,5,43.7,224.0
+French A: Lang & Lit HL,Language & Literature,HL,43,5,25.6,11.0
+French A: Lang & Lit SL,Language & Literature,SL,74,5,29.7,22.0
+French A: Literature SL,Language & Literature,SL,19,5,52.6,10.0
+German A: Lang & Lit HL,Language & Literature,HL,26,5,26.9,7.0
+German A: Lang & Lit SL,Language & Literature,SL,14,5,28.6,4.0
+German A: Literature SL,Language & Literature,SL,17,5,35.3,6.0
+Indonesian A: Literature SL,Language & Literature,SL,10,5,50.0,5.0
+Japanese A: Lang & Lit HL,Language & Literature,HL,169,5,41.4,70.0
+Japanese A: Lang & Lit SL,Language & Literature,SL,148,5,38.5,57.0
+Japanese A: Literature HL,Language & Literature,HL,165,5,47.3,78.0
+Japanese A: Literature SL,Language & Literature,SL,117,5,42.7,50.0
+Korean A: Lang & Lit HL,Language & Literature,HL,115,5,42.6,49.0
+Korean A: Lang & Lit SL,Language & Literature,SL,35,5,45.7,16.0
+Korean A: Literature HL,Language & Literature,HL,24,5,25.0,6.0
+Korean A: Literature SL,Language & Literature,SL,52,5,26.9,14.0
+Portuguese A: Lang & Lit HL,Language & Literature,HL,116,5,39.7,46.0
+Portuguese A: Lang & Lit SL,Language & Literature,SL,79,5,40.5,32.0
+Portuguese A: Literature HL,Language & Literature,HL,38,5,34.2,13.0
+Portuguese A: Literature SL,Language & Literature,SL,10,5,20.0,2.0
+Spanish A: Lang & Lit HL,Language & Literature,HL,5535,5,41.7,2308.0
+Spanish A: Lang & Lit SL,Language & Literature,SL,261,5,49.4,129.0
+Spanish A: Literature HL,Language & Literature,HL,2686,5,42.4,1139.0
+Spanish A: Literature SL,Language & Literature,SL,368,5,38.9,143.0
+Turkish A: Literature HL,Language & Literature,HL,241,5,23.7,57.0
+Turkish A: Literature SL,Language & Literature,SL,398,5,31.9,127.0
+Latin HL,Language Acquisition,HL,16,5,25.0,4.0
+Latin SL,Language Acquisition,SL,65,5,27.7,18.0
+English ab initio SL,Language Acquisition,SL,122,5,24.6,30.0
+French ab initio SL,Language Acquisition,SL,759,5,30.0,228.0
+Indonesian ab initio SL,Language Acquisition,SL,151,5,26.5,40.0
+Japanese ab initio SL,Language Acquisition,SL,75,5,18.7,14.0
+Mandarin ab initio SL,Language Acquisition,SL,171,5,17.0,29.0
+Spanish ab initio SL,Language Acquisition,SL,1177,5,26.8,315.0
+Chinese B HL,Language Acquisition,HL,161,5,10.6,17.0
+Chinese B SL,Language Acquisition,SL,1457,5,6.1,89.0
+English B HL,Language Acquisition,HL,8820,5,30.5,2690.0
+English B SL,Language Acquisition,SL,1183,5,34.0,402.0
+French B HL,Language Acquisition,HL,223,5,23.8,53.0
+French B SL,Language Acquisition,SL,829,5,34.0,282.0
+German B HL,Language Acquisition,HL,604,5,35.6,215.0
+German B SL,Language Acquisition,SL,194,5,30.4,59.0
+Indonesian B SL,Language Acquisition,SL,23,5,47.8,11.0
+Japanese B HL,Language Acquisition,HL,55,5,18.2,10.0
+Japanese B SL,Language Acquisition,SL,198,5,31.8,63.0
+Malay B SL,Language Acquisition,SL,96,5,15.6,15.0
+Spanish B HL,Language Acquisition,HL,78,5,25.6,20.0
+Spanish B SL,Language Acquisition,SL,193,5,26.4,51.0
+Tamil B SL,Language Acquisition,SL,146,5,13.7,20.0
+Brazilian Social Studies SL,Individuals & Societies,SL,82,5,32.9,27.0
+Business Management HL,Individuals & Societies,HL,3609,5,27.8,1003.0
+Business Management SL,Individuals & Societies,SL,2661,5,29.3,780.0
+Digital Society HL,Individuals & Societies,HL,891,5,34.2,305.0
+Digital Society SL,Individuals & Societies,SL,952,5,39.2,373.0
+Economics HL,Individuals & Societies,HL,2266,5,22.2,503.0
+Economics SL,Individuals & Societies,SL,1151,5,22.3,257.0
+Geography HL,Individuals & Societies,HL,657,5,27.4,180.0
+Geography SL,Individuals & Societies,SL,382,5,26.2,100.0
+Global Politics HL,Individuals & Societies,HL,655,5,35.0,229.0
+Global Politics SL,Individuals & Societies,SL,609,5,25.9,158.0
+History HL,Individuals & Societies,HL,4997,5,23.8,1189.0
+History SL,Individuals & Societies,SL,1826,5,29.5,539.0
+Philosophy HL,Individuals & Societies,HL,180,5,30.6,55.0
+Philosophy SL,Individuals & Societies,SL,139,5,35.3,49.0
+Psychology HL,Individuals & Societies,HL,1304,5,29.4,383.0
+Psychology SL,Individuals & Societies,SL,495,5,26.9,133.0
+Social & Cultural Anthropology HL,Individuals & Societies,HL,62,5,19.4,12.0
+Social & Cultural Anthropology SL,Individuals & Societies,SL,51,5,17.6,9.0
+Biology HL,Sciences,HL,3355,5,20.1,674.0
+Biology SL,Sciences,SL,5123,5,14.1,722.0
+Chemistry HL,Sciences,HL,2907,5,13.9,404.0
+Chemistry SL,Sciences,SL,3099,5,15.7,487.0
+Computer Science HL,Sciences,HL,369,5,15.7,58.0
+Computer Science SL,Sciences,SL,350,5,14.3,50.0
+Design Technology HL,Sciences,HL,183,5,34.4,63.0
+Design Technology SL,Sciences,SL,221,5,19.5,43.0
+Physics HL,Sciences,HL,2354,5,14.8,348.0
+Physics SL,Sciences,SL,2327,5,14.2,330.0
+"Sports, Exercise & Health Science HL",Sciences,HL,500,5,23.4,117.0
+"Sports, Exercise & Health Science SL",Sciences,SL,713,5,15.7,112.0
+Maths: Analysis & Approaches HL,Mathematics,HL,3389,5,17.6,596.0
+Maths: Analysis & Approaches SL,Mathematics,SL,7900,5,16.1,1272.0
+Maths: Applications & Interpretation HL,Mathematics,HL,642,5,16.8,108.0
+Maths: Applications & Interpretation SL,Mathematics,SL,5400,5,13.3,718.0
+Dance HL,The Arts,HL,81,5,7.4,6.0
+Dance SL,The Arts,SL,105,5,5.7,6.0
+Film HL,The Arts,HL,227,5,36.1,82.0
+Film SL,The Arts,SL,91,5,33.0,30.0
+Literary Arts SL,The Arts,SL,15,5,6.7,1.0
+Music HL,The Arts,HL,261,5,26.8,70.0
+Music SL,The Arts,SL,149,5,15.4,23.0
+Theatre HL,The Arts,HL,260,5,21.9,57.0
+Theatre SL,The Arts,SL,273,5,31.5,86.0
+Visual Arts HL,The Arts,HL,885,5,27.1,240.0
+Visual Arts SL,The Arts,SL,1366,5,27.1,370.0
+Environmental Systems & Societies SL,Interdisciplinary,SL,2514,5,18.5,465.0
+Literature & Performance SL,Interdisciplinary,SL,28,5,46.4,13.0
+Chinese A: Lang & Lit HL,Language & Literature,HL,36,6,30.6,11.0
+Chinese A: Lang & Lit SL,Language & Literature,SL,169,6,37.3,63.0
+Chinese A: Literature HL,Language & Literature,HL,10,6,30.0,3.0
+Chinese A: Literature SL,Language & Literature,SL,49,6,46.9,23.0
+English A: Lang & Lit HL,Language & Literature,HL,3366,6,27.3,919.0
+English A: Lang & Lit SL,Language & Literature,SL,2730,6,32.5,887.0
+English A: Literature HL,Language & Literature,HL,874,6,35.7,312.0
+English A: Literature SL,Language & Literature,SL,513,6,27.9,143.0
+French A: Lang & Lit HL,Language & Literature,HL,43,6,2.3,1.0
+French A: Lang & Lit SL,Language & Literature,SL,74,6,13.5,10.0
+French A: Literature SL,Language & Literature,SL,19,6,15.8,3.0
+German A: Lang & Lit HL,Language & Literature,HL,26,6,26.9,7.0
+German A: Lang & Lit SL,Language & Literature,SL,14,6,7.1,1.0
+German A: Literature SL,Language & Literature,SL,17,6,11.8,2.0
+Indonesian A: Literature SL,Language & Literature,SL,10,6,20.0,2.0
+Japanese A: Lang & Lit HL,Language & Literature,HL,169,6,34.3,58.0
+Japanese A: Lang & Lit SL,Language & Literature,SL,148,6,32.4,48.0
+Japanese A: Literature HL,Language & Literature,HL,165,6,15.8,26.0
+Japanese A: Literature SL,Language & Literature,SL,117,6,24.8,29.0
+Korean A: Lang & Lit HL,Language & Literature,HL,115,6,28.7,33.0
+Korean A: Lang & Lit SL,Language & Literature,SL,35,6,17.1,6.0
+Korean A: Literature HL,Language & Literature,HL,24,6,54.2,13.0
+Korean A: Literature SL,Language & Literature,SL,52,6,57.7,30.0
+Portuguese A: Lang & Lit HL,Language & Literature,HL,116,6,24.1,28.0
+Portuguese A: Lang & Lit SL,Language & Literature,SL,79,6,25.3,20.0
+Portuguese A: Literature HL,Language & Literature,HL,38,6,34.2,13.0
+Portuguese A: Literature SL,Language & Literature,SL,10,6,40.0,4.0
+Spanish A: Lang & Lit HL,Language & Literature,HL,5535,6,15.4,852.0
+Spanish A: Lang & Lit SL,Language & Literature,SL,261,6,16.5,43.0
+Spanish A: Literature HL,Language & Literature,HL,2686,6,12.1,325.0
+Spanish A: Literature SL,Language & Literature,SL,368,6,17.7,65.0
+Turkish A: Literature HL,Language & Literature,HL,241,6,22.8,55.0
+Turkish A: Literature SL,Language & Literature,SL,398,6,25.4,101.0
+Latin HL,Language Acquisition,HL,16,6,31.3,5.0
+Latin SL,Language Acquisition,SL,65,6,26.2,17.0
+English ab initio SL,Language Acquisition,SL,122,6,18.9,23.0
+French ab initio SL,Language Acquisition,SL,759,6,20.3,154.0
+Indonesian ab initio SL,Language Acquisition,SL,151,6,25.8,39.0
+Japanese ab initio SL,Language Acquisition,SL,75,6,25.3,19.0
+Mandarin ab initio SL,Language Acquisition,SL,171,6,25.7,44.0
+Spanish ab initio SL,Language Acquisition,SL,1177,6,32.6,384.0
+Chinese B HL,Language Acquisition,HL,161,6,21.7,35.0
+Chinese B SL,Language Acquisition,SL,1457,6,29.0,423.0
+English B HL,Language Acquisition,HL,8820,6,30.5,2690.0
+English B SL,Language Acquisition,SL,1183,6,27.7,328.0
+French B HL,Language Acquisition,HL,223,6,34.1,76.0
+French B SL,Language Acquisition,SL,829,6,35.0,290.0
+German B HL,Language Acquisition,HL,604,6,21.0,127.0
+German B SL,Language Acquisition,SL,194,6,24.7,48.0
+Indonesian B SL,Language Acquisition,SL,23,6,26.1,6.0
+Japanese B HL,Language Acquisition,HL,55,6,18.2,10.0
+Japanese B SL,Language Acquisition,SL,198,6,24.7,49.0
+Malay B SL,Language Acquisition,SL,96,6,37.5,36.0
+Spanish B HL,Language Acquisition,HL,78,6,39.7,31.0
+Spanish B SL,Language Acquisition,SL,193,6,33.7,65.0
+Tamil B SL,Language Acquisition,SL,146,6,30.1,44.0
+Brazilian Social Studies SL,Individuals & Societies,SL,82,6,31.7,26.0
+Business Management HL,Individuals & Societies,HL,3609,6,18.9,682.0
+Business Management SL,Individuals & Societies,SL,2661,6,12.7,338.0
+Digital Society HL,Individuals & Societies,HL,891,6,11.3,101.0
+Digital Society SL,Individuals & Societies,SL,952,6,7.1,68.0
+Economics HL,Individuals & Societies,HL,2266,6,29.5,668.0
+Economics SL,Individuals & Societies,SL,1151,6,27.6,318.0
+Geography HL,Individuals & Societies,HL,657,6,30.4,200.0
+Geography SL,Individuals & Societies,SL,382,6,26.2,100.0
+Global Politics HL,Individuals & Societies,HL,655,6,22.7,149.0
+Global Politics SL,Individuals & Societies,SL,609,6,8.4,51.0
+History HL,Individuals & Societies,HL,4997,6,8.8,440.0
+History SL,Individuals & Societies,SL,1826,6,12.2,223.0
+Philosophy HL,Individuals & Societies,HL,180,6,25.0,45.0
+Philosophy SL,Individuals & Societies,SL,139,6,27.3,38.0
+Psychology HL,Individuals & Societies,HL,1304,6,33.5,437.0
+Psychology SL,Individuals & Societies,SL,495,6,31.9,158.0
+Social & Cultural Anthropology HL,Individuals & Societies,HL,62,6,37.1,23.0
+Social & Cultural Anthropology SL,Individuals & Societies,SL,51,6,21.6,11.0
+Biology HL,Sciences,HL,3355,6,18.4,617.0
+Biology SL,Sciences,SL,5123,6,8.5,435.0
+Chemistry HL,Sciences,HL,2907,6,22.7,660.0
+Chemistry SL,Sciences,SL,3099,6,13.1,406.0
+Computer Science HL,Sciences,HL,369,6,14.6,54.0
+Computer Science SL,Sciences,SL,350,6,10.3,36.0
+Design Technology HL,Sciences,HL,183,6,18.0,33.0
+Design Technology SL,Sciences,SL,221,6,7.7,17.0
+Physics HL,Sciences,HL,2354,6,17.4,410.0
+Physics SL,Sciences,SL,2327,6,8.6,200.0
+"Sports, Exercise & Health Science HL",Sciences,HL,500,6,40.0,200.0
+"Sports, Exercise & Health Science SL",Sciences,SL,713,6,14.2,101.0
+Maths: Analysis & Approaches HL,Mathematics,HL,3389,6,20.7,702.0
+Maths: Analysis & Approaches SL,Mathematics,SL,7900,6,12.3,972.0
+Maths: Applications & Interpretation HL,Mathematics,HL,642,6,12.3,79.0
+Maths: Applications & Interpretation SL,Mathematics,SL,5400,6,10.1,545.0
+Dance HL,The Arts,HL,81,6,24.7,20.0
+Dance SL,The Arts,SL,105,6,1.9,2.0
+Film HL,The Arts,HL,227,6,24.7,56.0
+Film SL,The Arts,SL,91,6,22.0,20.0
+Literary Arts SL,The Arts,SL,15,6,66.7,10.0
+Music HL,The Arts,HL,261,6,31.8,83.0
+Music SL,The Arts,SL,149,6,20.8,31.0
+Theatre HL,The Arts,HL,260,6,33.1,86.0
+Theatre SL,The Arts,SL,273,6,14.7,40.0
+Visual Arts HL,The Arts,HL,885,6,12.9,114.0
+Visual Arts SL,The Arts,SL,1366,6,5.1,70.0
+Environmental Systems & Societies SL,Interdisciplinary,SL,2514,6,9.0,226.0
+Literature & Performance SL,Interdisciplinary,SL,28,6,53.6,15.0
+Chinese A: Lang & Lit HL,Language & Literature,HL,36,7,0.0,0.0
+Chinese A: Lang & Lit SL,Language & Literature,SL,169,7,7.1,12.0
+Chinese A: Literature HL,Language & Literature,HL,10,7,10.0,1.0
+Chinese A: Literature SL,Language & Literature,SL,49,7,12.2,6.0
+English A: Lang & Lit HL,Language & Literature,HL,3366,7,5.4,182.0
+English A: Lang & Lit SL,Language & Literature,SL,2730,7,7.0,191.0
+English A: Literature HL,Language & Literature,HL,874,7,8.4,73.0
+English A: Literature SL,Language & Literature,SL,513,7,8.2,42.0
+French A: Lang & Lit HL,Language & Literature,HL,43,7,4.7,2.0
+French A: Lang & Lit SL,Language & Literature,SL,74,7,2.7,2.0
+French A: Literature SL,Language & Literature,SL,19,7,5.3,1.0
+German A: Lang & Lit HL,Language & Literature,HL,26,7,3.8,1.0
+German A: Lang & Lit SL,Language & Literature,SL,14,7,0.0,0.0
+German A: Literature SL,Language & Literature,SL,17,7,11.8,2.0
+Indonesian A: Literature SL,Language & Literature,SL,10,7,10.0,1.0
+Japanese A: Lang & Lit HL,Language & Literature,HL,169,7,4.7,8.0
+Japanese A: Lang & Lit SL,Language & Literature,SL,148,7,10.1,15.0
+Japanese A: Literature HL,Language & Literature,HL,165,7,7.3,12.0
+Japanese A: Literature SL,Language & Literature,SL,117,7,6.0,7.0
+Korean A: Lang & Lit HL,Language & Literature,HL,115,7,1.7,2.0
+Korean A: Lang & Lit SL,Language & Literature,SL,35,7,8.6,3.0
+Korean A: Literature HL,Language & Literature,HL,24,7,16.7,4.0
+Korean A: Literature SL,Language & Literature,SL,52,7,13.5,7.0
+Portuguese A: Lang & Lit HL,Language & Literature,HL,116,7,3.4,4.0
+Portuguese A: Lang & Lit SL,Language & Literature,SL,79,7,3.8,3.0
+Portuguese A: Literature HL,Language & Literature,HL,38,7,2.6,1.0
+Portuguese A: Literature SL,Language & Literature,SL,10,7,0.0,0.0
+Spanish A: Lang & Lit HL,Language & Literature,HL,5535,7,0.9,50.0
+Spanish A: Lang & Lit SL,Language & Literature,SL,261,7,4.2,11.0
+Spanish A: Literature HL,Language & Literature,HL,2686,7,1.2,32.0
+Spanish A: Literature SL,Language & Literature,SL,368,7,3.0,11.0
+Turkish A: Literature HL,Language & Literature,HL,241,7,13.7,33.0
+Turkish A: Literature SL,Language & Literature,SL,398,7,14.8,59.0
+Latin HL,Language Acquisition,HL,16,7,37.5,6.0
+Latin SL,Language Acquisition,SL,65,7,21.5,14.0
+English ab initio SL,Language Acquisition,SL,122,7,15.6,19.0
+French ab initio SL,Language Acquisition,SL,759,7,11.9,90.0
+Indonesian ab initio SL,Language Acquisition,SL,151,7,16.6,25.0
+Japanese ab initio SL,Language Acquisition,SL,75,7,24.0,18.0
+Mandarin ab initio SL,Language Acquisition,SL,171,7,40.4,69.0
+Spanish ab initio SL,Language Acquisition,SL,1177,7,14.8,174.0
+Chinese B HL,Language Acquisition,HL,161,7,64.6,104.0
+Chinese B SL,Language Acquisition,SL,1457,7,61.3,893.0
+English B HL,Language Acquisition,HL,8820,7,4.3,379.0
+English B SL,Language Acquisition,SL,1183,7,7.0,83.0
+French B HL,Language Acquisition,HL,223,7,15.2,34.0
+French B SL,Language Acquisition,SL,829,7,13.6,113.0
+German B HL,Language Acquisition,HL,604,7,9.6,58.0
+German B SL,Language Acquisition,SL,194,7,10.8,21.0
+Indonesian B SL,Language Acquisition,SL,23,7,13.0,3.0
+Japanese B HL,Language Acquisition,HL,55,7,52.7,29.0
+Japanese B SL,Language Acquisition,SL,198,7,20.7,41.0
+Malay B SL,Language Acquisition,SL,96,7,28.1,27.0
+Spanish B HL,Language Acquisition,HL,78,7,24.4,19.0
+Spanish B SL,Language Acquisition,SL,193,7,21.8,42.0
+Tamil B SL,Language Acquisition,SL,146,7,47.9,70.0
+Brazilian Social Studies SL,Individuals & Societies,SL,82,7,4.9,4.0
+Business Management HL,Individuals & Societies,HL,3609,7,10.1,365.0
+Business Management SL,Individuals & Societies,SL,2661,7,6.9,184.0
+Digital Society HL,Individuals & Societies,HL,891,7,1.7,15.0
+Digital Society SL,Individuals & Societies,SL,952,7,0.4,4.0
+Economics HL,Individuals & Societies,HL,2266,7,18.3,415.0
+Economics SL,Individuals & Societies,SL,1151,7,17.2,198.0
+Geography HL,Individuals & Societies,HL,657,7,16.1,106.0
+Geography SL,Individuals & Societies,SL,382,7,17.3,66.0
+Global Politics HL,Individuals & Societies,HL,655,7,3.5,23.0
+Global Politics SL,Individuals & Societies,SL,609,7,1.5,9.0
+History HL,Individuals & Societies,HL,4997,7,2.6,130.0
+History SL,Individuals & Societies,SL,1826,7,3.9,71.0
+Philosophy HL,Individuals & Societies,HL,180,7,3.3,6.0
+Philosophy SL,Individuals & Societies,SL,139,7,7.9,11.0
+Psychology HL,Individuals & Societies,HL,1304,7,13.0,170.0
+Psychology SL,Individuals & Societies,SL,495,7,8.9,44.0
+Social & Cultural Anthropology HL,Individuals & Societies,HL,62,7,22.6,14.0
+Social & Cultural Anthropology SL,Individuals & Societies,SL,51,7,7.8,4.0
+Biology HL,Sciences,HL,3355,7,13.7,460.0
+Biology SL,Sciences,SL,5123,7,4.2,215.0
+Chemistry HL,Sciences,HL,2907,7,31.9,927.0
+Chemistry SL,Sciences,SL,3099,7,11.9,369.0
+Computer Science HL,Sciences,HL,369,7,13.8,51.0
+Computer Science SL,Sciences,SL,350,7,4.6,16.0
+Design Technology HL,Sciences,HL,183,7,2.2,4.0
+Design Technology SL,Sciences,SL,221,7,0.0,0.0
+Physics HL,Sciences,HL,2354,7,24.8,584.0
+Physics SL,Sciences,SL,2327,7,9.4,219.0
+"Sports, Exercise & Health Science HL",Sciences,HL,500,7,20.0,100.0
+"Sports, Exercise & Health Science SL",Sciences,SL,713,7,4.6,33.0
+Maths: Analysis & Approaches HL,Mathematics,HL,3389,7,24.3,824.0
+Maths: Analysis & Approaches SL,Mathematics,SL,7900,7,7.6,600.0
+Maths: Applications & Interpretation HL,Mathematics,HL,642,7,8.1,52.0
+Maths: Applications & Interpretation SL,Mathematics,SL,5400,7,3.0,162.0
+Dance HL,The Arts,HL,81,7,40.7,33.0
+Dance SL,The Arts,SL,105,7,1.0,1.0
+Film HL,The Arts,HL,227,7,16.3,37.0
+Film SL,The Arts,SL,91,7,4.4,4.0
+Literary Arts SL,The Arts,SL,15,7,20.0,3.0
+Music HL,The Arts,HL,261,7,15.7,41.0
+Music SL,The Arts,SL,149,7,3.4,5.0
+Theatre HL,The Arts,HL,260,7,31.9,83.0
+Theatre SL,The Arts,SL,273,7,5.5,15.0
+Visual Arts HL,The Arts,HL,885,7,2.4,21.0
+Visual Arts SL,The Arts,SL,1366,7,0.8,11.0
+Environmental Systems & Societies SL,Interdisciplinary,SL,2514,7,3.4,85.0
+Literature & Performance SL,Interdisciplinary,SL,28,7,0.0,0.0
