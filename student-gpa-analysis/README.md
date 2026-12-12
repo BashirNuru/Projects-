@@ -1,4 +1,4 @@
-# What Drives Student GPA? A Data Science and GIS Project
+# What Drives Student GPA?
 
 **Author:** Bashir Omondi Nuru
 
