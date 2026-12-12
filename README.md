@@ -1,7 +1,13 @@
-# Projects
+# Data science projects by Bashir Omondi Nuru
 
-Data science projects by Bashir Nuru.
+Education data, exam results and energy access, analysed with Python. Each project has its own repository with the data, notebook, charts and a write-up of the findings.
 
-| Project | Description |
-|---|---|
-| [IB DP November 2025 results analysis](ib-dp-nov2025-results-analysis/) | CRISP-DM analysis of the IB Diploma Programme November 2025 statistical bulletin: data extracted from a scanned PDF, regional comparison, best and worst subjects, HL vs SL, clustering. |
+| Project | What it answers | Methods |
+|---|---|---|
+| [Who gets the grades? A-level attainment in England](https://github.com/BashirNuru/a-level-attainment-analysis) | How big is the disadvantage gap, and what predicts results and value added across 1,533 schools? | Time series, non-parametric tests, weighted least squares, k-means |
+| [IB Diploma November 2025 results](https://github.com/BashirNuru/ib-dp-nov2025-results-analysis) | How do the three IB regions compare, and which subjects do well or badly? | PDF extraction, CRISP-DM, chi-square, Wilcoxon, clustering |
+| [KCSE 2025 analysis](https://github.com/BashirNuru/Learning) | Where are Kenya's gender, age and school-type gaps in KCSE? | PDF extraction, validation, chi-square, OLS, k-means, PCA |
+| [Access to electricity, 1990–2024](https://github.com/BashirNuru/Electricity-access) | Which countries will miss SDG 7.1, and how does Kenya compare in East Africa? | World Bank data, EDA, trend projection |
+| [Predicting forest-fire size](https://github.com/BashirNuru/forest-fires-regression) | Can weather readings predict how big a fire will get? | OLS, Ridge, Lasso, logistic regression, cross-validation |
+| [Aviation accidents analysis](https://github.com/BashirNuru/Summative-) | Which aircraft makes and models are least likely to be destroyed, or to leave occupants seriously hurt, in an accident? | Data cleaning, EDA (Moringa School project) |
+| [SQL summative lab](https://github.com/BashirNuru/Moringa-Assignments) | Business questions answered with SQL queries on a sales database | SQL, SQLite, pandas (Moringa School project) |
