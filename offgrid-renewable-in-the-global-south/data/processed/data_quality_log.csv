@@ -1,0 +1,9 @@
+check,result
+raw rows,53004
+missing values (dropped),42
+  of which derived aggregate rows,42
+"negative values (set to 0, flagged)",3
+duplicate country-indicator-year rows,0
+clean rows,52962
+countries,152
+years,2000-2024
