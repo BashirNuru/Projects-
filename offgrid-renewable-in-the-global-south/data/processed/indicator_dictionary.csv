@@ -1,0 +1,43 @@
+irena_technology,indicator,theme,role,parent
+Solar home systems (SHS 11-50 W),SHS 11-50 W,electricity_capacity,headline,
+Solar home systems (SHS >50 W),SHS >50 W,electricity_capacity,headline,
+Solar lights (<11 W),Solar lights <11 W,electricity_capacity,headline,
+Solar mini-grids,Solar mini-grids,electricity_capacity,headline,
+Solar pumps,Solar pumps,electricity_capacity,headline,
+Other off-grid solar PV,Other solar PV,electricity_capacity,headline,
+Hydropower,Hydropower,electricity_capacity,headline,
+Onshore wind energy,Onshore wind,electricity_capacity,headline,
+Other solid biofuels (electricity),Solid biofuels,electricity_capacity,headline,
+Biogas (electricity),Biogas power,electricity_capacity,headline,
+Solar lights and solar home systems (SHS),Lights + SHS (derived),electricity_capacity,aggregate,
+Solar pumps (agriculture),Pumps: agriculture,electricity_capacity,component,Solar pumps
+Solar pumps (public water supply),Pumps: public water,electricity_capacity,component,Solar pumps
+Solar cookers,Solar cookers,cooking_capacity,headline,
+Ethanol cookers,Ethanol cookers,cooking_capacity,headline,
+Number of people using solar lights (<11 W),Solar lights <11 W,electricity_access,headline,
+Number of people using SHS (11-50 W),SHS 11-50 W,electricity_access,headline,
+Number of people using SHS (>50 W),SHS >50 W,electricity_access,headline,
+Number of people connected to solar mini-grids (Tier 1),Mini-grid Tier 1,electricity_access,headline,
+Number of people connected to solar mini-grids (Tier 2+),Mini-grid Tier 2+,electricity_access,headline,
+Number of people connected to hydropower,Hydropower,electricity_access,headline,
+Number of people using biogas electricity,Biogas power,electricity_access,headline,
+Number of people using biogas for cooking,Biogas cooking,cooking_access,headline,
+Number of people served by solar cookers,Solar cookers,cooking_access,headline,
+Number of people served by ethanol cookers,Ethanol cookers,cooking_access,headline,
+Total biogas production,Total biogas,biogas,aggregate,
+Production of biogas for cooking,Cooking,biogas,headline,
+Production of biogas for agriculture,Agriculture,biogas,headline,
+Production of biogas for industry,Industry,biogas,headline,
+Production of biogas for commercial and public services,Commercial/public,biogas,headline,
+Production of biogas for off-grid electricity,Electricity,biogas,headline,
+Other off-grid solar PV (of which agriculture),PV: agriculture,electricity_capacity,component,Other solar PV
+Other off-grid solar PV (of which commercial/public),PV: commercial/public,electricity_capacity,component,Other solar PV
+Other off-grid solar PV (of which communication),PV: communication,electricity_capacity,component,Other solar PV
+Other off-grid solar PV (of which education),PV: education,electricity_capacity,component,Other solar PV
+Other off-grid solar PV (of which health),PV: health,electricity_capacity,component,Other solar PV
+Other off-grid solar PV (of which industry),PV: industry,electricity_capacity,component,Other solar PV
+Other off-grid solar PV (of which multi-purpose),PV: multi-purpose,electricity_capacity,component,Other solar PV
+Other off-grid solar PV (of which not specified),PV: not specified,electricity_capacity,component,Other solar PV
+Other off-grid solar PV (of which public lighting),PV: public lighting,electricity_capacity,component,Other solar PV
+Other off-grid solar PV (of which residential),PV: residential,electricity_capacity,component,Other solar PV
+Other off-grid solar PV (of which tourism),PV: tourism,electricity_capacity,component,Other solar PV
