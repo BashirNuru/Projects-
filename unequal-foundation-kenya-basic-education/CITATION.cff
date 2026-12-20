@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it as below, and cite the KNBS census report as the data source."
+title: "Unequal Foundation – County Disparities in Kenya's Basic Education Resources"
+authors:
+  - family-names: Nuru
+    given-names: Bashir Omondi
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/BashirNuru/Projects-/tree/main/unequal-foundation-kenya-basic-education"
+references:
+  - type: report
+    title: "2024 Kenya Basic Education School Census Report"
+    authors:
+      - name: "Kenya National Bureau of Statistics"
+    year: 2026
+    url: "https://www.knbs.or.ke/wp-content/uploads/2026/11/2024-Kenya-School-Census-Report.pdf"

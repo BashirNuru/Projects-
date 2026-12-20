@@ -1,0 +1,19 @@
+T2.2 PrePrimary: county sum = 44,588
+T2.2 Primary: county sum = 39,146
+T2.2 Junior: county sum = 26,743
+T2.2 Secondary: county sum = 10,930
+T4.2 PrePrimary: county sum - national = 0
+T4.2 Primary: county sum - national = 0
+T4.2 Junior: county sum - national = 0
+T4.2 Secondary: county sum - national = 0
+T4.2 PreVocational: county sum - national = 0
+T4.2 International: county sum - national = 0.0
+T4.2 printed 'All Levels' differs from component sum in: ['Meru', 'Kitui', 'Bomet', 'Kisii'] (source inconsistency; total recomputed from components)
+t9_5_primary_lighting_energy.csv: primary school counts match T2.2 for all 47 counties = True
+t8_3_primary_water.csv: primary school counts match T2.2 for all 47 counties = True
+t10_12_primary_internet.csv: school-weighted county % = 26.5 vs national 26.5
+t10_8_primary_computers.csv: school-weighted county % = 65.8 vs national 65.8
+T2.5 ownership: all columns sum to national; public+private by level match T2.2 = True
+T2.5 vs T10.12: 74 primary schools classified differently as public/private (source inconsistency; T2.5 used for ownership counts)
+T2.7 international schools: 16 counties, sum = 156 vs national 156 (other counties have none)
+ALL CHECKS PASSED: True

@@ -1,0 +1,48 @@
+County,region,profile,SRI,SRI_rank,SRI_pca,electrified_pct,pri_internet_pct,pri_computers_public_pct,pri_improved_water_pct,pri_handwash_pct,ltr_primary_public,ltr_junior_public,pri_solar_any_pct,pri_no_lighting_pct,pri_meals_public_pct
+Nyeri,Central,Staffed & electrified,80.6,1,81.074947905655,97.5,29.0,96.0,99.4,59.5,19,52,0.6,2.3,56.0
+Machakos,Eastern,Staffed & electrified,78.3,2,77.20830561361333,84.39999999999999,36.6,90.1,93.0,70.5,18,52,3.9,14.0,41.7
+Kiambu,Central,"Connected, teacher-stretched",77.1,3,81.2537249151705,90.1,61.1,84.9,96.2,70.9,30,73,0.7,9.0,45.6
+Embu,Eastern,Staffed & electrified,74.6,4,76.20983689964207,91.0,30.9,92.2,94.2,58.7,16,72,2.5,8.7,58.4
+Tharaka-Nithi,Eastern,Staffed & electrified,74.4,5,71.66488054702894,80.89999999999999,26.3,91.2,86.5,67.2,13,51,11.3,12.8,71.5
+Kisumu,Nyanza,Staffed & electrified,73.3,6,72.32212751220057,86.5,16.6,87.0,96.3,79.7,27,42,0.7,12.9,19.8
+Taita/Taveta,Coast,"Connected, teacher-stretched",73.0,7,75.2858191252929,87.6,44.3,84.3,95.2,61.5,20,79,5.8,10.8,94.3
+Murang'a,Central,Staffed & electrified,72.4,8,74.73270012273971,92.19999999999999,28.2,93.9,97.8,53.1,22,71,0.2,6.6,19.1
+Makueni,Eastern,Staffed & electrified,72.1,9,69.46338885678864,89.8,14.4,89.2,93.4,56.5,15,50,10.3,8.8,19.4
+Nakuru,Rift Valley,"Connected, teacher-stretched",70.7,10,70.07130749074564,83.5,39.3,82.7,96.8,61.2,29,54,2.8,14.9,28.2
+Kisii,Nyanza,Staffed & electrified,69.8,11,70.72858977292029,88.3,27.7,93.5,91.6,54.9,24,63,0.7,10.0,38.1
+Meru,Eastern,Staffed & electrified,68.8,12,67.53872599476045,87.1,22.2,87.8,95.5,50.7,21,58,2.9000000000000004,11.3,55.2
+Homa Bay,Nyanza,Staffed & electrified,67.9,13,64.88293530522061,74.2,19.4,91.8,85.2,72.3,27,38,5.5,21.6,11.3
+Nairobi City,Nairobi,"Connected, teacher-stretched",67.4,14,73.54139866760421,87.60000000000001,55.1,72.6,96.1,88.4,46,75,2.5,9.6,87.6
+Elgeyo/Marakwet,Rift Valley,Staffed & electrified,67.4,14,61.009596918735575,84.5,19.4,84.4,93.5,36.6,17,38,2.8000000000000003,12.1,59.6
+Kericho,Rift Valley,Staffed & electrified,67.2,16,63.21326272562781,84.8,24.8,82.4,86.7,54.8,20,45,0.7,13.4,19.1
+Laikipia,Rift Valley,Staffed & electrified,65.7,17,67.94953862943814,86.0,33.1,90.8,92.3,45.2,23,81,15.7,9.4,35.3
+Nyandarua,Central,Staffed & electrified,65.6,18,69.27484368206542,90.7,24.5,96.0,97.1,37.3,22,88,1.2,8.0,11.4
+Bomet,Rift Valley,Staffed & electrified,65.3,19,60.44669421762752,85.4,21.2,82.9,94.9,37.5,22,43,0.8999999999999999,14.0,7.8
+Kirinyaga,Central,"Connected, teacher-stretched",65.3,19,75.3694387724422,87.4,46.7,91.6,93.3,52.6,20,132,0.0,12.3,7.1
+Bungoma,Western,Staffed & electrified,64.0,21,66.22208490620821,89.0,25.6,84.2,91.0,64.1,32,67,2.9000000000000004,9.2,39.2
+Siaya,Nyanza,Staffed & electrified,63.8,22,63.704236785873654,81.19999999999999,14.3,83.3,90.4,74.1,29,57,2.3,17.4,18.4
+Uasin Gishu,Rift Valley,Staffed & electrified,62.6,23,60.91438324276765,84.0,19.0,81.9,94.4,45.0,21,65,0.4,15.1,39.7
+Busia,Western,"Connected, teacher-stretched",61.6,24,63.26347336525875,87.2,27.2,79.3,91.1,60.8,31,71,3.1,11.9,31.0
+Nyamira,Nyanza,Staffed & electrified,61.3,25,65.01358481842668,86.60000000000001,14.0,96.0,79.9,59.3,20,87,0.2,13.4,24.6
+Nandi,Rift Valley,Staffed & electrified,61.2,26,58.468885087431865,87.89999999999999,12.6,89.4,84.0,38.5,19,56,0.8,11.4,37.3
+Mombasa,Coast,"Connected, teacher-stretched",61.1,27,64.97127896398564,85.3,48.4,69.2,88.4,77.3,40,77,1.2000000000000002,12.8,31.3
+Migori,Nyanza,Staffed & electrified,59.7,28,58.156680356946794,73.9,12.6,85.9,86.0,67.3,30,53,3.2,23.7,6.9
+Kajiado,Rift Valley,"Connected, teacher-stretched",59.0,29,55.64431019439175,76.8,35.1,66.7,89.9,54.9,27,59,17.6,18.8,75.0
+Kakamega,Western,Staffed & electrified,58.8,30,58.22619344539917,84.5,12.7,80.6,90.7,58.4,31,59,1.0,14.6,56.3
+Trans Nzoia,Rift Valley,Staffed & electrified,56.3,31,58.30241349903439,86.5,20.6,86.1,92.8,40.5,34,75,1.7999999999999998,12.6,24.4
+Baringo,Rift Valley,Off-grid & under-resourced,53.3,32,44.08024027842488,74.1,7.0,79.2,74.5,33.4,15,38,16.6,21.3,83.3
+Kitui,Eastern,Off-grid & under-resourced,52.4,33,44.35609562075906,58.5,13.0,78.0,78.3,45.3,17,50,24.6,30.8,45.0
+Narok,Rift Valley,Off-grid & under-resourced,52.4,33,45.61745956999034,60.199999999999996,20.6,76.0,87.4,44.8,31,43,26.5,25.9,25.0
+Vihiga,Western,Staffed & electrified,51.9,35,49.325656465854344,93.0,9.0,78.9,80.7,31.3,25,60,0.8,6.7,43.4
+Lamu,Coast,Off-grid & under-resourced,50.0,36,43.785578829233394,60.5,18.7,61.9,95.7,43.2,23,66,15.9,30.2,78.8
+Isiolo,Eastern,Off-grid & under-resourced,46.0,37,43.064043646332436,67.5,17.8,81.8,81.5,22.3,23,79,26.1,19.1,90.9
+Kilifi,Coast,"Connected, teacher-stretched",43.9,38,47.11998286878062,76.9,27.8,65.1,92.9,45.7,41,97,10.5,17.9,13.9
+Tana River,Coast,Off-grid & under-resourced,41.7,39,40.86542977232214,74.4,19.2,71.8,74.0,37.0,28,86,33.300000000000004,22.4,94.9
+Samburu,Rift Valley,Off-grid & under-resourced,39.4,40,37.90786885680298,61.2,21.0,61.0,89.9,39.9,33,91,41.1,27.0,99.0
+Garissa,North Eastern,Off-grid & under-resourced,38.9,41,30.525297443375997,61.9,18.5,56.8,86.0,25.1,32,54,39.3,22.3,95.0
+Kwale,Coast,Off-grid & under-resourced,36.3,42,36.63220882425456,73.2,25.8,57.1,85.4,37.6,41,91,15.3,24.7,13.1
+Marsabit,Eastern,Off-grid & under-resourced,35.3,43,35.9706384004646,46.4,13.5,70.9,98.2,28.8,31,116,17.2,49.6,96.0
+Mandera,North Eastern,Off-grid & under-resourced,34.1,44,22.96280252539925,36.5,6.4,58.0,94.1,31.7,38,44,47.0,31.7,98.8
+West Pokot,Rift Valley,Off-grid & under-resourced,32.8,45,19.352943471131255,49.6,8.5,63.3,61.0,22.3,21,40,44.0,23.8,78.3
+Wajir,North Eastern,Off-grid & under-resourced,26.0,46,19.53091867394072,53.800000000000004,6.8,52.8,85.9,23.1,41,70,42.7,33.9,93.6
+Turkana,Rift Valley,Off-grid & under-resourced,23.4,47,17.31521214116538,31.0,19.9,66.2,75.3,25.1,44,75,52.9,26.3,98.8
