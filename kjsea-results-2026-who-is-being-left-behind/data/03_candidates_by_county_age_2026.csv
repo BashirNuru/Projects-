@@ -1,0 +1,49 @@
+county,age_13_below,age_14_15,age_16_17,age_18_above,total,note
+Taita Taveta,75,5883,2820,264,9042,
+Kwale,209,6467,13138,6627,26441,
+Mombasa,371,13241,7844,1463,22919,
+Kilifi,412,13551,27091,13573,54627,"total read as 53,600; replaced with sum of components"
+Tana River,314,1829,2594,1163,5900,
+Lamu,62,1744,1867,693,4366,
+Nyandarua,290,11658,3368,195,15511,
+Nyeri,213,13181,2402,132,15928,
+Kirinyaga,188,9258,2256,138,11840,
+Murang'a,534,20531,3909,203,25177,
+Kiambu,663,39347,8114,627,48751,"total read as 47,834; replaced with sum of components"
+Machakos,905,27240,7749,571,36465,"total read as 35,441; replaced with sum of components"
+Kitui,1125,18981,12009,1682,33797,
+Embu,372,10588,2391,127,13478,
+Meru,865,20441,11237,1512,34055,
+Marsabit,560,3067,2527,852,7006,
+Isiolo,280,1749,1607,461,4097,
+Makueni,797,19690,6526,444,27457,
+Tharaka Nithi,237,7818,3071,484,11610,
+Nairobi,1880,58996,16284,1891,79051,"total read as 77,564; replaced with sum of components"
+Turkana,616,4204,6759,3343,14922,
+Samburu,495,2537,2015,462,5509,
+Trans Nzoia,1066,14360,11305,1725,28456,
+West Pokot,1831,8196,5918,776,16721,
+Bomet,2154,15535,7538,922,26149,
+Uasin Gishu,686,16325,9538,1306,27855,
+Nakuru,1507,39045,15697,1792,58041,"total read as 56,950; replaced with sum of components"
+Kericho,2138,15890,7029,859,25916,
+Nandi,553,13559,10363,1763,26238,
+Laikipia,203,8395,3232,572,12402,
+Kajiado,1166,15508,8466,1929,27069,
+Narok,2991,15414,13891,3521,35817,
+Baringo,1992,10869,3475,476,16812,
+Elgeyo Marakwet,502,7710,5066,605,13883,
+Busia,644,10667,13026,3684,28021,
+Bungoma,3084,25573,20851,3521,53029,"total read as 52,032; replaced with sum of components | differs from Table 2 total 52,929"
+Kakamega,1489,29950,25485,4638,61562,"total read as 60,404; replaced with sum of components"
+Vihiga,322,9899,6776,1002,17999,
+Kisumu,1012,16174,14314,2306,33806,
+Kisii,2177,20408,13378,2399,38362,"total read as 37,641; replaced with sum of components"
+Homa Bay,2048,14941,17170,3797,37956,"total read as 37,242; replaced with sum of components"
+Siaya,894,13559,14787,2341,31581,
+Nyamira,983,9337,6082,875,17277,
+Migori,2183,14350,15939,4014,36486,"total read as 35,800; replaced with sum of components"
+Garissa,284,1631,3370,3410,8695,
+Wajir,536,2579,2563,1198,6876,
+Mandera,391,2074,3405,1992,7862,
+National,44299,663949,406242,88330,1202720,"As printed by KNEC: age bands sum to 1,202,820, 100 more than the 1,202,720 who sat (gap is in Bungoma)"

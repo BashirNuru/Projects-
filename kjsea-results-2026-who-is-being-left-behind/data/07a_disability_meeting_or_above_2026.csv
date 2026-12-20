@@ -1,0 +1,12 @@
+learning_area,hearing_impairment_pct,low_vision_pct,physical_disability_pct,visual_impairment_pct,total_pct,note
+English,13.39,42.00,32.81,22.02,28.91,
+Kiswahili,28.89,49.24,37.81,7.34,39.84,
+Mathematics,24.20,19.69,4.59,8.59,16.97,Row labels offset in KNEC PDF; category mapping uncertain (last category = Blind)
+Kenyan Sign Language,10.38,,,,10.38,
+Integrated Science,25.45,57.86,48.77,31.19,43.46,
+Agriculture,26.79,65.09,58.54,45.87,50.34,
+Social Studies,14.40,45.06,39.30,38.53,33.34,
+Christian Religious Education,10.66,43.92,36.54,38.46,30.95,
+Islamic Religious Education,22.50,51.11,45.12,0.00,36.79,
+Creative Arts and Sports,22.66,59.11,49.74,38.53,43.62,
+Pre-Technical Studies,40.75,33.48,28.44,15.07,29.62,Last category labelled Blind

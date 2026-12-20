@@ -1,0 +1,19 @@
+KJSEA 2026 national results - CSV extract
+Source: Kenya National Examinations Council (KNEC), "2026 KJSEA Assessment Essential Statistics"
+https://www.knec.ac.ke/wp-content/uploads/2026/12/2026_KJSEA_Essenstial_Statistics.pdf
+Extracted 20 Dec 2026. Numbers have no thousands separators; percentages are in percent.
+
+01  Table 1 - registered and sat, by gender (2026)
+02  Table 2 - candidates by county and gender (2026 and 2025)
+03  Table 3 - candidates by county and age band (2026)
+04  Table 4 - centres and candidates by county, public/private (2026)
+05  Table 5 - performance by learning area: EE/ME/AE/BE shares, % meeting expectations or above, by gender (2026; 2025 has no gender split)
+06  Table 6 - % meeting expectations or above by age band (2026)
+07a Table 7 - % meeting expectations or above by disability type (2026)
+07b Table 7 - candidates with disabilities (2026 by type; 2025 total only)
+
+EE = Exceeding, ME = Meeting, AE = Approaching, BE = Below expectations (EE1+EE2 and BE1+BE2 combined).
+
+The PDF was read with a page-reading tool, not downloaded. Rows that were corrected
+or that disagree with other tables carry a "note" column. Check flagged rows against
+the PDF before you publish them.

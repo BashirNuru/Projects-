@@ -1,0 +1,49 @@
+county,public_centres,private_centres,total_centres,public_candidates,private_candidates,total_candidates,note
+Taita Taveta,199,18,217,8485,557,9042,
+Kwale,407,65,472,24589,1852,26441,
+Mombasa,100,237,337,15509,7410,22919,
+Kilifi,527,145,672,50232,4395,54627,"total read as 53,600; replaced with sum of components"
+Tana River,150,9,159,5644,256,5900,
+Lamu,90,8,98,4141,225,4366,
+Nyandarua,334,57,391,14091,1420,15511,
+Nyeri,339,63,402,13645,2283,15928,
+Kirinyaga,195,60,255,10003,1837,11840,
+Murang'a,487,77,564,22621,2556,25177,
+Kiambu,458,357,815,37313,11438,48751,"total read as 47,834; replaced with sum of components"
+Machakos,761,180,941,30770,5695,36465,"total read as 35,441; replaced with sum of components"
+Kitui,990,65,1055,32169,1628,33797,
+Embu,339,50,389,12439,1039,13478,
+Meru,684,137,821,30138,3917,34055,
+Marsabit,146,24,170,6219,787,7006,
+Isiolo,79,23,102,3433,664,4097,
+Makueni,841,61,902,25993,1464,27457,
+Tharaka Nithi,329,37,366,10956,654,11610,
+Nairobi,213,790,1003,51188,27863,79051,"total read as 77,564; replaced with sum of components"
+Turkana,217,40,257,9790,5132,14922,
+Samburu,108,9,117,5301,208,5509,
+Trans Nzoia,365,124,489,24927,3529,28456,
+West Pokot,484,32,516,15722,999,16721,
+Bomet,481,111,592,22853,3296,26149,
+Uasin Gishu,459,176,635,22730,5125,27855,
+Nakuru,710,264,974,48600,9441,58041,"total read as 56,950; replaced with sum of components"
+Kericho,509,118,627,22005,3911,25916,
+Nandi,579,64,643,24513,1725,26238,
+Laikipia,271,45,316,10806,1596,12402,
+Kajiado,399,237,636,20033,7036,27069,
+Narok,668,105,773,32697,3120,35817,
+Baringo,504,43,547,15240,1572,16812,
+Elgeyo Marakwet,359,40,399,12790,1093,13883,
+Busia,432,48,480,26521,1500,28021,
+Bungoma,740,115,855,49886,3143,53029,"total read as 52,032; replaced with sum of components | differs from Table 2 total 52,929"
+Kakamega,883,113,996,58257,3305,61562,"total read as 60,404; replaced with sum of components"
+Vihiga,373,30,403,17031,968,17999,
+Kisumu,606,95,701,31242,2564,33806,
+Kisii,640,122,762,35123,3239,38362,"total read as 37,641; replaced with sum of components"
+Homa Bay,791,108,899,34841,3115,37956,"total read as 37,242; replaced with sum of components"
+Siaya,641,42,683,30697,884,31581,
+Nyamira,400,53,453,15774,1503,17277,
+Migori,625,100,725,33694,2792,36486,"total read as 35,800; replaced with sum of components"
+Garissa,119,91,210,4708,3987,8695,
+Wajir,177,17,194,6464,412,6876,
+Mandera,186,27,213,7054,808,7862,
+National,20394,4832,25226,1048988,153943,1202720,"As printed by KNEC: public 1,048,988 + private 153,943 = 1,202,931, not 1,202,720; county public figures sum to 1,048,877 (Bungoma public likely 100 too high)"
