@@ -5,7 +5,7 @@ Education data, exam results, AI in education and energy access, analysed with P
 | Folder | What it covers | Projects |
 |---|---|---|
 | 🤖 [AI AND EDUCATION](AI%20AND%20EDUCATION/) | How AI is used in teaching and learning, whether schools are ready for it, and how AI policy is being implemented | 3 |
-| 🎓 [EDUCATION DATA ANALYSIS](EDUCATION%20DATA%20ANALYSIS/) | Exam results, educational equity, school resources and education spending in Kenya, Africa and the UK | 8 |
+| 🎓 [EDUCATION DATA ANALYSIS](EDUCATION%20DATA%20ANALYSIS/) | Exam results, educational equity, school resources and education spending in Kenya, Africa, the UK and the world | 12 |
 | ⚡ [ENERGY ACCESS](ENERGY%20ACCESS/) | Electricity access and off-grid renewable energy in the Global South and East Africa | 2 |
 
 ## 🤖 AI and Education
@@ -28,6 +28,10 @@ Education data, exam results, AI in education and energy access, analysed with P
 | [KCSE 2025 analysis](https://github.com/BashirNuru/Learning) | Where are Kenya's gender, age and school-type gaps in KCSE? | PDF extraction, validation, chi-square, OLS, k-means, PCA |
 | [Public education spending in Africa](https://github.com/BashirNuru/africa-education-spending-analysis) | How many of Africa's 54 countries meet the 4–6% of GDP education benchmark, and do regions differ? | UNESCO UIS data, data-quality checks, Kruskal-Wallis, Mann-Whitney, Wilcoxon |
 | [Early childhood, private schooling and STEM in Africa](https://github.com/BashirNuru/africa-early-childhood-private-schooling-stem) | How does Africa compare with the world on pre-primary enrolment, private schooling and the STEM gender gap? Does private provision fill the early-childhood gap? | UNESCO UIS SDMX data (225 countries), data cleaning, Mann-Whitney, Wilcoxon, Spearman, gender parity index |
+| [World Status of Education](https://github.com/BashirNuru/world-education-analytics) | Where does the world stand on completion, out-of-school children, learning, equity and finance, and what predicts completion? (UNESCO UIS 2026, 217 economies, 2000–2025) | Data engineering, EDA, clustering typology, LightGBM with SHAP, conformal prediction |
+| [IB vs Cambridge IGCSE/A Level in Africa](https://github.com/BashirNuru/africa-ib-cambridge-curricula) | How far do the IB and Cambridge curricula reach into African school systems compared with national curricula? (219 IB schools in 40 countries) | Multi-source data compilation with source tracking, comparative analysis |
+| [Cambridge IGCSE June 2026 results](https://github.com/BashirNuru/igcse-june-2026-results) | How do 58 IGCSE subjects compare on pass rates, top grades and ungraded shares, and how have 23 subjects changed since 2024? | PDF extraction to tidy CSVs, subject comparison, grading-scale comparison, trend analysis |
+| [State of Basic Education in Kenya: audit FY2024/25](https://github.com/BashirNuru/kenya-basic-education-audit-2025) | How does Kenya fund and deliver public basic education, according to the Auditor-General's report? (Kshs 92.8 bn of capitation on unverified enrolment) | OCR extraction of a 194-page scanned report, page-referenced dataset, financial analysis |
 
 ## ⚡ Energy Access
 
