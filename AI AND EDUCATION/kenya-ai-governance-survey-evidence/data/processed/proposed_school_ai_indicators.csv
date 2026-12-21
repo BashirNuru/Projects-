@@ -1,0 +1,10 @@
+dimension,proposed_school_indicator,comparable_evidence_in_this_dataset,suggested_source
+Adoption,"Teachers using AI tools for planning, marking or teaching",IND06 · organisations using AI (99%),Teacher survey
+Adoption,"Learners using AI for schoolwork, by level",IND35 · university students using AI (90%),Learner survey
+Governance,School has a written AI acceptable-use policy,IND02 · organisations with an AI policy (25%),Head-teacher survey
+Governance,Named staff member responsible for AI and data protection,IND03 · no AI risk owner (80%),Head-teacher survey
+Governance,School registered with the ODPC as a data controller,"Policy context · 15,000+ registrations (all sectors)",ODPC register
+Capacity,Teachers trained in AI use and AI ethics,IND05 · no structured AI training (63%),TSC / CEMASTEA records
+Safeguarding,Content filtering and online-safety measures in place,Census Ch.10 · 13.8% of connected schools have none,School census
+Safeguarding,Procedure to report AI-related harm to learners,IND04 · no incident capacity (70%),Head-teacher survey
+Data protection,Parents informed how learner data is used by AI tools,IND28 · adults who understand data use (36%),Parent survey
