@@ -1,22 +1,45 @@
 # Data science projects by Bashir Omondi Nuru
 
-Education data, exam results and energy access, analysed with Python. Each project has its own repository with the data, notebook, charts and a write-up of the findings.
+Education data, exam results, AI in education and energy access, analysed with Python. Projects are grouped into three folders. Projects inside this repository open in place; the others link to their own repositories.
+
+| Folder | What it covers | Projects |
+|---|---|---|
+| 🤖 [AI AND EDUCATION](AI%20AND%20EDUCATION/) | How AI is used in teaching and learning, whether schools are ready for it, and how AI policy is being implemented | 3 |
+| 🎓 [EDUCATION DATA ANALYSIS](EDUCATION%20DATA%20ANALYSIS/) | Exam results, educational equity, school resources and education spending in Kenya, Africa and the UK | 8 |
+| ⚡ [ENERGY ACCESS](ENERGY%20ACCESS/) | Electricity access and off-grid renewable energy in the Global South and East Africa | 2 |
+
+## 🤖 AI and Education
 
 | Project | What it answers | Methods |
 |---|---|---|
-| [Who gets the grades? A-level attainment in England](https://github.com/BashirNuru/a-level-attainment-analysis) | How big is the disadvantage gap, and what predicts results and value added across 1,533 schools? | Time series, non-parametric tests, weighted least squares, k-means |
-| [IB Diploma November 2025 results](https://github.com/BashirNuru/ib-dp-nov2025-results-analysis) | How do the three IB regions compare, and which subjects do well or badly? | PDF extraction, CRISP-DM, chi-square, Wilcoxon, clustering |
-| [KCSE 2025 analysis](https://github.com/BashirNuru/Learning) | Where are Kenya's gender, age and school-type gaps in KCSE? | PDF extraction, validation, chi-square, OLS, k-means, PCA |
-| [KJSEA RESULTS 2026 - WHO IS BEING LEFT BEHIND](kjsea-results-2026-who-is-being-left-behind/) | Which Grade 9 learners and counties are falling behind in Kenya's 2026 KJSEA, and where should interventions go first? | PDF extraction and validation, indirect age standardisation, k-means, weighted priority index with sensitivity test |
-| [Unequal Foundation – County Disparities in Kenya's Basic Education Resources](unequal-foundation-kenya-basic-education/) | How unevenly are teachers, electricity, internet, water and public, private and international schools spread across Kenya's 47 counties, and which counties need investment first? (2024 KNBS School Census) | PDF extraction and validation, choropleth mapping, composite index with PCA robustness check, k-means, Spearman correlation |
-| [Public education spending in Africa](https://github.com/BashirNuru/africa-education-spending-analysis) | How many of Africa's 54 countries meet the 4–6% of GDP education benchmark, and do regions differ? | UNESCO UIS data, data-quality checks, Kruskal-Wallis, Mann-Whitney, Wilcoxon |
-| [Early childhood, private schooling and STEM in Africa](https://github.com/BashirNuru/africa-early-childhood-private-schooling-stem) | How does Africa compare with the world on pre-primary enrolment, private schooling and the STEM gender gap? Does private provision fill the early-childhood gap? | UNESCO UIS SDMX data (225 countries), data cleaning, Mann-Whitney, Wilcoxon, Spearman, gender parity index |
-| [Access to electricity, 1990–2024](https://github.com/BashirNuru/Electricity-access) | Which countries will miss SDG 7.1, and how does Kenya compare in East Africa? | World Bank data, EDA, trend projection |
-| [Offgrid renewable in the Global South, 2000–2024](offgrid-renewable-in-the-global-south/) | How fast have off-grid renewables grown, who do they serve, and how does Kenya compare in East Africa? (IRENA data, 152 countries) | Data cleaning of an indicator hierarchy, CAGR, HHI concentration, access-quality index, k-means, PCA, log-linear projection |
-| [Predicting forest-fire size](https://github.com/BashirNuru/forest-fires-regression) | Can weather readings predict how big a fire will get? | OLS, Ridge, Lasso, logistic regression, cross-validation |
-| [Aviation accidents analysis](https://github.com/BashirNuru/Summative-) | Which aircraft makes and models are least likely to be destroyed, or to leave occupants seriously hurt, in an accident? | Data cleaning, EDA (Moringa School project) |
-| [SQL summative lab](https://github.com/BashirNuru/Moringa-Assignments) | Business questions answered with SQL queries on a sales database | SQL, SQLite, pandas (Moringa School project) |
-| [What drives student GPA? Academic, lifestyle and GIS analysis](student-gpa-analysis/) | Do study hours, sleep, stress, attendance or social media predict GPA, and how is GPA built? Includes a Kenya county GIS workflow (simulated locations) | Hypothesis tests, OLS, random forest, cross-validation, GeoPandas, Moran's I, Folium |
 | [Generative AI use and student outcomes](AI%20AND%20EDUCATION/ai-student-impact-analysis/) | How do the amount and purpose of generative AI use, and prompting skill, relate to GPA change, skill retention, anxiety and burnout in 50,000 students? | Effect-size testing, OLS with a quadratic term, logistic regression, random forest, k-means |
 | [Digital readiness and AI adoption in Kenyan schools](AI%20AND%20EDUCATION/kenya-school-digital-readiness/) | How ready are public schools for digital learning across Kenya's 47 counties, and could they adopt AI by 2030 through online, offline or teacher-mediated routes? (2024 KNBS School Census, Chapter 10) | PDF extraction and validation, composite index with PCA sensitivity check, k-means, intervention sizing, scenario analysis |
 | [From strategy to practice: AI policy implementation in Kenya](AI%20AND%20EDUCATION/kenya-ai-governance-survey-evidence/) | How wide is the gap between AI adoption and AI governance in Kenyan organisations, and what does it mean for schools? (7 surveys, 2025–2026) | Evidence compilation and coding, evidence-quality scoring, Wilson confidence intervals, gap metrics |
+
+## 🎓 Education Data Analysis
+
+| Project | What it answers | Methods |
+|---|---|---|
+| [KJSEA RESULTS 2026 - WHO IS BEING LEFT BEHIND](EDUCATION%20DATA%20ANALYSIS/kjsea-results-2026-who-is-being-left-behind/) | Which Grade 9 learners and counties are falling behind in Kenya's 2026 KJSEA, and where should interventions go first? | PDF extraction and validation, indirect age standardisation, k-means, weighted priority index with sensitivity test |
+| [Unequal Foundation – County Disparities in Kenya's Basic Education Resources](EDUCATION%20DATA%20ANALYSIS/unequal-foundation-kenya-basic-education/) | How unevenly are teachers, electricity, internet, water and public, private and international schools spread across Kenya's 47 counties, and which counties need investment first? (2024 KNBS School Census) | PDF extraction and validation, choropleth mapping, composite index with PCA robustness check, k-means, Spearman correlation |
+| [What drives student GPA? Academic, lifestyle and GIS analysis](EDUCATION%20DATA%20ANALYSIS/student-gpa-analysis/) | Do study hours, sleep, stress, attendance or social media predict GPA, and how is GPA built? Includes a Kenya county GIS workflow (simulated locations) | Hypothesis tests, OLS, random forest, cross-validation, GeoPandas, Moran's I, Folium |
+| [Who gets the grades? A-level attainment in England](https://github.com/BashirNuru/a-level-attainment-analysis) | How big is the disadvantage gap, and what predicts results and value added across 1,533 schools? | Time series, non-parametric tests, weighted least squares, k-means |
+| [IB Diploma November 2025 results](https://github.com/BashirNuru/ib-dp-nov2025-results-analysis) | How do the three IB regions compare, and which subjects do well or badly? | PDF extraction, CRISP-DM, chi-square, Wilcoxon, clustering |
+| [KCSE 2025 analysis](https://github.com/BashirNuru/Learning) | Where are Kenya's gender, age and school-type gaps in KCSE? | PDF extraction, validation, chi-square, OLS, k-means, PCA |
+| [Public education spending in Africa](https://github.com/BashirNuru/africa-education-spending-analysis) | How many of Africa's 54 countries meet the 4–6% of GDP education benchmark, and do regions differ? | UNESCO UIS data, data-quality checks, Kruskal-Wallis, Mann-Whitney, Wilcoxon |
+| [Early childhood, private schooling and STEM in Africa](https://github.com/BashirNuru/africa-early-childhood-private-schooling-stem) | How does Africa compare with the world on pre-primary enrolment, private schooling and the STEM gender gap? Does private provision fill the early-childhood gap? | UNESCO UIS SDMX data (225 countries), data cleaning, Mann-Whitney, Wilcoxon, Spearman, gender parity index |
+
+## ⚡ Energy Access
+
+| Project | What it answers | Methods |
+|---|---|---|
+| [Offgrid renewable in the Global South, 2000–2024](ENERGY%20ACCESS/offgrid-renewable-in-the-global-south/) | How fast have off-grid renewables grown, who do they serve, and how does Kenya compare in East Africa? (IRENA data, 152 countries) | Data cleaning of an indicator hierarchy, CAGR, HHI concentration, access-quality index, k-means, PCA, log-linear projection |
+| [Access to electricity, 1990–2024](https://github.com/BashirNuru/Electricity-access) | Which countries will miss SDG 7.1, and how does Kenya compare in East Africa? | World Bank data, EDA, trend projection |
+
+## 🧪 Other data science coursework
+
+| Project | What it answers | Methods |
+|---|---|---|
+| [Predicting forest-fire size](https://github.com/BashirNuru/forest-fires-regression) | Can weather readings predict how big a fire will get? | OLS, Ridge, Lasso, logistic regression, cross-validation |
+| [Aviation accidents analysis](https://github.com/BashirNuru/Summative-) | Which aircraft makes and models are least likely to be destroyed, or to leave occupants seriously hurt, in an accident? | Data cleaning, EDA (Moringa School project) |
+| [SQL summative lab](https://github.com/BashirNuru/Moringa-Assignments) | Business questions answered with SQL queries on a sales database | SQL, SQLite, pandas (Moringa School project) |
