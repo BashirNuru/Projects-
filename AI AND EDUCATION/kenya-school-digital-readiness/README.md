@@ -37,7 +37,7 @@ National averages hide where the gaps are. **This project asks which counties, s
 | S5 | **Connection quality** | Which schools rely on mobile data rather than fixed broadband? |
 | S6 | **Safeguarding lag** | Is online-safety provision keeping pace with connectivity? |
 | S7 | **Sizing the interventions** | How many public schools would each intervention need to reach, and where? |
-| S8 | **Embracing AI** | Could public schools adopt AI by 2030, and by which route: cloud, offline or through teachers? |
+| S8 | **Embracing AI** | Could public schools adopt AI by 2030, and by which route: online, offline or through teachers? |
 
 ## 3. Data
 
@@ -77,7 +77,7 @@ Every county table was checked against the national row: county school counts ad
    Indicators measured only among connected schools are shrunk towards the national value, `(n·x + 30·national)/(n + 30)`, so counties with only a few connected schools do not get extreme scores by chance. Indicators are min–max scaled to 0–100 and averaged with equal weights. **Sensitivity:** an alternative index using PCA weights agrees with the equal-weight ranking at Spearman ρ = 0.71.
 4. **Readiness types:** k-means clustering of counties on the standardised dimension scores, with k chosen by silhouette score (k = 4, silhouette ≈ 0.30, so the types are gradients rather than sharply separated groups).
 5. **Intervention sizing:** percentages converted to estimated numbers of public schools (see S7).
-6. **AI adoption scenario (S8):** public primary, junior and secondary schools are placed on three tracks (cloud, offline, teacher-mediated) from their internet and device figures. Each county's lead pathway is the track most over-represented relative to the national mix. An illustrative scenario adds the 2026 KDEAP junior-school rollout.
+6. **AI adoption scenario (S8):** public primary, junior and secondary schools are placed on three tracks (online, offline, teacher-mediated) from their internet and device figures. Each county's lead pathway is the track most over-represented relative to the national mix. An illustrative scenario adds the 2026 KDEAP junior-school rollout.
 
 ## 5. Key findings
 
@@ -121,20 +121,20 @@ Kitui, Makueni, Homa Bay and Kakamega have the largest numbers of schools for A 
 
 | Track | Census definition | How AI arrives | Public schools (2024) |
 |---|---|---|---|
-| 1 · Cloud AI | has internet | online AI tutors, lesson planning, CBE assessment support | ~10,600 (19%) |
+| 1 · Online AI | has internet | online AI tutors, lesson planning, CBE assessment support | ~10,600 (19%) |
 | 2 · Offline AI | devices, no internet | small models on tablets or a school server | ~16,300 (30%) |
 | 3 · Teacher-mediated AI | neither | teachers' phones for planning and differentiation | ~27,900 (51%) |
 
 ![AI adoption tracks](figures/09_s8_ai_adoption_tracks.png)
 
 **Lead pathway by county:**
-- *Cloud AI* (18): e.g. Nairobi City, Mombasa, Kiambu, Nakuru, Taita/Taveta, Kirinyaga.
+- *Online AI* (18): e.g. Nairobi City, Mombasa, Kiambu, Nakuru, Taita/Taveta, Kirinyaga.
 - *Offline AI* (13): e.g. Nyamira, Nandi, Makueni, Homa Bay, Kitui, Baringo, Turkana.
 - *Teacher-mediated AI* (16): e.g. Mandera, Wajir, Marsabit, Garissa, Tana River, Samburu, Lamu.
 
 **The junior-school wildcard.** If each KDEAP kit reaches a different public junior school that had no devices, device presence in public junior schools rises from **10.7% to about 61%**, and about 10,400 schools move into *teacher-led classroom AI*. One laptop and one board per school is still teacher-centred, not learner-centred.
 
-**Risks.** About 1,850 connected public schools have no online-safety measure, 45.5% of connected public primary schools rely on mobile data, and a cloud-only rollout would mainly benefit counties that are already ahead. Kenya's 2026 AI policy adds data protections [6].
+**Risks.** About 1,850 connected public schools have no online-safety measure, 45.5% of connected public primary schools rely on mobile data, and a online-only rollout would mainly benefit counties that are already ahead. Kenya's 2026 AI policy adds data protections [6].
 
 ## 6. Policy implications
 - **Connect what is already equipped.** In the "devices without connectivity" counties, the cheapest gain is connectivity for schools that already hold devices. Where connectivity is far off, offline content servers are an interim step.
@@ -142,7 +142,7 @@ Kitui, Makueni, Homa Bay and Kakamega have the largest numbers of schools for A 
 - **Build partnerships across sectors.** Public device strength and private connectivity strength suggest shared connectivity hubs or zonal arrangements.
 - **Make safeguarding part of every connection.** Every school connection should come with an online-safety package: filtering, sensitisation and a reporting route.
 - **Target by readiness type, not one national programme.** Each of the four types needs a different intervention mix.
-- **Plan AI by track.** Use cloud AI where schools are connected, offline AI where tablets already exist, and teacher-facing AI elsewhere, with safeguarding and data protection in every track.
+- **Plan AI by track.** Use online AI where schools are connected, offline AI where tablets already exist, and teacher-facing AI elsewhere, with safeguarding and data protection in every track.
 
 ## 7. Limitations
 - County aggregates only: KNBS has not released school-level microdata, so the S7 estimates rest on simple assumptions (A assumes connected schools also hold devices).
