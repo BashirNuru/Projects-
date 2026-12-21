@@ -1,0 +1,577 @@
+county,level,ownership,schools_holding_ict,safe_storage_pct,counts_consistent
+Kenya (national),Pre-primary,Total,3768.0,80.5,True
+Kenya (national),Pre-primary,Public,1958.0,75.6,True
+Kenya (national),Pre-primary,Private,1810.0,85.9,True
+Kenya (national),Primary,Total,30932.0,85.8,True
+Kenya (national),Primary,Public,21763.0,84.9,True
+Kenya (national),Primary,Private,9169.0,88.2,True
+Kenya (national),Junior,Total,4359.0,87.5,True
+Kenya (national),Junior,Public,2954.0,85.2,True
+Kenya (national),Junior,Private,1405.0,92.2,True
+Kenya (national),Secondary,Total,7840.0,88.6,True
+Kenya (national),Secondary,Public,6898.0,87.9,True
+Kenya (national),Secondary,Private,942.0,93.7,True
+Mombasa,Pre-primary,Total,203.0,89.7,True
+Mombasa,Pre-primary,Public,28.0,89.3,True
+Mombasa,Pre-primary,Private,175.0,89.7,True
+Mombasa,Primary,Total,507.0,92.3,True
+Mombasa,Primary,Public,80.0,90.0,True
+Mombasa,Primary,Private,427.0,92.7,True
+Mombasa,Junior,Total,156.0,91.0,True
+Mombasa,Junior,Public,36.0,91.7,True
+Mombasa,Junior,Private,120.0,90.8,True
+Mombasa,Secondary,Total,102.0,97.1,True
+Mombasa,Secondary,Public,53.0,96.2,True
+Mombasa,Secondary,Private,49.0,98.0,True
+Kwale,Pre-primary,Total,104.0,80.8,True
+Kwale,Pre-primary,Public,53.0,71.7,True
+Kwale,Pre-primary,Private,51.0,90.2,True
+Kwale,Primary,Total,496.0,84.3,True
+Kwale,Primary,Public,370.0,83.5,True
+Kwale,Primary,Private,126.0,86.5,True
+Kwale,Junior,Total,135.0,80.0,True
+Kwale,Junior,Public,102.0,76.5,True
+Kwale,Junior,Private,33.0,90.9,True
+Kwale,Secondary,Total,93.0,83.9,True
+Kwale,Secondary,Public,80.0,82.5,True
+Kwale,Secondary,Private,13.0,92.3,True
+Kilifi,Pre-primary,Total,85.0,72.9,True
+Kilifi,Pre-primary,Public,39.0,76.9,True
+Kilifi,Pre-primary,Private,46.0,69.6,True
+Kilifi,Primary,Total,682.0,80.6,True
+Kilifi,Primary,Public,453.0,77.3,True
+Kilifi,Primary,Private,229.0,87.3,True
+Kilifi,Junior,Total,114.0,86.0,True
+Kilifi,Junior,Public,78.0,85.9,True
+Kilifi,Junior,Private,36.0,86.1,True
+Kilifi,Secondary,Total,152.0,86.8,True
+Kilifi,Secondary,Public,121.0,87.6,True
+Kilifi,Secondary,Private,31.0,83.9,True
+Tana River,Pre-primary,Total,10.0,50.0,True
+Tana River,Pre-primary,Public,7.0,57.1,True
+Tana River,Pre-primary,Private,3.0,33.3,True
+Tana River,Primary,Total,175.0,92.0,True
+Tana River,Primary,Public,151.0,91.4,True
+Tana River,Primary,Private,24.0,95.8,True
+Tana River,Junior,Total,11.0,90.9,True
+Tana River,Junior,Public,8.0,87.5,True
+Tana River,Junior,Private,3.0,100.0,True
+Tana River,Secondary,Total,35.0,94.3,True
+Tana River,Secondary,Public,31.0,93.5,True
+Tana River,Secondary,Private,4.0,100.0,True
+Lamu,Pre-primary,Total,1.0,100.0,False
+Lamu,Pre-primary,Public,16.0,68.8,False
+Lamu,Pre-primary,Private,1.0,100.0,False
+Lamu,Primary,Total,107.0,65.4,True
+Lamu,Primary,Public,94.0,60.6,True
+Lamu,Primary,Private,13.0,100.0,True
+Lamu,Junior,Total,2.0,50.0,True
+Lamu,Junior,Public,1.0,0.0,True
+Lamu,Junior,Private,1.0,100.0,True
+Lamu,Secondary,Total,17.0,76.5,True
+Lamu,Secondary,Public,16.0,75.0,True
+Lamu,Secondary,Private,1.0,100.0,True
+Taita/Taveta,Pre-primary,Total,38.0,73.7,False
+Taita/Taveta,Pre-primary,Public,4.0,100.0,False
+Taita/Taveta,Pre-primary,Private,22.0,77.3,False
+Taita/Taveta,Primary,Total,266.0,92.5,True
+Taita/Taveta,Primary,Public,214.0,93.5,True
+Taita/Taveta,Primary,Private,52.0,88.5,True
+Taita/Taveta,Junior,Total,113.0,85.8,True
+Taita/Taveta,Junior,Public,101.0,86.1,True
+Taita/Taveta,Junior,Private,12.0,83.3,True
+Taita/Taveta,Secondary,Total,83.0,91.6,True
+Taita/Taveta,Secondary,Public,76.0,92.1,True
+Taita/Taveta,Secondary,Private,7.0,85.7,True
+Garissa,Pre-primary,Total,10.0,100.0,False
+Garissa,Pre-primary,Public,3.0,100.0,False
+Garissa,Pre-primary,Private,6.0,100.0,False
+Garissa,Primary,Total,268.0,86.2,True
+Garissa,Primary,Public,159.0,83.6,True
+Garissa,Primary,Private,109.0,89.9,True
+Garissa,Junior,Total,14.0,57.1,True
+Garissa,Junior,Public,8.0,50.0,True
+Garissa,Junior,Private,6.0,66.7,True
+Garissa,Secondary,Total,81.0,88.9,True
+Garissa,Secondary,Public,35.0,94.3,True
+Garissa,Secondary,Private,46.0,84.8,True
+Wajir,Pre-primary,Total,3.0,100.0,True
+Wajir,Pre-primary,Public,3.0,100.0,True
+Wajir,Pre-primary,Private,0.0,0.0,True
+Wajir,Primary,Total,240.0,73.3,True
+Wajir,Primary,Public,213.0,73.7,True
+Wajir,Primary,Private,27.0,70.4,True
+Wajir,Junior,Total,12.0,66.7,True
+Wajir,Junior,Public,8.0,62.5,True
+Wajir,Junior,Private,4.0,75.0,True
+Wajir,Secondary,Total,62.0,87.1,True
+Wajir,Secondary,Public,60.0,86.7,True
+Wajir,Secondary,Private,2.0,100.0,True
+Mandera,Pre-primary,Total,11.0,100.0,True
+Mandera,Pre-primary,Public,3.0,100.0,True
+Mandera,Pre-primary,Private,8.0,100.0,True
+Mandera,Primary,Total,255.0,89.8,True
+Mandera,Primary,Public,224.0,89.7,True
+Mandera,Primary,Private,31.0,90.3,True
+Mandera,Junior,Total,37.0,94.6,True
+Mandera,Junior,Public,23.0,95.7,True
+Mandera,Junior,Private,14.0,92.9,True
+Mandera,Secondary,Total,57.0,96.5,True
+Mandera,Secondary,Public,56.0,96.4,True
+Mandera,Secondary,Private,1.0,100.0,True
+Marsabit,Pre-primary,Total,7.0,71.4,False
+Marsabit,Pre-primary,Public,1.0,100.0,False
+Marsabit,Pre-primary,Private,4.0,50.0,False
+Marsabit,Primary,Total,201.0,76.6,True
+Marsabit,Primary,Public,162.0,76.5,True
+Marsabit,Primary,Private,39.0,76.9,True
+Marsabit,Junior,Total,16.0,56.3,True
+Marsabit,Junior,Public,12.0,58.3,True
+Marsabit,Junior,Private,4.0,50.0,True
+Marsabit,Secondary,Total,51.0,80.4,True
+Marsabit,Secondary,Public,46.0,78.3,True
+Marsabit,Secondary,Private,5.0,100.0,True
+Isiolo,Pre-primary,Total,2.0,100.0,False
+Isiolo,Pre-primary,Public,22.0,86.4,False
+Isiolo,Pre-primary,Private,1.0,100.0,False
+Isiolo,Primary,Total,121.0,52.9,True
+Isiolo,Primary,Public,97.0,44.3,True
+Isiolo,Primary,Private,24.0,87.5,True
+Isiolo,Junior,Total,22.0,45.5,True
+Isiolo,Junior,Public,19.0,42.1,True
+Isiolo,Junior,Private,3.0,66.7,True
+Isiolo,Secondary,Total,22.0,77.3,True
+Isiolo,Secondary,Public,18.0,72.2,True
+Isiolo,Secondary,Private,4.0,100.0,True
+Meru,Pre-primary,Total,37.0,91.9,False
+Meru,Pre-primary,Public,2.0,100.0,False
+Meru,Pre-primary,Private,15.0,100.0,False
+Meru,Primary,Total,966.0,90.3,True
+Meru,Primary,Public,701.0,91.3,True
+Meru,Primary,Private,265.0,87.5,True
+Meru,Junior,Total,92.0,84.8,True
+Meru,Junior,Public,76.0,81.6,True
+Meru,Junior,Private,16.0,100.0,True
+Meru,Secondary,Total,290.0,85.9,True
+Meru,Secondary,Public,269.0,85.1,True
+Meru,Secondary,Private,21.0,95.2,True
+Tharaka-Nithi,Pre-primary,Total,4.0,100.0,False
+Tharaka-Nithi,Pre-primary,Public,122.0,94.3,False
+Tharaka-Nithi,Pre-primary,Private,2.0,100.0,False
+Tharaka-Nithi,Primary,Total,481.0,95.8,True
+Tharaka-Nithi,Primary,Public,422.0,96.7,True
+Tharaka-Nithi,Primary,Private,59.0,89.8,True
+Tharaka-Nithi,Junior,Total,14.0,100.0,True
+Tharaka-Nithi,Junior,Public,11.0,100.0,True
+Tharaka-Nithi,Junior,Private,3.0,100.0,True
+Tharaka-Nithi,Secondary,Total,107.0,90.7,True
+Tharaka-Nithi,Secondary,Public,96.0,89.6,True
+Tharaka-Nithi,Secondary,Private,11.0,100.0,True
+Embu,Pre-primary,Total,144.0,92.4,False
+Embu,Pre-primary,Public,210.0,86.7,False
+Embu,Pre-primary,Private,22.0,81.8,False
+Embu,Primary,Total,483.0,95.4,True
+Embu,Primary,Public,377.0,97.1,True
+Embu,Primary,Private,106.0,89.6,True
+Embu,Junior,Total,96.0,95.8,True
+Embu,Junior,Public,76.0,98.7,True
+Embu,Junior,Private,20.0,85.0,True
+Embu,Secondary,Total,145.0,89.0,True
+Embu,Secondary,Public,135.0,88.9,True
+Embu,Secondary,Private,10.0,90.0,True
+Kitui,Pre-primary,Total,232.0,86.6,False
+Kitui,Pre-primary,Public,324.0,61.7,False
+Kitui,Pre-primary,Private,22.0,86.4,False
+Kitui,Primary,Total,1464.0,83.1,True
+Kitui,Primary,Public,1342.0,83.0,True
+Kitui,Primary,Private,122.0,84.4,True
+Kitui,Junior,Total,342.0,94.2,True
+Kitui,Junior,Public,312.0,93.6,True
+Kitui,Junior,Private,30.0,100.0,True
+Kitui,Secondary,Total,263.0,79.5,True
+Kitui,Secondary,Public,257.0,79.0,True
+Kitui,Secondary,Private,6.0,100.0,True
+Machakos,Pre-primary,Total,391.0,65.2,False
+Machakos,Pre-primary,Public,173.0,74.0,False
+Machakos,Pre-primary,Private,67.0,82.1,False
+Machakos,Primary,Total,1195.0,88.3,True
+Machakos,Primary,Public,820.0,86.8,True
+Machakos,Primary,Private,375.0,91.5,True
+Machakos,Junior,Total,134.0,88.1,True
+Machakos,Junior,Public,87.0,85.1,True
+Machakos,Junior,Private,47.0,93.6,True
+Machakos,Secondary,Total,307.0,87.6,True
+Machakos,Secondary,Public,251.0,85.7,True
+Machakos,Secondary,Private,56.0,96.4,True
+Makueni,Pre-primary,Total,193.0,75.1,False
+Makueni,Pre-primary,Public,9.0,66.7,False
+Makueni,Pre-primary,Private,20.0,85.0,False
+Makueni,Primary,Total,1002.0,87.7,True
+Makueni,Primary,Public,882.0,87.8,True
+Makueni,Primary,Private,120.0,87.5,True
+Makueni,Junior,Total,129.0,82.2,True
+Makueni,Junior,Public,112.0,80.4,True
+Makueni,Junior,Private,17.0,94.1,True
+Makueni,Secondary,Total,299.0,92.6,True
+Makueni,Secondary,Public,271.0,92.6,True
+Makueni,Secondary,Private,28.0,92.9,True
+Nyandarua,Pre-primary,Total,13.0,53.8,False
+Nyandarua,Pre-primary,Public,18.0,94.4,False
+Nyandarua,Pre-primary,Private,4.0,25.0,False
+Nyandarua,Primary,Total,439.0,88.8,True
+Nyandarua,Primary,Public,348.0,91.1,True
+Nyandarua,Primary,Private,91.0,80.2,True
+Nyandarua,Junior,Total,13.0,76.9,True
+Nyandarua,Junior,Public,11.0,90.9,True
+Nyandarua,Junior,Private,2.0,0.0,True
+Nyandarua,Secondary,Total,141.0,73.8,True
+Nyandarua,Secondary,Public,125.0,71.2,True
+Nyandarua,Secondary,Private,16.0,93.8,True
+Nyeri,Pre-primary,Total,27.0,96.3,False
+Nyeri,Pre-primary,Public,3.0,0.0,False
+Nyeri,Pre-primary,Private,9.0,100.0,False
+Nyeri,Primary,Total,464.0,93.1,True
+Nyeri,Primary,Public,369.0,93.0,True
+Nyeri,Primary,Private,95.0,93.7,True
+Nyeri,Junior,Total,57.0,94.7,True
+Nyeri,Junior,Public,43.0,93.0,True
+Nyeri,Junior,Private,14.0,100.0,True
+Nyeri,Secondary,Total,168.0,94.0,True
+Nyeri,Secondary,Public,157.0,93.6,True
+Nyeri,Secondary,Private,11.0,100.0,True
+Kirinyaga,Pre-primary,Total,15.0,53.3,False
+Kirinyaga,Pre-primary,Public,110.0,67.3,False
+Kirinyaga,Pre-primary,Private,12.0,66.7,False
+Kirinyaga,Primary,Total,324.0,93.5,True
+Kirinyaga,Primary,Public,196.0,94.4,True
+Kirinyaga,Primary,Private,128.0,92.2,True
+Kirinyaga,Junior,Total,19.0,73.7,True
+Kirinyaga,Junior,Public,12.0,75.0,True
+Kirinyaga,Junior,Private,7.0,71.4,True
+Kirinyaga,Secondary,Total,133.0,91.7,True
+Kirinyaga,Secondary,Public,125.0,92.0,True
+Kirinyaga,Secondary,Private,8.0,87.5,True
+Murang'a,Pre-primary,Total,120.0,69.2,False
+Murang'a,Pre-primary,Public,50.0,88.0,False
+Murang'a,Pre-primary,Private,10.0,90.0,False
+Murang'a,Primary,Total,613.0,93.1,True
+Murang'a,Primary,Public,490.0,93.1,True
+Murang'a,Primary,Private,123.0,93.5,True
+Murang'a,Junior,Total,27.0,88.9,True
+Murang'a,Junior,Public,22.0,86.4,True
+Murang'a,Junior,Private,5.0,100.0,True
+Murang'a,Secondary,Total,285.0,91.9,True
+Murang'a,Secondary,Public,265.0,91.7,True
+Murang'a,Secondary,Private,20.0,95.0,True
+Kiambu,Pre-primary,Total,283.0,90.1,False
+Kiambu,Pre-primary,Public,58.0,62.1,False
+Kiambu,Pre-primary,Private,233.0,90.6,False
+Kiambu,Primary,Total,1186.0,90.5,True
+Kiambu,Primary,Public,435.0,95.6,True
+Kiambu,Primary,Private,751.0,87.5,True
+Kiambu,Junior,Total,314.0,95.5,True
+Kiambu,Junior,Public,131.0,95.4,True
+Kiambu,Junior,Private,183.0,95.6,True
+Kiambu,Secondary,Total,298.0,91.3,True
+Kiambu,Secondary,Public,236.0,89.0,True
+Kiambu,Secondary,Private,62.0,100.0,True
+Turkana,Pre-primary,Total,71.0,69.0,False
+Turkana,Pre-primary,Public,70.0,55.7,False
+Turkana,Pre-primary,Private,13.0,100.0,False
+Turkana,Primary,Total,431.0,79.8,True
+Turkana,Primary,Public,372.0,77.7,True
+Turkana,Primary,Private,59.0,93.2,True
+Turkana,Junior,Total,55.0,87.3,True
+Turkana,Junior,Public,44.0,84.1,True
+Turkana,Junior,Private,11.0,100.0,True
+Turkana,Secondary,Total,68.0,83.8,True
+Turkana,Secondary,Public,57.0,82.5,True
+Turkana,Secondary,Private,11.0,90.9,True
+West Pokot,Pre-primary,Total,78.0,55.1,False
+West Pokot,Pre-primary,Public,11.0,27.3,False
+West Pokot,Pre-primary,Private,8.0,50.0,False
+West Pokot,Primary,Total,611.0,74.3,True
+West Pokot,Primary,Public,563.0,73.5,True
+West Pokot,Primary,Private,48.0,83.3,True
+West Pokot,Junior,Total,91.0,82.4,True
+West Pokot,Junior,Public,79.0,82.3,True
+West Pokot,Junior,Private,12.0,83.3,True
+West Pokot,Secondary,Total,142.0,74.6,True
+West Pokot,Secondary,Public,138.0,74.6,True
+West Pokot,Secondary,Private,4.0,75.0,True
+Samburu,Pre-primary,Total,16.0,37.5,False
+Samburu,Pre-primary,Public,5.0,100.0,False
+Samburu,Pre-primary,Private,5.0,60.0,False
+Samburu,Primary,Total,179.0,75.4,True
+Samburu,Primary,Public,153.0,78.4,True
+Samburu,Primary,Private,26.0,57.7,True
+Samburu,Junior,Total,29.0,79.3,True
+Samburu,Junior,Public,25.0,80.0,True
+Samburu,Junior,Private,4.0,75.0,True
+Samburu,Secondary,Total,41.0,85.4,True
+Samburu,Secondary,Public,36.0,83.3,True
+Samburu,Secondary,Private,5.0,100.0,True
+Trans Nzoia,Pre-primary,Total,18.0,83.3,False
+Trans Nzoia,Pre-primary,Public,1.0,0.0,False
+Trans Nzoia,Pre-primary,Private,13.0,76.9,False
+Trans Nzoia,Primary,Total,551.0,88.9,True
+Trans Nzoia,Primary,Public,364.0,88.7,True
+Trans Nzoia,Primary,Private,187.0,89.3,True
+Trans Nzoia,Junior,Total,27.0,88.9,True
+Trans Nzoia,Junior,Public,13.0,76.9,True
+Trans Nzoia,Junior,Private,14.0,100.0,True
+Trans Nzoia,Secondary,Total,183.0,91.8,True
+Trans Nzoia,Secondary,Public,168.0,91.7,True
+Trans Nzoia,Secondary,Private,15.0,93.3,True
+Uasin Gishu,Pre-primary,Total,16.0,75.0,False
+Uasin Gishu,Pre-primary,Public,23.0,82.6,False
+Uasin Gishu,Pre-primary,Private,15.0,80.0,False
+Uasin Gishu,Primary,Total,745.0,85.0,True
+Uasin Gishu,Primary,Public,464.0,83.2,True
+Uasin Gishu,Primary,Private,281.0,87.9,True
+Uasin Gishu,Junior,Total,37.0,91.9,True
+Uasin Gishu,Junior,Public,23.0,91.3,True
+Uasin Gishu,Junior,Private,14.0,92.9,True
+Uasin Gishu,Secondary,Total,178.0,86.0,True
+Uasin Gishu,Secondary,Public,144.0,83.3,True
+Uasin Gishu,Secondary,Private,34.0,97.1,True
+Elgeyo/Marakwet,Pre-primary,Total,27.0,85.2,False
+Elgeyo/Marakwet,Pre-primary,Public,2.0,100.0,False
+Elgeyo/Marakwet,Pre-primary,Private,4.0,100.0,False
+Elgeyo/Marakwet,Primary,Total,453.0,86.3,True
+Elgeyo/Marakwet,Primary,Public,393.0,85.5,True
+Elgeyo/Marakwet,Primary,Private,60.0,91.7,True
+Elgeyo/Marakwet,Junior,Total,57.0,64.9,True
+Elgeyo/Marakwet,Junior,Public,49.0,63.3,True
+Elgeyo/Marakwet,Junior,Private,8.0,75.0,True
+Elgeyo/Marakwet,Secondary,Total,105.0,95.2,True
+Elgeyo/Marakwet,Secondary,Public,103.0,95.1,True
+Elgeyo/Marakwet,Secondary,Private,2.0,100.0,True
+Nandi,Pre-primary,Total,7.0,85.7,False
+Nandi,Pre-primary,Public,12.0,66.7,False
+Nandi,Pre-primary,Private,5.0,80.0,False
+Nandi,Primary,Total,858.0,88.2,True
+Nandi,Primary,Public,748.0,88.0,True
+Nandi,Primary,Private,110.0,90.0,True
+Nandi,Junior,Total,75.0,92.0,True
+Nandi,Junior,Public,58.0,89.7,True
+Nandi,Junior,Private,17.0,100.0,True
+Nandi,Secondary,Total,174.0,92.5,True
+Nandi,Secondary,Public,173.0,92.5,True
+Nandi,Secondary,Private,1.0,100.0,True
+Baringo,Pre-primary,Total,17.0,76.5,False
+Baringo,Pre-primary,Public,30.0,86.7,False
+Baringo,Pre-primary,Private,5.0,100.0,False
+Baringo,Primary,Total,690.0,91.7,True
+Baringo,Primary,Public,627.0,92.0,True
+Baringo,Primary,Private,63.0,88.9,True
+Baringo,Junior,Total,122.0,93.4,True
+Baringo,Junior,Public,114.0,93.0,True
+Baringo,Junior,Private,8.0,100.0,True
+Baringo,Secondary,Total,142.0,88.0,True
+Baringo,Secondary,Public,138.0,87.7,True
+Baringo,Secondary,Private,4.0,100.0,True
+Laikipia,Pre-primary,Total,46.0,87.0,False
+Laikipia,Pre-primary,Public,130.0,86.9,False
+Laikipia,Pre-primary,Private,16.0,87.5,False
+Laikipia,Primary,Total,369.0,88.1,True
+Laikipia,Primary,Public,293.0,87.4,True
+Laikipia,Primary,Private,76.0,90.8,True
+Laikipia,Junior,Total,66.0,95.5,True
+Laikipia,Junior,Public,59.0,96.6,True
+Laikipia,Junior,Private,7.0,85.7,True
+Laikipia,Secondary,Total,108.0,92.6,True
+Laikipia,Secondary,Public,101.0,92.1,True
+Laikipia,Secondary,Private,7.0,100.0,True
+Nakuru,Pre-primary,Total,309.0,86.7,False
+Nakuru,Pre-primary,Public,82.0,84.1,False
+Nakuru,Pre-primary,Private,179.0,86.6,False
+Nakuru,Primary,Total,1224.0,93.0,True
+Nakuru,Primary,Public,720.0,94.0,True
+Nakuru,Primary,Private,504.0,91.5,True
+Nakuru,Junior,Total,371.0,93.5,True
+Nakuru,Junior,Public,241.0,92.1,True
+Nakuru,Junior,Private,130.0,96.2,True
+Nakuru,Secondary,Total,404.0,94.3,True
+Nakuru,Secondary,Public,319.0,93.4,True
+Nakuru,Secondary,Private,85.0,97.6,True
+Narok,Pre-primary,Total,134.0,84.3,False
+Narok,Pre-primary,Public,13.0,69.2,False
+Narok,Pre-primary,Private,52.0,84.6,False
+Narok,Primary,Total,846.0,84.8,True
+Narok,Primary,Public,651.0,85.6,True
+Narok,Primary,Private,195.0,82.1,True
+Narok,Junior,Total,199.0,89.4,True
+Narok,Junior,Public,149.0,88.6,True
+Narok,Junior,Private,50.0,92.0,True
+Narok,Secondary,Total,157.0,89.8,True
+Narok,Secondary,Public,144.0,88.9,True
+Narok,Secondary,Private,13.0,100.0,True
+Kajiado,Pre-primary,Total,67.0,85.1,False
+Kajiado,Pre-primary,Public,29.0,75.9,False
+Kajiado,Pre-primary,Private,54.0,88.9,False
+Kajiado,Primary,Total,872.0,85.3,True
+Kajiado,Primary,Public,424.0,81.4,True
+Kajiado,Primary,Private,448.0,89.1,True
+Kajiado,Junior,Total,85.0,91.8,True
+Kajiado,Junior,Public,27.0,92.6,True
+Kajiado,Junior,Private,58.0,91.4,True
+Kajiado,Secondary,Total,141.0,92.9,True
+Kajiado,Secondary,Public,78.0,91.0,True
+Kajiado,Secondary,Private,63.0,95.2,True
+Kericho,Pre-primary,Total,50.0,80.0,False
+Kericho,Pre-primary,Public,9.0,77.8,False
+Kericho,Pre-primary,Private,21.0,85.7,False
+Kericho,Primary,Total,728.0,92.0,True
+Kericho,Primary,Public,530.0,92.8,True
+Kericho,Primary,Private,198.0,89.9,True
+Kericho,Junior,Total,77.0,81.8,True
+Kericho,Junior,Public,58.0,84.5,True
+Kericho,Junior,Private,19.0,73.7,True
+Kericho,Secondary,Total,200.0,90.0,True
+Kericho,Secondary,Public,194.0,90.2,True
+Kericho,Secondary,Private,6.0,83.3,True
+Bomet,Pre-primary,Total,13.0,84.6,False
+Bomet,Pre-primary,Public,7.0,57.1,False
+Bomet,Pre-primary,Private,4.0,100.0,False
+Bomet,Primary,Total,831.0,86.4,True
+Bomet,Primary,Public,673.0,87.2,True
+Bomet,Primary,Private,158.0,82.9,True
+Bomet,Junior,Total,64.0,89.1,True
+Bomet,Junior,Public,37.0,94.6,True
+Bomet,Junior,Private,27.0,81.5,True
+Bomet,Secondary,Total,220.0,89.5,True
+Bomet,Secondary,Public,215.0,89.3,True
+Bomet,Secondary,Private,5.0,100.0,True
+Kakamega,Pre-primary,Total,23.0,78.3,True
+Kakamega,Pre-primary,Public,7.0,71.4,True
+Kakamega,Pre-primary,Private,16.0,87.5,True
+Kakamega,Primary,Total,1058.0,82.4,True
+Kakamega,Primary,Public,858.0,81.6,True
+Kakamega,Primary,Private,200.0,86.0,True
+Kakamega,Junior,Total,143.0,79.7,True
+Kakamega,Junior,Public,126.0,79.4,True
+Kakamega,Junior,Private,17.0,82.4,True
+Kakamega,Secondary,Total,344.0,84.9,True
+Kakamega,Secondary,Public,329.0,84.5,True
+Kakamega,Secondary,Private,15.0,93.3,True
+Vihiga,Pre-primary,Total,10.0,80.0,False
+Vihiga,Pre-primary,Public,23.0,87.0,False
+Vihiga,Pre-primary,Private,3.0,100.0,False
+Vihiga,Primary,Total,412.0,60.4,True
+Vihiga,Primary,Public,356.0,59.3,True
+Vihiga,Primary,Private,56.0,67.9,True
+Vihiga,Junior,Total,37.0,54.1,True
+Vihiga,Junior,Public,34.0,52.9,True
+Vihiga,Junior,Private,3.0,66.7,True
+Vihiga,Secondary,Total,133.0,78.9,True
+Vihiga,Secondary,Public,132.0,78.8,True
+Vihiga,Secondary,Private,1.0,100.0,True
+Bungoma,Pre-primary,Total,37.0,91.9,False
+Bungoma,Pre-primary,Public,74.0,73.0,False
+Bungoma,Pre-primary,Private,14.0,100.0,False
+Bungoma,Primary,Total,890.0,79.2,True
+Bungoma,Primary,Public,708.0,77.4,True
+Bungoma,Primary,Private,182.0,86.3,True
+Bungoma,Junior,Total,89.0,85.4,True
+Bungoma,Junior,Public,73.0,82.2,True
+Bungoma,Junior,Private,16.0,100.0,True
+Bungoma,Secondary,Total,276.0,85.1,True
+Bungoma,Secondary,Public,265.0,84.9,True
+Bungoma,Secondary,Private,11.0,90.9,True
+Busia,Pre-primary,Total,99.0,69.7,False
+Busia,Pre-primary,Public,2.0,50.0,False
+Busia,Pre-primary,Private,25.0,60.0,False
+Busia,Primary,Total,531.0,81.9,True
+Busia,Primary,Public,423.0,81.8,True
+Busia,Primary,Private,108.0,82.4,True
+Busia,Junior,Total,166.0,72.3,True
+Busia,Junior,Public,147.0,71.4,True
+Busia,Junior,Private,19.0,78.9,True
+Busia,Secondary,Total,132.0,87.9,True
+Busia,Secondary,Public,125.0,88.0,True
+Busia,Secondary,Private,7.0,85.7,True
+Siaya,Pre-primary,Total,8.0,50.0,False
+Siaya,Pre-primary,Public,8.0,50.0,False
+Siaya,Pre-primary,Private,6.0,50.0,False
+Siaya,Primary,Total,685.0,76.8,True
+Siaya,Primary,Public,578.0,76.0,True
+Siaya,Primary,Private,107.0,81.3,True
+Siaya,Junior,Total,33.0,60.6,True
+Siaya,Junior,Public,30.0,60.0,True
+Siaya,Junior,Private,3.0,66.7,True
+Siaya,Secondary,Total,185.0,91.4,True
+Siaya,Secondary,Public,184.0,91.3,True
+Siaya,Secondary,Private,1.0,100.0,True
+Kisumu,Pre-primary,Total,23.0,73.9,False
+Kisumu,Pre-primary,Public,85.0,70.6,False
+Kisumu,Pre-primary,Private,15.0,86.7,False
+Kisumu,Primary,Total,734.0,77.9,True
+Kisumu,Primary,Public,557.0,75.8,True
+Kisumu,Primary,Private,177.0,84.7,True
+Kisumu,Junior,Total,33.0,72.7,True
+Kisumu,Junior,Public,26.0,69.2,True
+Kisumu,Junior,Private,7.0,85.7,True
+Kisumu,Secondary,Total,162.0,89.5,True
+Kisumu,Secondary,Public,149.0,88.6,True
+Kisumu,Secondary,Private,13.0,100.0,True
+Homa Bay,Pre-primary,Total,127.0,78.0,False
+Homa Bay,Pre-primary,Public,12.0,66.7,False
+Homa Bay,Pre-primary,Private,42.0,92.9,False
+Homa Bay,Primary,Total,1053.0,75.3,True
+Homa Bay,Primary,Public,833.0,72.5,True
+Homa Bay,Primary,Private,220.0,85.9,True
+Homa Bay,Junior,Total,126.0,83.3,True
+Homa Bay,Junior,Public,101.0,81.2,True
+Homa Bay,Junior,Private,25.0,92.0,True
+Homa Bay,Secondary,Total,227.0,82.8,True
+Homa Bay,Secondary,Public,208.0,81.7,True
+Homa Bay,Secondary,Private,19.0,94.7,True
+Migori,Pre-primary,Total,26.0,76.9,False
+Migori,Pre-primary,Public,31.0,83.9,False
+Migori,Pre-primary,Private,14.0,85.7,False
+Migori,Primary,Total,810.0,83.5,True
+Migori,Primary,Public,615.0,82.3,True
+Migori,Primary,Private,195.0,87.2,True
+Migori,Junior,Total,32.0,81.3,True
+Migori,Junior,Public,24.0,75.0,True
+Migori,Junior,Private,8.0,100.0,True
+Migori,Secondary,Total,218.0,86.2,True
+Migori,Secondary,Public,203.0,86.2,True
+Migori,Secondary,Private,15.0,86.7,True
+Kisii,Pre-primary,Total,51.0,86.3,False
+Kisii,Pre-primary,Public,34.0,94.1,False
+Kisii,Pre-primary,Private,20.0,90.0,False
+Kisii,Primary,Total,941.0,87.7,True
+Kisii,Primary,Public,682.0,87.8,True
+Kisii,Primary,Private,259.0,87.3,True
+Kisii,Junior,Total,112.0,88.4,True
+Kisii,Junior,Public,85.0,85.9,True
+Kisii,Junior,Private,27.0,96.3,True
+Kisii,Secondary,Total,292.0,92.8,True
+Kisii,Secondary,Public,287.0,92.7,True
+Kisii,Secondary,Private,5.0,100.0,True
+Nyamira,Pre-primary,Total,3.0,66.7,True
+Nyamira,Pre-primary,Public,0.0,0.0,True
+Nyamira,Pre-primary,Private,3.0,66.7,True
+Nyamira,Primary,Total,482.0,96.1,True
+Nyamira,Primary,Public,396.0,97.2,True
+Nyamira,Primary,Private,86.0,90.7,True
+Nyamira,Junior,Total,7.0,71.4,True
+Nyamira,Junior,Public,4.0,50.0,True
+Nyamira,Junior,Private,3.0,100.0,True
+Nyamira,Secondary,Total,131.0,90.1,True
+Nyamira,Secondary,Public,130.0,90.0,True
+Nyamira,Secondary,Private,1.0,100.0,True
+Nairobi City,Pre-primary,Total,559.0,85.9,True
+Nairobi City,Pre-primary,Public,34.0,94.1,True
+Nairobi City,Pre-primary,Private,525.0,85.3,True
+Nairobi City,Primary,Total,2013.0,89.7,True
+Nairobi City,Primary,Public,183.0,95.6,True
+Nairobi City,Primary,Private,1830.0,89.1,True
+Nairobi City,Junior,Total,357.0,94.1,True
+Nairobi City,Junior,Public,39.0,94.9,True
+Nairobi City,Junior,Private,318.0,94.0,True
+Nairobi City,Secondary,Total,286.0,92.3,True
+Nairobi City,Secondary,Public,99.0,97.0,True
+Nairobi City,Secondary,Private,187.0,89.8,True

@@ -1,0 +1,577 @@
+county,level,ownership,schools_with_internet,mobile_broadband_pct,fixed_broadband_pct
+Kenya (national),Pre-primary,Total,4618.0,25.3,76.3
+Kenya (national),Pre-primary,Public,1444.0,37.0,64.3
+Kenya (national),Pre-primary,Private,3174.0,20.0,81.8
+Kenya (national),Primary,Total,10371.0,33.5,68.2
+Kenya (national),Primary,Public,4703.0,45.5,56.3
+Kenya (national),Primary,Private,5668.0,23.6,78.1
+Kenya (national),Junior,Total,4649.0,28.2,73.5
+Kenya (national),Junior,Public,2344.0,39.5,62.0
+Kenya (national),Junior,Private,2305.0,16.8,85.2
+Kenya (national),Secondary,Total,4263.0,25.8,76.6
+Kenya (national),Secondary,Public,3539.0,27.6,75.0
+Kenya (national),Secondary,Private,724.0,16.9,84.5
+Mombasa,Pre-primary,Total,302.0,17.2,83.4
+Mombasa,Pre-primary,Public,49.0,14.3,87.8
+Mombasa,Pre-primary,Private,253.0,17.8,82.6
+Mombasa,Primary,Total,397.0,17.9,82.9
+Mombasa,Primary,Public,72.0,16.7,83.3
+Mombasa,Primary,Private,325.0,18.2,82.8
+Mombasa,Junior,Total,243.0,11.1,90.1
+Mombasa,Junior,Public,67.0,14.9,86.6
+Mombasa,Junior,Private,176.0,9.7,91.5
+Mombasa,Secondary,Total,84.0,3.6,97.6
+Mombasa,Secondary,Public,48.0,2.1,97.9
+Mombasa,Secondary,Private,36.0,5.6,97.2
+Kwale,Pre-primary,Total,82.0,58.5,45.1
+Kwale,Pre-primary,Public,32.0,65.6,34.4
+Kwale,Pre-primary,Private,50.0,54.0,52.0
+Kwale,Primary,Total,184.0,47.3,55.4
+Kwale,Primary,Public,98.0,55.1,46.9
+Kwale,Primary,Private,86.0,38.4,65.1
+Kwale,Junior,Total,101.0,52.5,50.5
+Kwale,Junior,Public,68.0,57.4,42.6
+Kwale,Junior,Private,33.0,42.4,66.7
+Kwale,Secondary,Total,64.0,25.0,75.0
+Kwale,Secondary,Public,57.0,21.1,78.9
+Kwale,Secondary,Private,7.0,57.1,42.9
+Kilifi,Pre-primary,Total,153.0,45.8,57.5
+Kilifi,Pre-primary,Public,70.0,51.4,52.9
+Kilifi,Pre-primary,Private,83.0,41.0,61.4
+Kilifi,Primary,Total,288.0,47.9,55.2
+Kilifi,Primary,Public,142.0,57.7,44.4
+Kilifi,Primary,Private,146.0,38.4,65.8
+Kilifi,Junior,Total,134.0,38.8,62.7
+Kilifi,Junior,Public,80.0,51.3,50.0
+Kilifi,Junior,Private,54.0,20.4,81.5
+Kilifi,Secondary,Total,115.0,24.3,75.7
+Kilifi,Secondary,Public,89.0,21.3,78.7
+Kilifi,Secondary,Private,26.0,34.6,65.4
+Tana River,Pre-primary,Total,1.0,100.0,0.0
+Tana River,Pre-primary,Public,1.0,100.0,0.0
+Tana River,Pre-primary,Private,0.0,0.0,0.0
+Tana River,Primary,Total,42.0,76.2,23.8
+Tana River,Primary,Public,34.0,79.4,20.6
+Tana River,Primary,Private,8.0,62.5,37.5
+Tana River,Junior,Total,9.0,66.7,33.3
+Tana River,Junior,Public,7.0,57.1,42.9
+Tana River,Junior,Private,2.0,100.0,0.0
+Tana River,Secondary,Total,21.0,57.1,42.9
+Tana River,Secondary,Public,20.0,60.0,40.0
+Tana River,Secondary,Private,1.0,0.0,100.0
+Lamu,Pre-primary,Total,1.0,0.0,100.0
+Lamu,Pre-primary,Public,0.0,0.0,0.0
+Lamu,Pre-primary,Private,1.0,0.0,100.0
+Lamu,Primary,Total,26.0,11.5,88.5
+Lamu,Primary,Public,16.0,12.5,87.5
+Lamu,Primary,Private,10.0,10.0,90.0
+Lamu,Junior,Total,1.0,0.0,100.0
+Lamu,Junior,Public,0.0,0.0,0.0
+Lamu,Junior,Private,1.0,0.0,100.0
+Lamu,Secondary,Total,12.0,8.3,91.7
+Lamu,Secondary,Public,11.0,0.0,100.0
+Lamu,Secondary,Private,1.0,100.0,0.0
+Taita/Taveta,Pre-primary,Total,49.0,51.0,51.0
+Taita/Taveta,Pre-primary,Public,30.0,56.7,43.3
+Taita/Taveta,Pre-primary,Private,19.0,42.1,63.2
+Taita/Taveta,Primary,Total,139.0,48.9,51.8
+Taita/Taveta,Primary,Public,112.0,51.8,48.2
+Taita/Taveta,Primary,Private,27.0,37.0,66.7
+Taita/Taveta,Junior,Total,105.0,42.9,57.1
+Taita/Taveta,Junior,Public,92.0,45.7,54.3
+Taita/Taveta,Junior,Private,13.0,23.1,76.9
+Taita/Taveta,Secondary,Total,72.0,33.3,68.1
+Taita/Taveta,Secondary,Public,65.0,33.8,67.7
+Taita/Taveta,Secondary,Private,7.0,28.6,71.4
+Garissa,Pre-primary,Total,59.0,32.2,72.9
+Garissa,Pre-primary,Public,23.0,21.7,78.3
+Garissa,Pre-primary,Private,36.0,38.9,69.4
+Garissa,Primary,Total,73.0,35.6,71.2
+Garissa,Primary,Public,27.0,22.2,77.8
+Garissa,Primary,Private,46.0,43.5,67.4
+Garissa,Junior,Total,57.0,29.8,75.4
+Garissa,Junior,Public,25.0,8.0,92.0
+Garissa,Junior,Private,32.0,46.9,62.5
+Garissa,Secondary,Total,41.0,26.8,73.2
+Garissa,Secondary,Public,16.0,12.5,87.5
+Garissa,Secondary,Private,25.0,36.0,64.0
+Wajir,Pre-primary,Total,2.0,50.0,50.0
+Wajir,Pre-primary,Public,2.0,50.0,50.0
+Wajir,Pre-primary,Private,0.0,0.0,0.0
+Wajir,Primary,Total,27.0,29.6,74.1
+Wajir,Primary,Public,16.0,31.3,75.0
+Wajir,Primary,Private,11.0,27.3,72.7
+Wajir,Junior,Total,4.0,25.0,75.0
+Wajir,Junior,Public,2.0,50.0,50.0
+Wajir,Junior,Private,2.0,0.0,100.0
+Wajir,Secondary,Total,21.0,19.0,81.0
+Wajir,Secondary,Public,19.0,21.1,78.9
+Wajir,Secondary,Private,2.0,0.0,100.0
+Mandera,Pre-primary,Total,5.0,0.0,100.0
+Mandera,Pre-primary,Public,1.0,0.0,100.0
+Mandera,Pre-primary,Private,4.0,0.0,100.0
+Mandera,Primary,Total,25.0,28.0,72.0
+Mandera,Primary,Public,15.0,33.3,66.7
+Mandera,Primary,Private,10.0,20.0,80.0
+Mandera,Junior,Total,10.0,10.0,90.0
+Mandera,Junior,Public,5.0,20.0,80.0
+Mandera,Junior,Private,5.0,0.0,100.0
+Mandera,Secondary,Total,14.0,35.7,71.4
+Mandera,Secondary,Public,14.0,35.7,71.4
+Mandera,Secondary,Private,0.0,0.0,0.0
+Marsabit,Pre-primary,Total,6.0,33.3,66.7
+Marsabit,Pre-primary,Public,1.0,0.0,100.0
+Marsabit,Pre-primary,Private,5.0,40.0,60.0
+Marsabit,Primary,Total,37.0,13.5,86.5
+Marsabit,Primary,Public,18.0,27.8,72.2
+Marsabit,Primary,Private,19.0,0.0,100.0
+Marsabit,Junior,Total,9.0,11.1,88.9
+Marsabit,Junior,Public,3.0,0.0,100.0
+Marsabit,Junior,Private,6.0,16.7,83.3
+Marsabit,Secondary,Total,22.0,36.4,63.6
+Marsabit,Secondary,Public,20.0,35.0,65.0
+Marsabit,Secondary,Private,2.0,50.0,50.0
+Isiolo,Pre-primary,Total,2.0,0.0,100.0
+Isiolo,Pre-primary,Public,0.0,0.0,0.0
+Isiolo,Pre-primary,Private,2.0,0.0,100.0
+Isiolo,Primary,Total,28.0,3.6,96.4
+Isiolo,Primary,Public,12.0,0.0,100.0
+Isiolo,Primary,Private,16.0,6.3,93.8
+Isiolo,Junior,Total,14.0,7.1,92.9
+Isiolo,Junior,Public,6.0,0.0,100.0
+Isiolo,Junior,Private,8.0,12.5,87.5
+Isiolo,Secondary,Total,15.0,6.7,100.0
+Isiolo,Secondary,Public,11.0,9.1,100.0
+Isiolo,Secondary,Private,4.0,0.0,100.0
+Meru,Pre-primary,Total,98.0,14.3,89.8
+Meru,Pre-primary,Public,42.0,9.5,92.9
+Meru,Pre-primary,Private,56.0,17.9,87.5
+Meru,Primary,Total,264.0,14.0,86.7
+Meru,Primary,Public,132.0,12.9,87.9
+Meru,Primary,Private,132.0,15.2,85.6
+Meru,Junior,Total,102.0,11.8,91.2
+Meru,Junior,Public,60.0,8.3,91.7
+Meru,Junior,Private,42.0,16.7,90.5
+Meru,Secondary,Total,160.0,5.6,95.0
+Meru,Secondary,Public,148.0,5.4,95.3
+Meru,Secondary,Private,12.0,8.3,91.7
+Tharaka-Nithi,Pre-primary,Total,60.0,11.7,88.3
+Tharaka-Nithi,Pre-primary,Public,43.0,11.6,88.4
+Tharaka-Nithi,Pre-primary,Private,17.0,11.8,88.2
+Tharaka-Nithi,Primary,Total,140.0,7.9,92.1
+Tharaka-Nithi,Primary,Public,106.0,6.6,93.4
+Tharaka-Nithi,Primary,Private,34.0,11.8,88.2
+Tharaka-Nithi,Junior,Total,82.0,8.5,91.5
+Tharaka-Nithi,Junior,Public,62.0,6.5,93.5
+Tharaka-Nithi,Junior,Private,20.0,15.0,85.0
+Tharaka-Nithi,Secondary,Total,80.0,6.3,93.8
+Tharaka-Nithi,Secondary,Public,70.0,4.3,95.7
+Tharaka-Nithi,Secondary,Private,10.0,20.0,80.0
+Embu,Pre-primary,Total,72.0,19.4,81.9
+Embu,Pre-primary,Public,34.0,20.6,79.4
+Embu,Pre-primary,Private,38.0,18.4,84.2
+Embu,Primary,Total,175.0,29.7,71.4
+Embu,Primary,Public,103.0,26.2,73.8
+Embu,Primary,Private,72.0,34.7,68.1
+Embu,Junior,Total,72.0,16.7,84.7
+Embu,Junior,Public,44.0,18.2,81.8
+Embu,Junior,Private,28.0,14.3,89.3
+Embu,Secondary,Total,82.0,7.3,92.7
+Embu,Secondary,Public,73.0,6.8,93.2
+Embu,Secondary,Private,9.0,11.1,88.9
+Kitui,Pre-primary,Total,79.0,72.2,29.1
+Kitui,Pre-primary,Public,64.0,82.8,18.8
+Kitui,Pre-primary,Private,15.0,26.7,73.3
+Kitui,Primary,Total,217.0,59.9,41.5
+Kitui,Primary,Public,158.0,68.4,32.9
+Kitui,Primary,Private,59.0,37.3,64.4
+Kitui,Junior,Total,111.0,66.7,36.9
+Kitui,Junior,Public,86.0,75.6,29.1
+Kitui,Junior,Private,25.0,36.0,64.0
+Kitui,Secondary,Total,103.0,43.7,58.3
+Kitui,Secondary,Public,100.0,45.0,57.0
+Kitui,Secondary,Private,3.0,0.0,100.0
+Machakos,Pre-primary,Total,328.0,30.8,70.4
+Machakos,Pre-primary,Public,170.0,37.1,64.7
+Machakos,Pre-primary,Private,158.0,24.1,76.6
+Machakos,Primary,Total,545.0,45.3,56.3
+Machakos,Primary,Public,256.0,69.1,32.4
+Machakos,Primary,Private,289.0,24.2,77.5
+Machakos,Junior,Total,242.0,53.7,47.9
+Machakos,Junior,Public,147.0,72.8,29.3
+Machakos,Junior,Private,95.0,24.2,76.8
+Machakos,Secondary,Total,218.0,36.7,66.1
+Machakos,Secondary,Public,170.0,40.6,62.4
+Machakos,Secondary,Private,48.0,22.9,79.2
+Makueni,Pre-primary,Total,47.0,48.9,53.2
+Makueni,Pre-primary,Public,34.0,58.8,44.1
+Makueni,Pre-primary,Private,13.0,23.1,76.9
+Makueni,Primary,Total,156.0,53.2,51.3
+Makueni,Primary,Public,109.0,61.5,43.1
+Makueni,Primary,Private,47.0,34.0,70.2
+Makueni,Junior,Total,71.0,46.5,56.3
+Makueni,Junior,Public,49.0,53.1,49.0
+Makueni,Junior,Private,22.0,31.8,72.7
+Makueni,Secondary,Total,115.0,39.1,67.8
+Makueni,Secondary,Public,95.0,40.0,68.4
+Makueni,Secondary,Private,20.0,35.0,65.0
+Nyandarua,Pre-primary,Total,16.0,31.3,68.8
+Nyandarua,Pre-primary,Public,7.0,42.9,57.1
+Nyandarua,Pre-primary,Private,9.0,22.2,77.8
+Nyandarua,Primary,Total,119.0,44.5,58.0
+Nyandarua,Primary,Public,66.0,53.0,50.0
+Nyandarua,Primary,Private,53.0,34.0,67.9
+Nyandarua,Junior,Total,58.0,50.0,55.2
+Nyandarua,Junior,Public,30.0,63.3,43.3
+Nyandarua,Junior,Private,28.0,35.7,67.9
+Nyandarua,Secondary,Total,101.0,13.9,89.1
+Nyandarua,Secondary,Public,85.0,14.1,88.2
+Nyandarua,Secondary,Private,16.0,12.5,93.8
+Nyeri,Pre-primary,Total,74.0,18.9,83.8
+Nyeri,Pre-primary,Public,37.0,18.9,83.8
+Nyeri,Pre-primary,Private,37.0,18.9,83.8
+Nyeri,Primary,Total,149.0,18.1,83.2
+Nyeri,Primary,Public,85.0,20.0,82.4
+Nyeri,Primary,Private,64.0,15.6,84.4
+Nyeri,Junior,Total,88.0,18.2,81.8
+Nyeri,Junior,Public,50.0,20.0,80.0
+Nyeri,Junior,Private,38.0,15.8,84.2
+Nyeri,Secondary,Total,125.0,15.2,87.2
+Nyeri,Secondary,Public,115.0,15.7,87.0
+Nyeri,Secondary,Private,10.0,10.0,90.0
+Kirinyaga,Pre-primary,Total,52.0,42.3,59.6
+Kirinyaga,Pre-primary,Public,19.0,42.1,57.9
+Kirinyaga,Pre-primary,Private,33.0,42.4,60.6
+Kirinyaga,Primary,Total,182.0,47.3,56.0
+Kirinyaga,Primary,Public,96.0,53.1,50.0
+Kirinyaga,Primary,Private,86.0,40.7,62.8
+Kirinyaga,Junior,Total,107.0,44.9,57.9
+Kirinyaga,Junior,Public,62.0,51.6,51.6
+Kirinyaga,Junior,Private,45.0,35.6,66.7
+Kirinyaga,Secondary,Total,95.0,36.8,72.6
+Kirinyaga,Secondary,Public,88.0,39.8,70.5
+Kirinyaga,Secondary,Private,7.0,0.0,100.0
+Murang'a,Pre-primary,Total,45.0,22.2,82.2
+Murang'a,Pre-primary,Public,18.0,16.7,88.9
+Murang'a,Pre-primary,Private,27.0,25.9,77.8
+Murang'a,Primary,Total,190.0,23.2,78.4
+Murang'a,Primary,Public,110.0,25.5,77.3
+Murang'a,Primary,Private,80.0,20.0,80.0
+Murang'a,Junior,Total,70.0,22.9,81.4
+Murang'a,Junior,Public,42.0,23.8,81.0
+Murang'a,Junior,Private,28.0,21.4,82.1
+Murang'a,Secondary,Total,157.0,15.9,86.0
+Murang'a,Secondary,Public,140.0,16.4,85.7
+Murang'a,Secondary,Private,17.0,11.8,88.2
+Kiambu,Pre-primary,Total,536.0,8.0,93.3
+Kiambu,Pre-primary,Public,108.0,3.7,97.2
+Kiambu,Pre-primary,Private,428.0,9.1,92.3
+Kiambu,Primary,Total,873.0,7.8,92.7
+Kiambu,Primary,Public,264.0,4.2,96.6
+Kiambu,Primary,Private,609.0,9.4,91.0
+Kiambu,Junior,Total,511.0,4.1,96.5
+Kiambu,Junior,Public,202.0,2.5,97.5
+Kiambu,Junior,Private,309.0,5.2,95.8
+Kiambu,Secondary,Total,254.0,2.8,97.2
+Kiambu,Secondary,Public,203.0,2.5,97.5
+Kiambu,Secondary,Private,51.0,3.9,96.1
+Turkana,Pre-primary,Total,17.0,35.3,64.7
+Turkana,Pre-primary,Public,7.0,42.9,57.1
+Turkana,Pre-primary,Private,10.0,30.0,70.0
+Turkana,Primary,Total,114.0,43.9,56.1
+Turkana,Primary,Public,84.0,45.2,54.8
+Turkana,Primary,Private,30.0,40.0,60.0
+Turkana,Junior,Total,44.0,43.2,59.1
+Turkana,Junior,Public,33.0,48.5,54.5
+Turkana,Junior,Private,11.0,27.3,72.7
+Turkana,Secondary,Total,37.0,37.8,62.2
+Turkana,Secondary,Public,29.0,44.8,55.2
+Turkana,Secondary,Private,8.0,12.5,87.5
+West Pokot,Pre-primary,Total,17.0,52.9,47.1
+West Pokot,Pre-primary,Public,13.0,53.8,46.2
+West Pokot,Pre-primary,Private,4.0,50.0,50.0
+West Pokot,Primary,Total,72.0,63.9,38.9
+West Pokot,Primary,Public,60.0,66.7,36.7
+West Pokot,Primary,Private,12.0,50.0,50.0
+West Pokot,Junior,Total,20.0,65.0,40.0
+West Pokot,Junior,Public,18.0,66.7,38.9
+West Pokot,Junior,Private,2.0,50.0,50.0
+West Pokot,Secondary,Total,30.0,40.0,66.7
+West Pokot,Secondary,Public,29.0,41.4,65.5
+West Pokot,Secondary,Private,1.0,0.0,100.0
+Samburu,Pre-primary,Total,4.0,25.0,75.0
+Samburu,Pre-primary,Public,1.0,100.0,0.0
+Samburu,Pre-primary,Private,3.0,0.0,100.0
+Samburu,Primary,Total,52.0,71.2,34.6
+Samburu,Primary,Public,38.0,81.6,23.7
+Samburu,Primary,Private,14.0,42.9,64.3
+Samburu,Junior,Total,14.0,28.6,71.4
+Samburu,Junior,Public,9.0,33.3,66.7
+Samburu,Junior,Private,5.0,20.0,80.0
+Samburu,Secondary,Total,27.0,66.7,40.7
+Samburu,Secondary,Public,23.0,69.6,34.8
+Samburu,Secondary,Private,4.0,50.0,75.0
+Trans Nzoia,Pre-primary,Total,20.0,60.0,40.0
+Trans Nzoia,Pre-primary,Public,7.0,85.7,14.3
+Trans Nzoia,Pre-primary,Private,13.0,46.2,53.8
+Trans Nzoia,Primary,Total,143.0,55.9,49.0
+Trans Nzoia,Primary,Public,72.0,63.9,45.8
+Trans Nzoia,Primary,Private,71.0,47.9,52.1
+Trans Nzoia,Junior,Total,25.0,60.0,40.0
+Trans Nzoia,Junior,Public,11.0,72.7,27.3
+Trans Nzoia,Junior,Private,14.0,50.0,50.0
+Trans Nzoia,Secondary,Total,61.0,41.0,60.7
+Trans Nzoia,Secondary,Public,54.0,40.7,59.3
+Trans Nzoia,Secondary,Private,7.0,42.9,71.4
+Uasin Gishu,Pre-primary,Total,32.0,21.9,78.1
+Uasin Gishu,Pre-primary,Public,13.0,15.4,84.6
+Uasin Gishu,Pre-primary,Private,19.0,26.3,73.7
+Uasin Gishu,Primary,Total,185.0,39.5,63.2
+Uasin Gishu,Primary,Public,64.0,46.9,54.7
+Uasin Gishu,Primary,Private,121.0,35.5,67.8
+Uasin Gishu,Junior,Total,55.0,21.8,78.2
+Uasin Gishu,Junior,Public,23.0,21.7,78.3
+Uasin Gishu,Junior,Private,32.0,21.9,78.1
+Uasin Gishu,Secondary,Total,87.0,23.0,78.2
+Uasin Gishu,Secondary,Public,69.0,26.1,75.4
+Uasin Gishu,Secondary,Private,18.0,11.1,88.9
+Elgeyo/Marakwet,Pre-primary,Total,6.0,33.3,66.7
+Elgeyo/Marakwet,Pre-primary,Public,3.0,66.7,33.3
+Elgeyo/Marakwet,Pre-primary,Private,3.0,0.0,100.0
+Elgeyo/Marakwet,Primary,Total,104.0,73.1,27.9
+Elgeyo/Marakwet,Primary,Public,72.0,77.8,23.6
+Elgeyo/Marakwet,Primary,Private,32.0,62.5,37.5
+Elgeyo/Marakwet,Junior,Total,39.0,71.8,30.8
+Elgeyo/Marakwet,Junior,Public,29.0,82.8,20.7
+Elgeyo/Marakwet,Junior,Private,10.0,40.0,60.0
+Elgeyo/Marakwet,Secondary,Total,46.0,52.2,52.2
+Elgeyo/Marakwet,Secondary,Public,44.0,52.3,52.3
+Elgeyo/Marakwet,Secondary,Private,2.0,50.0,50.0
+Nandi,Pre-primary,Total,23.0,26.1,73.9
+Nandi,Pre-primary,Public,11.0,0.0,100.0
+Nandi,Pre-primary,Private,12.0,50.0,50.0
+Nandi,Primary,Total,123.0,28.5,71.5
+Nandi,Primary,Public,85.0,30.6,69.4
+Nandi,Primary,Private,38.0,23.7,76.3
+Nandi,Junior,Total,44.0,29.5,72.7
+Nandi,Junior,Public,32.0,28.1,75.0
+Nandi,Junior,Private,12.0,33.3,66.7
+Nandi,Secondary,Total,80.0,27.5,75.0
+Nandi,Secondary,Public,78.0,28.2,74.4
+Nandi,Secondary,Private,2.0,0.0,100.0
+Baringo,Pre-primary,Total,8.0,50.0,50.0
+Baringo,Pre-primary,Public,4.0,50.0,50.0
+Baringo,Pre-primary,Private,4.0,50.0,50.0
+Baringo,Primary,Total,62.0,77.4,25.8
+Baringo,Primary,Public,44.0,81.8,20.5
+Baringo,Primary,Private,18.0,66.7,38.9
+Baringo,Junior,Total,28.0,71.4,28.6
+Baringo,Junior,Public,18.0,72.2,27.8
+Baringo,Junior,Private,10.0,70.0,30.0
+Baringo,Secondary,Total,53.0,67.9,37.7
+Baringo,Secondary,Public,50.0,68.0,38.0
+Baringo,Secondary,Private,3.0,66.7,33.3
+Laikipia,Pre-primary,Total,42.0,19.0,88.1
+Laikipia,Pre-primary,Public,22.0,13.6,86.4
+Laikipia,Pre-primary,Private,20.0,25.0,90.0
+Laikipia,Primary,Total,137.0,26.3,75.2
+Laikipia,Primary,Public,86.0,24.4,75.6
+Laikipia,Primary,Private,51.0,29.4,74.5
+Laikipia,Junior,Total,75.0,24.0,78.7
+Laikipia,Junior,Public,51.0,21.6,80.4
+Laikipia,Junior,Private,24.0,29.2,75.0
+Laikipia,Secondary,Total,82.0,18.3,82.9
+Laikipia,Secondary,Public,74.0,20.3,81.1
+Laikipia,Secondary,Private,8.0,0.0,100.0
+Nakuru,Pre-primary,Total,416.0,13.5,88.5
+Nakuru,Pre-primary,Public,162.0,11.7,90.1
+Nakuru,Pre-primary,Private,254.0,14.6,87.4
+Nakuru,Primary,Total,590.0,20.8,81.5
+Nakuru,Primary,Public,280.0,21.8,80.4
+Nakuru,Primary,Private,310.0,20.0,82.6
+Nakuru,Junior,Total,419.0,17.7,84.5
+Nakuru,Junior,Public,234.0,21.8,79.9
+Nakuru,Junior,Private,185.0,12.4,90.3
+Nakuru,Secondary,Total,289.0,7.6,94.1
+Nakuru,Secondary,Public,217.0,6.5,95.4
+Nakuru,Secondary,Private,72.0,11.1,90.3
+Narok,Pre-primary,Total,83.0,38.6,62.7
+Narok,Pre-primary,Public,46.0,41.3,60.9
+Narok,Pre-primary,Private,37.0,35.1,64.9
+Narok,Primary,Total,239.0,54.4,46.9
+Narok,Primary,Public,165.0,55.8,44.8
+Narok,Primary,Private,74.0,51.4,51.4
+Narok,Junior,Total,113.0,43.4,59.3
+Narok,Junior,Public,76.0,47.4,56.6
+Narok,Junior,Private,37.0,35.1,64.9
+Narok,Secondary,Total,63.0,46.0,55.6
+Narok,Secondary,Public,56.0,46.4,55.4
+Narok,Secondary,Private,7.0,42.9,57.1
+Kajiado,Pre-primary,Total,141.0,16.3,85.8
+Kajiado,Pre-primary,Public,15.0,33.3,66.7
+Kajiado,Pre-primary,Private,126.0,14.3,88.1
+Kajiado,Primary,Total,416.0,15.9,84.6
+Kajiado,Primary,Public,81.0,24.7,75.3
+Kajiado,Primary,Private,335.0,13.7,86.9
+Kajiado,Junior,Total,148.0,12.2,89.2
+Kajiado,Junior,Public,39.0,15.4,84.6
+Kajiado,Junior,Private,109.0,11.0,90.8
+Kajiado,Secondary,Total,113.0,11.5,89.4
+Kajiado,Secondary,Public,63.0,12.7,87.3
+Kajiado,Secondary,Private,50.0,10.0,92.0
+Kericho,Pre-primary,Total,55.0,72.7,34.5
+Kericho,Pre-primary,Public,29.0,86.2,17.2
+Kericho,Pre-primary,Private,26.0,57.7,53.8
+Kericho,Primary,Total,224.0,61.6,39.3
+Kericho,Primary,Public,126.0,73.0,27.8
+Kericho,Primary,Private,98.0,46.9,54.1
+Kericho,Junior,Total,64.0,64.1,42.2
+Kericho,Junior,Public,42.0,71.4,31.0
+Kericho,Junior,Private,22.0,50.0,63.6
+Kericho,Secondary,Total,163.0,36.2,68.1
+Kericho,Secondary,Public,158.0,36.7,67.7
+Kericho,Secondary,Private,5.0,20.0,80.0
+Bomet,Pre-primary,Total,69.0,26.1,73.9
+Bomet,Pre-primary,Public,52.0,28.8,71.2
+Bomet,Pre-primary,Private,17.0,17.6,82.4
+Bomet,Primary,Total,218.0,33.9,67.4
+Bomet,Primary,Public,172.0,34.9,66.9
+Bomet,Primary,Private,46.0,30.4,69.6
+Bomet,Junior,Total,123.0,34.1,66.7
+Bomet,Junior,Public,97.0,34.0,66.0
+Bomet,Junior,Private,26.0,34.6,69.2
+Bomet,Secondary,Total,99.0,23.2,79.8
+Bomet,Secondary,Public,96.0,21.9,81.3
+Bomet,Secondary,Private,3.0,66.7,33.3
+Kakamega,Pre-primary,Total,26.0,61.5,46.2
+Kakamega,Pre-primary,Public,12.0,66.7,33.3
+Kakamega,Pre-primary,Private,14.0,57.1,57.1
+Kakamega,Primary,Total,159.0,44.7,59.1
+Kakamega,Primary,Public,93.0,44.1,58.1
+Kakamega,Primary,Private,66.0,45.5,60.6
+Kakamega,Junior,Total,56.0,42.9,57.1
+Kakamega,Junior,Public,36.0,47.2,52.8
+Kakamega,Junior,Private,20.0,35.0,65.0
+Kakamega,Secondary,Total,102.0,37.3,64.7
+Kakamega,Secondary,Public,94.0,38.3,63.8
+Kakamega,Secondary,Private,8.0,25.0,75.0
+Vihiga,Pre-primary,Total,9.0,55.6,44.4
+Vihiga,Pre-primary,Public,6.0,83.3,16.7
+Vihiga,Pre-primary,Private,3.0,0.0,100.0
+Vihiga,Primary,Total,43.0,39.5,62.8
+Vihiga,Primary,Public,29.0,44.8,55.2
+Vihiga,Primary,Private,14.0,28.6,78.6
+Vihiga,Junior,Total,14.0,57.1,57.1
+Vihiga,Junior,Public,9.0,77.8,33.3
+Vihiga,Junior,Private,5.0,20.0,100.0
+Vihiga,Secondary,Total,48.0,33.3,68.8
+Vihiga,Secondary,Public,47.0,34.0,68.1
+Vihiga,Secondary,Private,1.0,0.0,100.0
+Bungoma,Pre-primary,Total,51.0,56.9,43.1
+Bungoma,Pre-primary,Public,33.0,51.5,48.5
+Bungoma,Pre-primary,Private,18.0,66.7,33.3
+Bungoma,Primary,Total,274.0,61.7,42.3
+Bungoma,Primary,Public,207.0,61.4,42.0
+Bungoma,Primary,Private,67.0,62.7,43.3
+Bungoma,Junior,Total,65.0,61.5,40.0
+Bungoma,Junior,Public,48.0,62.5,39.6
+Bungoma,Junior,Private,17.0,58.8,41.2
+Bungoma,Secondary,Total,97.0,51.5,57.7
+Bungoma,Secondary,Public,92.0,50.0,58.7
+Bungoma,Secondary,Private,5.0,80.0,40.0
+Busia,Pre-primary,Total,13.0,53.8,46.2
+Busia,Pre-primary,Public,4.0,50.0,50.0
+Busia,Pre-primary,Private,9.0,55.6,44.4
+Busia,Primary,Total,183.0,60.7,41.0
+Busia,Primary,Public,133.0,67.7,34.6
+Busia,Primary,Private,50.0,42.0,58.0
+Busia,Junior,Total,60.0,76.7,23.3
+Busia,Junior,Public,52.0,80.8,19.2
+Busia,Junior,Private,8.0,50.0,50.0
+Busia,Secondary,Total,64.0,50.0,54.7
+Busia,Secondary,Public,62.0,48.4,56.5
+Busia,Secondary,Private,2.0,100.0,0.0
+Siaya,Pre-primary,Total,11.0,36.4,63.6
+Siaya,Pre-primary,Public,3.0,66.7,33.3
+Siaya,Pre-primary,Private,8.0,25.0,75.0
+Siaya,Primary,Total,118.0,54.2,50.0
+Siaya,Primary,Public,81.0,65.4,40.7
+Siaya,Primary,Private,37.0,29.7,70.3
+Siaya,Junior,Total,19.0,68.4,36.8
+Siaya,Junior,Public,16.0,75.0,31.3
+Siaya,Junior,Private,3.0,33.3,66.7
+Siaya,Secondary,Total,72.0,38.9,62.5
+Siaya,Secondary,Public,71.0,39.4,62.0
+Siaya,Secondary,Private,1.0,0.0,100.0
+Kisumu,Pre-primary,Total,49.0,40.8,61.2
+Kisumu,Pre-primary,Public,14.0,78.6,21.4
+Kisumu,Pre-primary,Private,35.0,25.7,77.1
+Kisumu,Primary,Total,154.0,46.8,56.5
+Kisumu,Primary,Public,76.0,61.8,40.8
+Kisumu,Primary,Private,78.0,32.1,71.8
+Kisumu,Junior,Total,57.0,45.6,56.1
+Kisumu,Junior,Public,34.0,64.7,35.3
+Kisumu,Junior,Private,23.0,17.4,87.0
+Kisumu,Secondary,Total,62.0,32.3,74.2
+Kisumu,Secondary,Public,56.0,32.1,73.2
+Kisumu,Secondary,Private,6.0,33.3,83.3
+Homa Bay,Pre-primary,Total,107.0,65.4,36.4
+Homa Bay,Pre-primary,Public,52.0,80.8,19.2
+Homa Bay,Pre-primary,Private,55.0,50.9,52.7
+Homa Bay,Primary,Total,246.0,60.6,41.9
+Homa Bay,Primary,Public,134.0,67.9,34.3
+Homa Bay,Primary,Private,112.0,51.8,50.9
+Homa Bay,Junior,Total,102.0,67.6,35.3
+Homa Bay,Junior,Public,66.0,74.2,28.8
+Homa Bay,Junior,Private,36.0,55.6,47.2
+Homa Bay,Secondary,Total,102.0,42.2,59.8
+Homa Bay,Secondary,Public,94.0,42.6,59.6
+Homa Bay,Secondary,Private,8.0,37.5,62.5
+Migori,Pre-primary,Total,14.0,50.0,57.1
+Migori,Pre-primary,Public,9.0,66.7,44.4
+Migori,Pre-primary,Private,5.0,20.0,80.0
+Migori,Primary,Total,129.0,53.5,48.8
+Migori,Primary,Public,81.0,66.7,35.8
+Migori,Primary,Private,48.0,31.3,70.8
+Migori,Junior,Total,21.0,38.1,61.9
+Migori,Junior,Public,12.0,58.3,41.7
+Migori,Junior,Private,9.0,11.1,88.9
+Migori,Secondary,Total,71.0,35.2,69.0
+Migori,Secondary,Public,63.0,36.5,68.3
+Migori,Secondary,Private,8.0,25.0,75.0
+Kisii,Pre-primary,Total,94.0,70.2,29.8
+Kisii,Pre-primary,Public,54.0,77.8,22.2
+Kisii,Pre-primary,Private,40.0,60.0,40.0
+Kisii,Primary,Total,322.0,59.9,43.8
+Kisii,Primary,Public,192.0,64.1,39.1
+Kisii,Primary,Private,130.0,53.8,50.8
+Kisii,Junior,Total,101.0,55.4,45.5
+Kisii,Junior,Public,72.0,62.5,38.9
+Kisii,Junior,Private,29.0,37.9,62.1
+Kisii,Secondary,Total,134.0,47.0,56.0
+Kisii,Secondary,Public,129.0,48.1,55.0
+Kisii,Secondary,Private,5.0,20.0,80.0
+Nyamira,Pre-primary,Total,49.0,77.6,22.4
+Nyamira,Pre-primary,Public,35.0,68.6,31.4
+Nyamira,Pre-primary,Private,14.0,100.0,0.0
+Nyamira,Primary,Total,80.0,77.5,26.3
+Nyamira,Primary,Public,57.0,82.5,19.3
+Nyamira,Primary,Private,23.0,65.2,43.5
+Nyamira,Junior,Total,2.0,50.0,50.0
+Nyamira,Junior,Public,2.0,50.0,50.0
+Nyamira,Junior,Private,0.0,0.0,0.0
+Nyamira,Secondary,Total,43.0,60.5,44.2
+Nyamira,Secondary,Public,42.0,59.5,45.2
+Nyamira,Secondary,Private,1.0,100.0,0.0
+Nairobi City,Pre-primary,Total,1193.0,12.9,88.1
+Nairobi City,Pre-primary,Public,52.0,1.9,98.1
+Nairobi City,Pre-primary,Private,1141.0,13.4,87.6
+Nairobi City,Primary,Total,1708.0,12.1,88.9
+Nairobi City,Primary,Public,144.0,3.5,96.5
+Nairobi City,Primary,Private,1564.0,12.9,88.2
+Nairobi City,Junior,Total,740.0,7.2,94.1
+Nairobi City,Junior,Public,96.0,5.2,94.8
+Nairobi City,Junior,Private,644.0,7.5,93.9
+Nairobi City,Secondary,Total,267.0,8.6,92.1
+Nairobi City,Secondary,Public,92.0,5.4,95.7
+Nairobi City,Secondary,Private,175.0,10.3,90.3
