@@ -1,0 +1,4 @@
+survey,group,coverage,survey_year,survey_pct,dataset_column,dataset_scope,url
+OECD TALIS 2024,Lower-secondary teachers who used AI in their work,International,2024,37,teacher_ai_usage_pct,All 10 countries,https://digital-skills-jobs.europa.eu/en/latest/news/oecd-digital-education-outlook-2026-how-generative-ai-can-support-learning-when-used
+RAND survey panels,Students who used AI for school,United States,2025,54,student_ai_usage_pct,United States,https://www.rand.org/t/RRA4180-1
+RAND survey panels,"English, maths and science teachers who used AI for school",United States,2025,53,teacher_ai_usage_pct,United States,https://www.rand.org/t/RRA4180-1
