@@ -1,0 +1,12 @@
+dimension,group,dp_pct,cp_pct
+Schools,"IB Africa, Europe and Middle East",36.5,24.5
+Schools,IB Americas,44.3,60.0
+Schools,IB Asia-Pacific,19.1,15.5
+Students,"IB Africa, Europe and Middle East",32.8,12.5
+Students,IB Americas,49.3,83.4
+Students,IB Asia-Pacific,17.9,4.1
+Legal status,State schools,39.6,59.7
+Legal status,Private schools,60.4,40.3
+Gender,Female,54.3,53.4
+Gender,Male,45.2,45.3
+Category,Anticipated,19.8,22.5

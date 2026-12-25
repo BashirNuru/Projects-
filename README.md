@@ -5,7 +5,7 @@ Education data, exam results, AI in education and energy access, analysed with P
 | Folder | What it covers | Projects |
 |---|---|---|
 | 🤖 [AI AND EDUCATION](AI%20AND%20EDUCATION/) | How AI is used in teaching and learning, whether schools are ready for it, and how AI policy is being implemented | 4 |
-| 🎓 [EDUCATION DATA ANALYSIS](EDUCATION%20DATA%20ANALYSIS/) | Exam results, educational equity, school resources and education spending in Kenya, Africa, the UK and the world | 12 |
+| 🎓 [EDUCATION DATA ANALYSIS](EDUCATION%20DATA%20ANALYSIS/) | Exam results, educational equity, school resources and education spending in Kenya, Africa, the UK and the world | 13 |
 | ⚡ [ENERGY ACCESS](ENERGY%20ACCESS/) | Electricity access and off-grid renewable energy in the Global South and East Africa | 2 |
 
 ## 🤖 AI and Education
@@ -26,6 +26,7 @@ Education data, exam results, AI in education and energy access, analysed with P
 | [What drives student GPA? Academic, lifestyle and GIS analysis](EDUCATION%20DATA%20ANALYSIS/student-gpa-analysis/) | Do study hours, sleep, stress, attendance or social media predict GPA, and how is GPA built? Includes a Kenya county GIS workflow (simulated locations) | Hypothesis tests, OLS, random forest, cross-validation, GeoPandas, Moran's I, Folium |
 | [Who gets the grades? A-level attainment in England](https://github.com/BashirNuru/a-level-attainment-analysis) | How big is the disadvantage gap, and what predicts results and value added across 1,533 schools? | Time series, non-parametric tests, weighted least squares, k-means |
 | [IB Diploma November 2025 results](https://github.com/BashirNuru/ib-dp-nov2025-results-analysis) | How do the three IB regions compare, and which subjects do well or badly? | PDF extraction, CRISP-DM, chi-square, Wilcoxon, clustering |
+| [Progress of the IB Diploma and Career-related Programmes, 2022–2026](EDUCATION%20DATA%20ANALYSIS/ib-dp-cp-progress-2022-2026/) | How have the IB Diploma and Career-related Programmes grown since 2022, how do their results compare, and is the CP catching up? (May 2026 IB bulletin, 5 sessions) | OCR extraction and validation, growth indexing, two-proportion tests, growth decomposition, scenario range |
 | [KCSE 2025 analysis](https://github.com/BashirNuru/kcse-2025-analysis) | Where are Kenya's gender, age and school-type gaps in KCSE? | PDF extraction, validation, chi-square, OLS, k-means, PCA |
 | [Public education spending in Africa](https://github.com/BashirNuru/africa-education-spending-analysis) | How many of Africa's 54 countries meet the 4–6% of GDP education benchmark, and do regions differ? | UNESCO UIS data, data-quality checks, Kruskal-Wallis, Mann-Whitney, Wilcoxon |
 | [Early childhood, private schooling and STEM in Africa](https://github.com/BashirNuru/africa-early-childhood-private-schooling-stem) | How does Africa compare with the world on pre-primary enrolment, private schooling and the STEM gender gap? Does private provision fill the early-childhood gap? | UNESCO UIS SDMX data (225 countries), data cleaning, Mann-Whitney, Wilcoxon, Spearman, gender parity index |

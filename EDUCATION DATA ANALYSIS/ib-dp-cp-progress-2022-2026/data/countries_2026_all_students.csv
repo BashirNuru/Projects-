@@ -1,0 +1,153 @@
+region,country,students,suppressed
+IB Americas,ANTIGUA AND BARBUDA,15,False
+IB Americas,ARGENTINA,243,False
+IB Americas,BAHAMAS,70,False
+IB Americas,BARBADOS,19,False
+IB Americas,BERMUDA,84,False
+IB Americas,BOLIVIA,,True
+IB Americas,BRAZIL,1337,False
+IB Americas,BRITISH VIRGIN ISLANDS,22,False
+IB Americas,CANADA,13454,False
+IB Americas,CAYMAN ISLANDS,49,False
+IB Americas,CHILE,1497,False
+IB Americas,COLOMBIA,1963,False
+IB Americas,COSTA RICA,401,False
+IB Americas,CURAÇAO,22,False
+IB Americas,DOMINICAN REPUBLIC,273,False
+IB Americas,ECUADOR,1976,False
+IB Americas,EL SALVADOR,204,False
+IB Americas,GUATEMALA,,True
+IB Americas,HONDURAS,125,False
+IB Americas,JAMAICA,95,False
+IB Americas,MEXICO,4756,False
+IB Americas,NICARAGUA,16,False
+IB Americas,PANAMA,195,False
+IB Americas,PERU,148,False
+IB Americas,PUERTO RICO,97,False
+IB Americas,SINT MAARTEN (DUTCH PART),21,False
+IB Americas,UNITED STATES,104130,False
+IB Americas,URUGUAY,73,False
+IB Americas,VENEZUELA,314,False
+IB Americas,VIRGIN ISLANDS (U.S.),21,False
+IB Asia-Pacific,AUSTRALIA,283,False
+IB Asia-Pacific,BANGLADESH,144,False
+IB Asia-Pacific,BRUNEI DARUSSALAM,95,False
+IB Asia-Pacific,CAMBODIA,250,False
+IB Asia-Pacific,CHINA,5106,False
+IB Asia-Pacific,FIJI,,True
+IB Asia-Pacific,GUAM,56,False
+IB Asia-Pacific,HONG KONG,2912,False
+IB Asia-Pacific,INDIA,6265,False
+IB Asia-Pacific,INDONESIA,2470,False
+IB Asia-Pacific,JAPAN,800,False
+IB Asia-Pacific,LAOS,30,False
+IB Asia-Pacific,MACAO,102,False
+IB Asia-Pacific,MALAYSIA,720,False
+IB Asia-Pacific,MONGOLIA,283,False
+IB Asia-Pacific,MYANMAR,60,False
+IB Asia-Pacific,NEPAL,184,False
+IB Asia-Pacific,NEW ZEALAND,34,False
+IB Asia-Pacific,PAKISTAN,442,False
+IB Asia-Pacific,PHILIPPINES,866,False
+IB Asia-Pacific,SINGAPORE,2250,False
+IB Asia-Pacific,SOUTH KOREA,603,False
+IB Asia-Pacific,SRI LANKA,22,False
+IB Asia-Pacific,TAIWAN,522,False
+IB Asia-Pacific,THAILAND,1266,False
+IB Asia-Pacific,VIETNAM,810,False
+"IB Africa, Europe and Middle East",ALBANIA,94,False
+"IB Africa, Europe and Middle East",ANDORRA,61,False
+"IB Africa, Europe and Middle East",ANGOLA,27,False
+"IB Africa, Europe and Middle East",ARMENIA,207,False
+"IB Africa, Europe and Middle East",AUSTRIA,789,False
+"IB Africa, Europe and Middle East",AZERBAIJAN,235,False
+"IB Africa, Europe and Middle East",BAHRAIN,600,False
+"IB Africa, Europe and Middle East",BELGIUM,367,False
+"IB Africa, Europe and Middle East",BOSNIA AND HERZEGOVINA,197,False
+"IB Africa, Europe and Middle East",BOTSWANA,,True
+"IB Africa, Europe and Middle East",BULGARIA,196,False
+"IB Africa, Europe and Middle East",BURKINA FASO,46,False
+"IB Africa, Europe and Middle East",BURUNDI,21,False
+"IB Africa, Europe and Middle East",CAMEROON,138,False
+"IB Africa, Europe and Middle East",CONGO,,True
+"IB Africa, Europe and Middle East",CONGO (DEMOCRATIC REPUBLIC OF THE),76,False
+"IB Africa, Europe and Middle East",CÔTE D'IVOIRE,162,False
+"IB Africa, Europe and Middle East",CROATIA,117,False
+"IB Africa, Europe and Middle East",CUBA,17,False
+"IB Africa, Europe and Middle East",CYPRUS,81,False
+"IB Africa, Europe and Middle East",CZECHIA,562,False
+"IB Africa, Europe and Middle East",DENMARK,1115,False
+"IB Africa, Europe and Middle East",EGYPT,1054,False
+"IB Africa, Europe and Middle East",ESTONIA,126,False
+"IB Africa, Europe and Middle East",ESWATINI,32,False
+"IB Africa, Europe and Middle East",ETHIOPIA,131,False
+"IB Africa, Europe and Middle East",FINLAND,687,False
+"IB Africa, Europe and Middle East",FRANCE,713,False
+"IB Africa, Europe and Middle East",GABON,32,False
+"IB Africa, Europe and Middle East",GEORGIA,183,False
+"IB Africa, Europe and Middle East",GERMANY,2371,False
+"IB Africa, Europe and Middle East",GHANA,308,False
+"IB Africa, Europe and Middle East",GREECE,878,False
+"IB Africa, Europe and Middle East",GUERNSEY,66,False
+"IB Africa, Europe and Middle East",HUNGARY,341,False
+"IB Africa, Europe and Middle East",ICELAND,51,False
+"IB Africa, Europe and Middle East",IRAN,106,False
+"IB Africa, Europe and Middle East",IRAQ,84,False
+"IB Africa, Europe and Middle East",IRELAND,89,False
+"IB Africa, Europe and Middle East",ISLE OF MAN,37,False
+"IB Africa, Europe and Middle East",ISRAEL,168,False
+"IB Africa, Europe and Middle East",ITALY,1582,False
+"IB Africa, Europe and Middle East",JORDAN,914,False
+"IB Africa, Europe and Middle East",KAZAKHSTAN,388,False
+"IB Africa, Europe and Middle East",KENYA,505,False
+"IB Africa, Europe and Middle East",KOSOVO,13,False
+"IB Africa, Europe and Middle East",KUWAIT,623,False
+"IB Africa, Europe and Middle East",KYRGYZSTAN,29,False
+"IB Africa, Europe and Middle East",LATVIA,254,False
+"IB Africa, Europe and Middle East",LEBANON,442,False
+"IB Africa, Europe and Middle East",LESOTHO,100,False
+"IB Africa, Europe and Middle East",LITHUANIA,344,False
+"IB Africa, Europe and Middle East",LUXEMBOURG,211,False
+"IB Africa, Europe and Middle East",MADAGASCAR,18,False
+"IB Africa, Europe and Middle East",MALAWI,24,False
+"IB Africa, Europe and Middle East",MALI,28,False
+"IB Africa, Europe and Middle East",MALTA,94,False
+"IB Africa, Europe and Middle East",MAURITIUS,61,False
+"IB Africa, Europe and Middle East",MONACO,53,False
+"IB Africa, Europe and Middle East",MONTENEGRO,31,False
+"IB Africa, Europe and Middle East",MOROCCO,180,False
+"IB Africa, Europe and Middle East",MOZAMBIQUE,76,False
+"IB Africa, Europe and Middle East",NAMIBIA,35,False
+"IB Africa, Europe and Middle East",NETHERLANDS,4641,False
+"IB Africa, Europe and Middle East",NIGER,23,False
+"IB Africa, Europe and Middle East",NIGERIA,85,False
+"IB Africa, Europe and Middle East",NORTH MACEDONIA,119,False
+"IB Africa, Europe and Middle East",NORWAY,799,False
+"IB Africa, Europe and Middle East",OMAN,164,False
+"IB Africa, Europe and Middle East",PALESTINE,115,False
+"IB Africa, Europe and Middle East",POLAND,2373,False
+"IB Africa, Europe and Middle East",PORTUGAL,689,False
+"IB Africa, Europe and Middle East",QATAR,675,False
+"IB Africa, Europe and Middle East",ROMANIA,236,False
+"IB Africa, Europe and Middle East",RWANDA,120,False
+"IB Africa, Europe and Middle East",SAUDI ARABIA,692,False
+"IB Africa, Europe and Middle East",SENEGAL,262,False
+"IB Africa, Europe and Middle East",SERBIA,117,False
+"IB Africa, Europe and Middle East",SIERRA LEONE,,True
+"IB Africa, Europe and Middle East",SLOVAKIA,121,False
+"IB Africa, Europe and Middle East",SLOVENIA,177,False
+"IB Africa, Europe and Middle East",SOUTH AFRICA,67,False
+"IB Africa, Europe and Middle East",SPAIN,6837,False
+"IB Africa, Europe and Middle East",SWEDEN,1247,False
+"IB Africa, Europe and Middle East",SWITZERLAND,2203,False
+"IB Africa, Europe and Middle East",TANZANIA,274,False
+"IB Africa, Europe and Middle East",TOGO,73,False
+"IB Africa, Europe and Middle East",TUNISIA,185,False
+"IB Africa, Europe and Middle East",TÜRKIYE,1837,False
+"IB Africa, Europe and Middle East",UGANDA,116,False
+"IB Africa, Europe and Middle East",UKRAINE,17,False
+"IB Africa, Europe and Middle East",UNITED ARAB EMIRATES,3278,False
+"IB Africa, Europe and Middle East",UNITED KINGDOM,5108,False
+"IB Africa, Europe and Middle East",UZBEKISTAN,82,False
+"IB Africa, Europe and Middle East",ZAMBIA,63,False
+"IB Africa, Europe and Middle East",ZIMBABWE,27,False
