@@ -54,7 +54,7 @@ Simulated data, associations and not causes, one AI purpose per student, and no 
 ## Credits
 
 - Data: *Student Study Habits & AI Impact on Grades*, Kaggle (publisher: engammaratef)
-- Structure adapted from *Student Habits AI Use and Exam Scores*, Kaggle
+- Structure adapted from [Student Habits AI Use and Exam Scores](https://www.kaggle.com/code/devraai/student-habits-ai-use-and-exam-scores), Kaggle, Apache 2.0
 - The dataset is subject to the terms of its original source
 
 ## Author
