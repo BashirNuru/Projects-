@@ -4,7 +4,7 @@ Education data, exam results, AI in education and energy access, analysed with P
 
 | Folder | What it covers | Projects |
 |---|---|---|
-| 🤖 [AI AND EDUCATION](AI%20AND%20EDUCATION/) | How AI is used in teaching and learning, whether schools are ready for it, and how AI policy is being implemented | 4 |
+| 🤖 [AI AND EDUCATION](AI%20AND%20EDUCATION/) | How AI is used in teaching and learning, whether schools are ready for it, and how AI policy is being implemented | 5 |
 | 🎓 [EDUCATION DATA ANALYSIS](EDUCATION%20DATA%20ANALYSIS/) | Exam results, educational equity, school resources and education spending in Kenya, Africa, the UK and the world | 13 |
 | ⚡ [ENERGY ACCESS](ENERGY%20ACCESS/) | Electricity access and off-grid renewable energy in the Global South and East Africa | 2 |
 
@@ -16,6 +16,7 @@ Education data, exam results, AI in education and energy access, analysed with P
 | [Digital readiness and AI adoption in Kenyan schools](AI%20AND%20EDUCATION/kenya-school-digital-readiness/) | How ready are public schools for digital learning across Kenya's 47 counties, and could they adopt AI by 2030 through online, offline or teacher-mediated routes? (2024 KNBS School Census, Chapter 10) | PDF extraction and validation, composite index with PCA sensitivity check, k-means, intervention sizing, scenario analysis |
 | [From strategy to practice: AI policy implementation in Kenya](AI%20AND%20EDUCATION/kenya-ai-governance-survey-evidence/) | How wide is the gap between AI adoption and AI governance in Kenyan organisations, and what does it mean for schools? (7 surveys, 2025–2026) | Evidence compilation and coding, evidence-quality scoring, Wilson confidence intervals, gap metrics |
 | [AI use in education across ten countries: trends and a data-quality audit](AI%20AND%20EDUCATION/ai-use-in-education-global/) | What does a ten-country dataset say about AI use by students, teachers and schools in 2015–2026, do China and the United States differ, and can the data be trusted? (1,360 records; data appears simulated) | Detrended correlation, nested OLS with Holm correction, paired comparison, simulation, benchmarking against OECD and RAND surveys |
+| [Student study habits, AI use and exam scores](AI%20AND%20EDUCATION/student-habits-ai-and-exam-scores/) | Does the purpose of AI use matter more than the hours, can study habits predict exam scores, and what does generous marking hide? (5,000 simulated students) | Welch ANOVA with Holm correction, OLS with robust errors, nested cross-validation of six models, prediction intervals, error checks by group, early-support alert |
 
 ## 🎓 Education Data Analysis
 

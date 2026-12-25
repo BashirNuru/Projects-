@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy>=1.11
+statsmodels
+scikit-learn>=1.4
+jupyter
