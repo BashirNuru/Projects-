@@ -2,6 +2,8 @@
 
 A comparison of growth, results and reach in the IB Diploma Programme (DP) and Career-related Programme (CP), using the IB's *Final Statistical Bulletin, May 2026 Assessment Session*.
 
+**[Read the simple one-page version](https://htmlpreview.github.io/?https://github.com/BashirNuru/Projects-/blob/main/EDUCATION%20DATA%20ANALYSIS/ib-dp-cp-progress-2022-2026/index.html)**
+
 ## Main findings
 
 | May session | DP 2022 | DP 2026 | CP 2022 | CP 2026 |
