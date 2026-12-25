@@ -21,6 +21,7 @@ A comparison of growth, results and reach in the IB Diploma Programme (DP) and C
 ![Results](figures/2_results.png)
 
 ## Contents
+- `index.html` – one-page summary in plain language
 - `notebooks/ib_dp_cp_progress_analysis.ipynb` – full analysis
 - `IB_DP_CP_data.xlsx` – all extracted tables in one workbook, with a comparison sheet
 - `data/` – 12 clean CSV files extracted from the bulletin
