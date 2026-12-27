@@ -5,7 +5,7 @@ Education data, exam results, AI in education and energy access, analysed with P
 | Folder | What it covers | Projects |
 |---|---|---|
 | 🤖 [AI AND EDUCATION](AI%20AND%20EDUCATION/) | How AI is used in teaching and learning, whether schools are ready for it, and how AI policy is being implemented | 5 |
-| 🎓 [EDUCATION DATA ANALYSIS](EDUCATION%20DATA%20ANALYSIS/) | Exam results, educational equity, school resources and education spending in Kenya, Africa, the UK and the world | 13 |
+| 🎓 [EDUCATION DATA ANALYSIS](EDUCATION%20DATA%20ANALYSIS/) | Exam results, educational equity, school resources and education spending in Kenya, Africa, the UK and the world | 14 |
 | ⚡ [ENERGY ACCESS](ENERGY%20ACCESS/) | Electricity access and off-grid renewable energy in the Global South and East Africa | 2 |
 
 ## 🤖 AI and Education
