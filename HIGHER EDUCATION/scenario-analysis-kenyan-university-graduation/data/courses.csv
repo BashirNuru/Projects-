@@ -1,0 +1,43 @@
+course_domain,enrol_2024_male,enrol_2024_female,enrol_2024,enrol_2025_male,enrol_2025_female,enrol_2025,graduates_2024,graduates_2025,field,nominal_years,completion_index
+"Hygiene, Occupational Health and Safety",789,695,1484,76,677,1394,174,716,Services,4,119.9
+Physical and Related Sciences,7175,2909,10084,6334,2674,9008,3522,2461,Natural Sciences and Mathematics,4,118.7
+Medical Studies,8959,6980,15939,10156,7894,17964,2855,3131,Health,6,112.7
+Health Professions Education,1148,1119,2267,1640,1893,3534,601,659,Health,4,111.2
+"Education, Other",11151,13794,24945,15096,19655,34762,6359,6287,Education,4,101.4
+Business,52253,42238,94491,54895,48840,103742,24610,19944,Business and Administration,4,94.3
+Behavioral Sciences,835,1690,2525,957,1881,2840,515,640,Social and Behavioural Sciences,4,91.5
+Biological and Related Sciences,4793,3065,7858,4318,2904,7224,1947,1572,Natural Sciences and Mathematics,4,89.6
+Architecture and Built Environment,6250,2394,8644,5929,2160,8090,1581,1509,Engineering and Manufacturing,5,89.4
+Nursing,5740,6841,12581,6614,8520,15140,2465,3148,Health,4,89.2
+Mass Communication and Journalism,6585,7427,14012,7241,8193,15435,2935,3315,Communication and Information,4,89.2
+Social Sciences,13922,14653,28575,14632,17181,31818,6244,6404,Social and Behavioural Sciences,4,88.5
+Mathematics and Statistics,13978,6849,20827,12142,6370,18517,4822,4368,Natural Sciences and Mathematics,4,88.3
+Languages,1644,2470,4114,2174,3434,5608,764,1032,Arts and Humanities,4,87.3
+Engineering,23611,6116,29727,24529,6715,31245,5152,4639,Engineering and Manufacturing,5,82.3
+Information Systems and Services,1197,696,1893,3022,1775,4798,293,471,Computing and ICT,4,80.7
+Administration and Management Studies,8809,10219,19028,10702,10692,21395,3395,4250,Business and Administration,4,80.4
+Computer Science,11839,3738,15577,14298,5407,19706,2730,3349,Computing and ICT,4,78.1
+Rehabilitation Therapies,521,682,1203,556,728,1286,244,220,Health,4,77.1
+Education Arts,47561,57186,104747,57356,74675,132039,18446,21401,Education,4,76.1
+Information and Computer Technology,19158,7386,26544,16293,6106,22401,5001,4783,Computing and ICT,4,73.7
+Public Health,2814,2660,5474,3618,3283,6905,1002,999,Health,4,73.1
+Education Science,32870,20927,53797,36128,25236,61369,9351,10129,Education,4,72.4
+Veterinary,1552,686,2238,1955,861,2816,331,315,Agriculture and Veterinary,5,72.2
+Security Services,1789,689,2478,1689,866,2555,362,516,Services,4,70.9
+Law,4854,5812,10666,6722,6994,13717,1796,1823,Law,4,67.9
+Arts,13982,14420,28402,14329,14525,28856,3871,5460,Arts and Humanities,4,65.7
+Information Science,2432,2220,4652,2954,2154,5108,881,633,Communication and Information,4,65.1
+Humanities,12121,14160,26281,12658,12206,24866,4433,3956,Arts and Humanities,4,63.8
+"Computer Programming, Software and Media",2192,881,3073,2272,699,2972,397,547,Computing and ICT,4,61.4
+Environment,2735,1938,4673,3372,2264,5636,728,696,Natural Sciences and Mathematics,4,60.9
+Manufacturing and Production,1378,419,1797,1272,676,1948,290,253,Engineering and Manufacturing,4,60.4
+Allied Health and Clinical Sciences,5068,4368,9436,5259,4532,9794,1277,1483,Health,4,58.5
+Pharmacy,1765,1869,3634,2190,1984,4174,379,417,Health,5,54.8
+"Computer Systems, Networking and Telecoms",1838,761,2599,1495,546,2042,206,485,Computing and ICT,4,53.2
+Agriculture,11782,7382,19164,14074,9169,23245,2542,2335,Agriculture and Veterinary,4,50.9
+Dental Studies,146,110,256,378,366,744,1,106,Health,5,104.5
+Forestry,91,77,168,126,90,216,39,32,Agriculture and Veterinary,4,84.5
+Complementary Therapies,95,93,188,91,98,189,28,30,Health,4,61.7
+Fisheries,194,111,305,141,130,271,25,59,Agriculture and Veterinary,4,55.1
+Personal Services,331,588,919,430,744,1174,82,111,Services,4,42.0
+Optical Science,248,153,401,293,194,487,34,32,Health,4,32.9

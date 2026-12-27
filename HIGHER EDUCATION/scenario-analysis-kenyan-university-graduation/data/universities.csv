@@ -1,0 +1,76 @@
+university,public_or_private,main_campus_county,region,graduates_2023,enrol_2023,enrol_2024,enrol_2024_male,enrol_2024_female,quality_flag,graduates_per_100_enrolled
+Gretsa University,Private,Kiambu,Central,674,1439,1057,545,512,,54.01
+Egerton University,Public,Nakuru,Rift Valley,7514,21364,20620,12065,8555,,35.79
+Kenyatta University,Public,Nairobi,Nairobi,12643,38327,36013,18976,17037,,34.01
+Moi University,Public,Uasin Gishu,Rift Valley,5349,20931,17067,8836,8231,,28.15
+Zetech University,Private,Kiambu,Central,1098,3603,4343,2431,1905,,27.64
+Lukenya University,Private,Makueni,Eastern,730,2659,2847,1606,1241,,26.52
+Africa International University,Private,Nairobi,Nairobi,412,1767,1378,751,627,,26.2
+Technical University of Kenya,Public,Nairobi,Nairobi,2959,11076,13670,9661,4009,,23.91
+Mount Kenya University,Private,Kiambu,Central,7510,33150,30448,16391,14057,,23.62
+Dedan Kimathi University of Technology,Public,Nyeri,Central,2037,8458,9254,6785,2469,,23.0
+Africa Nazarene University,Private,Kajiado,Rift Valley,831,4252,3046,1650,1396,,22.77
+Pwani University,Public,Kilifi,Coast,1474,7337,7183,4043,3140,,20.3
+Technical University of Mombasa,Public,Mombasa,Coast,1652,8606,8564,6085,2479,,19.24
+Taita Taveta University,Public,Taita Taveta,Coast,588,3767,2625,1560,1065,,18.4
+Laikipia University,Public,Laikipia,Rift Valley,1334,7653,7652,3969,3683,,17.43
+Maasai Mara University,Public,Narok,Rift Valley,1407,7155,9089,4720,4369,,17.32
+Strathmore University,Private,Nairobi,Nairobi,1327,7675,8585,4509,4076,,16.32
+"University of Eastern Africa, Baraton",Private,Nandi,Rift Valley,701,5202,4021,2165,1856,,15.2
+St. Paul's University,Private,Kiambu,Central,879,6197,6133,2790,3343,,14.26
+Chuka University,Public,Tharaka-Nithi,Eastern,2116,14068,16775,9227,7548,,13.72
+Presbyterian University of East Africa,Private,Kiambu,Central,356,3043,2394,1173,1221,,13.1
+Maseno University,Public,Kisumu,Nyanza,3043,20874,27025,14494,12531,,12.71
+Meru University of Science and Technology,Public,Meru,Eastern,1105,7978,9521,6136,3385,,12.63
+Kibabii University,Public,Bungoma,Western,981,7007,8549,4885,3664,,12.61
+Jomo Kenyatta University of Agriculture and Technology,Public,Kiambu,Central,5211,38884,44112,26697,17415,,12.56
+Murang'a University of Technology,Public,Murang'a,Central,1047,7422,9713,6113,3600,,12.22
+Kabarak University,Private,Nakuru,Rift Valley,1597,13071,13379,7275,6104,,12.08
+Kisii University,Public,Kisii,Nyanza,2069,18944,16905,9672,7233,,11.54
+Kenya Methodist University,Private,Meru,Eastern,816,7222,7619,3936,3683,,11.0
+Daystar University,Private,Machakos,Eastern,767,7830,6307,2342,3965,,10.85
+University of Kabianga,Public,Kericho,Rift Valley,1099,9161,11136,5708,5428,,10.83
+Masinde Muliro University of Science and Technology,Public,Kakamega,Western,2411,20919,24277,13394,10883,,10.67
+Tom Mboya University,Public,Homa Bay,Nyanza,708,6109,7721,4478,3243,,10.24
+Kenya Highlands Evangelical University,Private,Kericho,Rift Valley,116,1045,1387,554,833,,9.54
+Catholic University of Eastern Africa,Private,Nairobi,Nairobi,747,8645,9769,4099,5670,,8.11
+Kirinyaga University,Public,Kirinyaga,Central,793,8169,11730,8113,3617,,7.97
+University of Nairobi,Public,Nairobi,Nairobi,2832,37805,41174,22597,18577,,7.17
+Kaimosi Friends University,Public,Vihiga,Western,381,6448,5752,2450,3302,,6.25
+South Eastern Kenya University,Public,Kitui,Eastern,485,8083,9188,5662,3526,,5.62
+Pan Africa Christian University,Private,Nairobi,Nairobi,64,1330,1502,740,762,,4.52
+Riara University,Private,Nairobi,Nairobi,2361,465,1551,812,739,enrolment figures for 2023 and 2024 differ by over 50%,234.23
+The East African University,Private,Kajiado,Rift Valley,803,449,593,347,246,"fewer than 1,000 students",154.13
+Umma University,Private,Kajiado,Rift Valley,1001,1473,968,517,451,enrolment figures for 2023 and 2024 differ by over 50%,82.02
+Uzima University,Private,Kisumu,Nyanza,114,249,366,208,158,"fewer than 1,000 students",37.07
+Pioneer International University,Private,Nairobi,Nairobi,223,1410,92,43,49,"fewer than 1,000 students; enrolment figures for 2023 and 2024 differ by over 50%",29.69
+Management University of Africa,Private,Nairobi,Nairobi,276,820,1061,482,579,"fewer than 1,000 students",29.35
+Aga Khan University,Private,Nairobi,Nairobi,169,478,789,288,501,"fewer than 1,000 students; enrolment figures for 2023 and 2024 differ by over 50%",26.68
+Hekima University College,Private,Nairobi,Nairobi,38,156,165,128,37,"fewer than 1,000 students",23.68
+KAG East University,Private,Nairobi,Nairobi,80,317,369,190,179,"fewer than 1,000 students",23.32
+University of Eldoret,Public,Uasin Gishu,Rift Valley,2851,11027,17805,9528,8277,enrolment figures for 2023 and 2024 differ by over 50%,19.78
+The Co-operative University of Kenya,Public,Nairobi,Nairobi,1022,6971,3437,1650,1787,enrolment figures for 2023 and 2024 differ by over 50%,19.64
+Marist International University College,Private,Nairobi,Nairobi,83,480,382,225,157,"fewer than 1,000 students",19.26
+University of Embu,Public,Embu,Eastern,975,8672,3460,1870,1590,enrolment figures for 2023 and 2024 differ by over 50%,16.07
+Kiriri Women's University of Science and Technology,Private,Nairobi,Nairobi,328,1343,2831,0,2831,enrolment figures for 2023 and 2024 differ by over 50%,15.72
+Scott Christian University,Private,Machakos,Eastern,80,641,405,208,197,"fewer than 1,000 students; enrolment figures for 2023 and 2024 differ by over 50%",15.3
+KCA University,Private,Nairobi,Nairobi,2429,19784,12527,6789,5738,enrolment figures for 2023 and 2024 differ by over 50%,15.04
+Multimedia University of Kenya,Public,Nairobi,Nairobi,1061,6058,9196,5931,3265,enrolment figures for 2023 and 2024 differ by over 50%,13.91
+Alupe University,Public,Busia,Western,223,712,2619,1480,1139,enrolment figures for 2023 and 2024 differ by over 50%,13.39
+Jaramogi Oginga Odinga University of Science and Technology,Public,Siaya,Nyanza,1180,7194,11523,7094,4429,enrolment figures for 2023 and 2024 differ by over 50%,12.61
+Great Lakes University of Kisumu,Private,Kisumu,Nyanza,212,1231,2156,1085,1071,enrolment figures for 2023 and 2024 differ by over 50%,12.52
+United States International University-Africa,Private,Nairobi,Nairobi,1331,5458,16771,7981,8790,enrolment figures for 2023 and 2024 differ by over 50%,11.98
+Adventist University of Africa,Private,Kajiado,Rift Valley,63,624,539,474,65,"fewer than 1,000 students",10.83
+International Leadership University,Private,Nairobi,Nairobi,29,300,240,146,94,"fewer than 1,000 students",10.74
+Karatina University,Public,Nyeri,Central,1006,7049,11902,6387,5515,enrolment figures for 2023 and 2024 differ by over 50%,10.62
+Garissa University,Public,Garissa,North Eastern,185,836,2765,1630,1135,enrolment figures for 2023 and 2024 differ by over 50%,10.27
+Machakos University,Public,Machakos,Eastern,1120,15367,9931,5673,4258,enrolment figures for 2023 and 2024 differ by over 50%,8.85
+Rongo University,Public,Migori,Nyanza,542,6009,11078,5778,5300,enrolment figures for 2023 and 2024 differ by over 50%,6.34
+Koitaleel Samoei University College,Public,Nandi,Rift Valley,56,1640,2837,1078,1759,enrolment figures for 2023 and 2024 differ by over 50%; very few graduates (new or under-reported),2.5
+Tangaza University,Private,Nairobi,Nairobi,26,1485,1337,737,600,very few graduates (new or under-reported),1.84
+Turkana University College,Public,Turkana,Rift Valley,24,1330,1875,1001,874,very few graduates (new or under-reported),1.5
+Tharaka University,Public,Tharaka-Nithi,Eastern,68,5126,7434,4312,3122,very few graduates (new or under-reported),1.08
+Bomet University College,Public,Bomet,Rift Valley,7,2849,4908,2214,2694,enrolment figures for 2023 and 2024 differ by over 50%; very few graduates (new or under-reported),0.18
+Amref International University,Private,Nairobi,Nairobi,0,457,1703,656,1047,enrolment figures for 2023 and 2024 differ by over 50%; very few graduates (new or under-reported),0.0
+Islamic University of Kenya,Private,Kajiado,Rift Valley,0,468,503,329,174,"fewer than 1,000 students; very few graduates (new or under-reported)",0.0
+Mama Ngina University College,Public,Kiambu,Central,0,172,1111,629,482,"fewer than 1,000 students; enrolment figures for 2023 and 2024 differ by over 50%; very few graduates (new or under-reported)",0.0
