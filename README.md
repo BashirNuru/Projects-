@@ -1,11 +1,12 @@
 # Data science projects by Bashir Omondi Nuru
 
-Education data, exam results, AI in education and energy access, analysed with Python. Projects are grouped into three folders. Projects inside this repository open in place; the others link to their own repositories.
+Education data, exam results, AI in education and energy access, analysed with Python. Projects are grouped into four folders. Projects inside this repository open in place; the others link to their own repositories.
 
 | Folder | What it covers | Projects |
 |---|---|---|
 | 🤖 [AI AND EDUCATION](AI%20AND%20EDUCATION/) | How AI is used in teaching and learning, whether schools are ready for it, and how AI policy is being implemented | 5 |
 | 🎓 [EDUCATION DATA ANALYSIS](EDUCATION%20DATA%20ANALYSIS/) | Exam results, educational equity, school resources and education spending in Kenya, Africa, the UK and the world | 14 |
+| 🏛️ [HIGHER EDUCATION](HIGHER%20EDUCATION/) | University enrolment, graduation, time to degree and links to jobs | 1 |
 | ⚡ [ENERGY ACCESS](ENERGY%20ACCESS/) | Electricity access and off-grid renewable energy in the Global South and East Africa | 2 |
 
 ## 🤖 AI and Education
@@ -36,6 +37,12 @@ Education data, exam results, AI in education and energy access, analysed with P
 | [IB vs Cambridge IGCSE/A Level in Africa](https://github.com/BashirNuru/africa-ib-cambridge-curricula) | How far do the IB and Cambridge curricula reach into African school systems compared with national curricula? (219 IB schools in 40 countries) | Multi-source data compilation with source tracking, comparative analysis |
 | [Cambridge IGCSE June 2026 results](https://github.com/BashirNuru/igcse-june-2026-results) | How do 58 IGCSE subjects compare on pass rates, top grades and ungraded shares, and how have 23 subjects changed since 2024? | PDF extraction to tidy CSVs, subject comparison, grading-scale comparison, trend analysis |
 | [State of Basic Education in Kenya: audit FY2024/25](https://github.com/BashirNuru/kenya-basic-education-audit-2025) | How does Kenya fund and deliver public basic education, according to the Auditor-General's report? (Kshs 92.8 bn of capitation on unverified enrolment) | OCR extraction of a 194-page scanned report, page-referenced dataset, financial analysis |
+
+## 🏛️ Higher Education
+
+| Project | What it answers | Methods |
+|---|---|---|
+| [Scenario Analysis of Graduation from Kenyan Universities: Completion, Gender, Region, Course and Jobs](HIGHER%20EDUCATION/scenario-analysis-kenyan-university-graduation/) | Who graduates from Kenyan universities and how many finish on time, how do gender, region, course and public or private status matter, and what would change under different scenarios? (CUE and KNBS, 77 universities, 47 counties, 2020–2026) | PDF extraction and validation, time-to-degree analysis, completion index, Mann-Whitney, Spearman, what-if scenarios |
 
 ## ⚡ Energy Access
 
