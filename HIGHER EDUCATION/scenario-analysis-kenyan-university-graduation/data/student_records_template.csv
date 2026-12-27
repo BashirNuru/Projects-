@@ -1,0 +1,3 @@
+student_code,university,public_or_private,course,normal_years,gender,home_county,admission_year,exit_year,graduated
+EXAMPLE-1,Example University,Public,Education (Arts),4,Female,Kisumu,2019,2023,1
+EXAMPLE-2,Example University,Public,Education (Arts),4,Male,Kitui,2019,2024,0
