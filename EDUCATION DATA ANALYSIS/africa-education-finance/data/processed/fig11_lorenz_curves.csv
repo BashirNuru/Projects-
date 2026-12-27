@@ -1,0 +1,97 @@
+country,year,level,cum_population_pct,cum_spending_pct
+Côte d'Ivoire,2015,Pre-primary,0,0.0
+Côte d'Ivoire,2015,Pre-primary,20,8.607
+Côte d'Ivoire,2015,Pre-primary,40,27.508
+Côte d'Ivoire,2015,Pre-primary,60,49.837
+Côte d'Ivoire,2015,Pre-primary,80,74.639
+Côte d'Ivoire,2015,Pre-primary,100,100.0
+Côte d'Ivoire,2015,Primary,0,0.0
+Côte d'Ivoire,2015,Primary,20,24.0
+Côte d'Ivoire,2015,Primary,40,48.242
+Côte d'Ivoire,2015,Primary,60,71.129
+Côte d'Ivoire,2015,Primary,80,88.993
+Côte d'Ivoire,2015,Primary,100,100.0
+Côte d'Ivoire,2015,Secondary,0,0.0
+Côte d'Ivoire,2015,Secondary,20,7.81
+Côte d'Ivoire,2015,Secondary,40,23.441
+Côte d'Ivoire,2015,Secondary,60,42.42
+Côte d'Ivoire,2015,Secondary,80,71.927
+Côte d'Ivoire,2015,Secondary,100,100.0
+Côte d'Ivoire,2015,Tertiary,0,0.0
+Côte d'Ivoire,2015,Tertiary,20,4.621
+Côte d'Ivoire,2015,Tertiary,40,16.821
+Côte d'Ivoire,2015,Tertiary,60,33.568
+Côte d'Ivoire,2015,Tertiary,80,63.553
+Côte d'Ivoire,2015,Tertiary,100,100.0
+Côte d'Ivoire,2019,Pre-primary,0,0.0
+Côte d'Ivoire,2019,Pre-primary,20,6.4
+Côte d'Ivoire,2019,Pre-primary,40,17.769
+Côte d'Ivoire,2019,Pre-primary,60,37.706
+Côte d'Ivoire,2019,Pre-primary,80,62.526
+Côte d'Ivoire,2019,Pre-primary,100,100.0
+Côte d'Ivoire,2019,Primary,0,0.0
+Côte d'Ivoire,2019,Primary,20,23.375
+Côte d'Ivoire,2019,Primary,40,45.232
+Côte d'Ivoire,2019,Primary,60,66.049
+Côte d'Ivoire,2019,Primary,80,86.707
+Côte d'Ivoire,2019,Primary,100,100.0
+Côte d'Ivoire,2019,Secondary,0,0.0
+Côte d'Ivoire,2019,Secondary,20,9.042
+Côte d'Ivoire,2019,Secondary,40,25.856
+Côte d'Ivoire,2019,Secondary,60,48.115
+Côte d'Ivoire,2019,Secondary,80,73.577
+Côte d'Ivoire,2019,Secondary,100,100.0
+Côte d'Ivoire,2019,Tertiary,0,0.0
+Côte d'Ivoire,2019,Tertiary,20,0.796
+Côte d'Ivoire,2019,Tertiary,40,5.039
+Côte d'Ivoire,2019,Tertiary,60,16.969
+Côte d'Ivoire,2019,Tertiary,80,36.344
+Côte d'Ivoire,2019,Tertiary,100,100.0
+Ghana,2013,Pre-primary,0,0.0
+Ghana,2013,Pre-primary,20,21.538
+Ghana,2013,Pre-primary,40,44.843
+Ghana,2013,Pre-primary,60,68.148
+Ghana,2013,Pre-primary,80,87.622
+Ghana,2013,Pre-primary,100,100.0
+Ghana,2013,Primary,0,0.0
+Ghana,2013,Primary,20,23.054
+Ghana,2013,Primary,40,46.998
+Ghana,2013,Primary,60,69.105
+Ghana,2013,Primary,80,87.861
+Ghana,2013,Primary,100,100.0
+Ghana,2013,Secondary,0,0.0
+Ghana,2013,Secondary,20,15.792
+Ghana,2013,Secondary,40,34.228
+Ghana,2013,Secondary,60,55.777
+Ghana,2013,Secondary,80,78.523
+Ghana,2013,Secondary,100,100.0
+Ghana,2013,Tertiary,0,0.0
+Ghana,2013,Tertiary,20,2.544
+Ghana,2013,Tertiary,40,9.886
+Ghana,2013,Tertiary,60,22.496
+Ghana,2013,Tertiary,80,45.561
+Ghana,2013,Tertiary,100,100.0
+Ghana,2017,Pre-primary,0,0.0
+Ghana,2017,Pre-primary,20,21.59
+Ghana,2017,Pre-primary,40,44.87
+Ghana,2017,Pre-primary,60,68.151
+Ghana,2017,Pre-primary,80,87.592
+Ghana,2017,Pre-primary,100,100.0
+Ghana,2017,Primary,0,0.0
+Ghana,2017,Primary,20,23.111
+Ghana,2017,Primary,40,46.95
+Ghana,2017,Primary,60,69.112
+Ghana,2017,Primary,80,87.832
+Ghana,2017,Primary,100,100.0
+Ghana,2017,Secondary,0,0.0
+Ghana,2017,Secondary,20,15.83
+Ghana,2017,Secondary,40,34.31
+Ghana,2017,Secondary,60,55.751
+Ghana,2017,Secondary,80,78.472
+Ghana,2017,Secondary,100,100.0
+Ghana,2017,Tertiary,0,0.0
+Ghana,2017,Tertiary,20,2.63
+Ghana,2017,Tertiary,40,9.99
+Ghana,2017,Tertiary,60,22.55
+Ghana,2017,Tertiary,80,45.591
+Ghana,2017,Tertiary,100,100.0

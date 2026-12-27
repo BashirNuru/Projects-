@@ -1,0 +1,97 @@
+country,wave,year,group,dimension,share_of_consumption_pct
+Burkina Faso,1,2014,Rural,Location,1.455
+Burkina Faso,1,2014,Total,Location,1.881
+Burkina Faso,1,2014,Urban,Location,2.931
+Burkina Faso,1,2014,Poorest,Wealth,2.24
+Burkina Faso,1,2014,Poorer,Wealth,2.193
+Burkina Faso,1,2014,Middle,Wealth,1.883
+Burkina Faso,1,2014,Richer,Wealth,1.637
+Burkina Faso,1,2014,Richest,Wealth,1.693
+Côte d'Ivoire,1,2015,Rural,Location,0.987
+Côte d'Ivoire,1,2015,Total,Location,2.238
+Côte d'Ivoire,1,2015,Urban,Location,3.589
+Côte d'Ivoire,1,2015,Poorest,Wealth,2.431
+Côte d'Ivoire,1,2015,Poorer,Wealth,2.336
+Côte d'Ivoire,1,2015,Middle,Wealth,2.225
+Côte d'Ivoire,1,2015,Richer,Wealth,2.709
+Côte d'Ivoire,1,2015,Richest,Wealth,1.812
+Ethiopia,1,2019,Rural,Location,1.058
+Ethiopia,1,2019,Total,Location,1.715
+Ethiopia,1,2019,Urban,Location,3.097
+Ethiopia,1,2019,Poorest,Wealth,1.891
+Ethiopia,1,2019,Poorer,Wealth,1.542
+Ethiopia,1,2019,Middle,Wealth,1.209
+Ethiopia,1,2019,Richer,Wealth,1.74
+Ethiopia,1,2019,Richest,Wealth,2.05
+Tanzania,1,2015,Rural,Location,2.59
+Tanzania,1,2015,Total,Location,3.056
+Tanzania,1,2015,Urban,Location,3.939
+Tanzania,1,2015,Poorest,Wealth,2.693
+Tanzania,1,2015,Poorer,Wealth,1.971
+Tanzania,1,2015,Middle,Wealth,2.637
+Tanzania,1,2015,Richer,Wealth,2.844
+Tanzania,1,2015,Richest,Wealth,4.327
+Nigeria,1,2016,Rural,Location,3.621
+Nigeria,1,2016,Total,Location,4.786
+Nigeria,1,2016,Urban,Location,6.462
+Nigeria,1,2016,Poorest,Wealth,3.375
+Nigeria,1,2016,Poorer,Wealth,4.193
+Nigeria,1,2016,Middle,Wealth,4.851
+Nigeria,1,2016,Richer,Wealth,5.819
+Nigeria,1,2016,Richest,Wealth,5.066
+Ghana,1,2013,Rural,Location,4.47
+Ghana,1,2013,Total,Location,5.913
+Ghana,1,2013,Urban,Location,7.129
+Ghana,1,2013,Poorest,Wealth,5.542
+Ghana,1,2013,Poorer,Wealth,6.573
+Ghana,1,2013,Middle,Wealth,6.962
+Ghana,1,2013,Richer,Wealth,6.803
+Ghana,1,2013,Richest,Wealth,4.486
+Burkina Faso,2,2019,Rural,Location,1.709
+Burkina Faso,2,2019,Total,Location,2.262
+Burkina Faso,2,2019,Urban,Location,3.486
+Burkina Faso,2,2019,Poorest,Wealth,2.399
+Burkina Faso,2,2019,Poorer,Wealth,2.169
+Burkina Faso,2,2019,Middle,Wealth,1.939
+Burkina Faso,2,2019,Richer,Wealth,2.256
+Burkina Faso,2,2019,Richest,Wealth,2.471
+Côte d'Ivoire,2,2019,Rural,Location,1.28
+Côte d'Ivoire,2,2019,Total,Location,2.056
+Côte d'Ivoire,2,2019,Urban,Location,2.756
+Côte d'Ivoire,2,2019,Poorest,Wealth,2.494
+Côte d'Ivoire,2,2019,Poorer,Wealth,2.272
+Côte d'Ivoire,2,2019,Middle,Wealth,2.169
+Côte d'Ivoire,2,2019,Richer,Wealth,2.098
+Côte d'Ivoire,2,2019,Richest,Wealth,1.669
+Ethiopia,2,2022,Rural,Location,0.963
+Ethiopia,2,2022,Total,Location,1.27
+Ethiopia,2,2022,Urban,Location,2.113
+Ethiopia,2,2022,Poorest,Wealth,2.01
+Ethiopia,2,2022,Poorer,Wealth,1.177
+Ethiopia,2,2022,Middle,Wealth,0.931
+Ethiopia,2,2022,Richer,Wealth,1.177
+Ethiopia,2,2022,Richest,Wealth,1.153
+Tanzania,2,2021,Rural,Location,0.86
+Tanzania,2,2021,Total,Location,1.135
+Tanzania,2,2021,Urban,Location,1.717
+Tanzania,2,2021,Poorest,Wealth,0.82
+Tanzania,2,2021,Poorer,Wealth,0.899
+Tanzania,2,2021,Middle,Wealth,1.312
+Tanzania,2,2021,Richer,Wealth,1.177
+Tanzania,2,2021,Richest,Wealth,1.28
+Nigeria,2,2019,Rural,Location,5.089
+Nigeria,2,2019,Total,Location,5.913
+Nigeria,2,2019,Urban,Location,7.724
+Nigeria,2,2019,Poorest,Wealth,4.208
+Nigeria,2,2019,Poorer,Wealth,4.899
+Nigeria,2,2019,Middle,Wealth,6.034
+Nigeria,2,2019,Richer,Wealth,7.549
+Nigeria,2,2019,Richest,Wealth,5.851
+Ghana,2,2017,Rural,Location,7.613
+Ghana,2,2017,Total,Location,8.238
+Ghana,2,2017,Urban,Location,8.724
+Ghana,2,2017,Poorest,Wealth,8.446
+Ghana,2,2017,Poorer,Wealth,10.105
+Ghana,2,2017,Middle,Wealth,10.438
+Ghana,2,2017,Richer,Wealth,9.256
+Ghana,2,2017,Richest,Wealth,5.462
