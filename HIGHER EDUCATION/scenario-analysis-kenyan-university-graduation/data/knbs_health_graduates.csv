@@ -1,0 +1,76 @@
+course,academic_year,male,female,total
+Medicine and Surgery,2020/21,65,37,102
+Medicine and Surgery,2021/22,276,200,476
+Medicine and Surgery,2022/23,506,386,892
+Medicine and Surgery,2023/24,511,393,904
+Medicine and Surgery,2024/25,600,297,897
+Dental Surgery,2020/21,9,12,21
+Dental Surgery,2021/22,113,71,184
+Dental Surgery,2022/23,146,234,380
+Dental Surgery,2023/24,55,54,109
+Dental Surgery,2024/25,68,43,111
+Pharmacy,2020/21,35,14,49
+Pharmacy,2021/22,118,114,232
+Pharmacy,2022/23,191,174,365
+Pharmacy,2023/24,206,170,376
+Pharmacy,2024/25,105,165,270
+Nursing,2020/21,97,182,279
+Nursing,2021/22,305,402,707
+Nursing,2022/23,562,759,1321
+Nursing,2023/24,714,882,1596
+Nursing,2024/25,812,911,1723
+Clinical Medicine and Surgery,2020/21,68,47,115
+Clinical Medicine and Surgery,2021/22,176,153,329
+Clinical Medicine and Surgery,2022/23,242,195,437
+Clinical Medicine and Surgery,2023/24,333,279,612
+Clinical Medicine and Surgery,2024/25,305,262,567
+Public Health,2020/21,65,83,148
+Public Health,2021/22,103,107,210
+Public Health,2022/23,477,488,965
+Public Health,2023/24,162,151,313
+Public Health,2024/25,67,64,131
+Medical Laboratory Sciences,2020/21,56,32,88
+Medical Laboratory Sciences,2021/22,178,106,284
+Medical Laboratory Sciences,2022/23,264,230,494
+Medical Laboratory Sciences,2023/24,214,162,376
+Medical Laboratory Sciences,2024/25,146,166,312
+Nutrition and Dietetics,2020/21,7,35,42
+Nutrition and Dietetics,2021/22,48,90,138
+Nutrition and Dietetics,2022/23,208,214,422
+Nutrition and Dietetics,2023/24,96,146,242
+Nutrition and Dietetics,2024/25,96,146,242
+Environmental Health,2020/21,14,28,42
+Environmental Health,2021/22,61,40,101
+Environmental Health,2022/23,203,166,369
+Environmental Health,2023/24,76,64,140
+Environmental Health,2024/25,87,71,158
+Physiotherapy,2020/21,18,18,36
+Physiotherapy,2021/22,25,32,57
+Physiotherapy,2022/23,80,128,208
+Physiotherapy,2023/24,58,70,128
+Physiotherapy,2024/25,61,70,131
+Occupational Therapy,2020/21,7,4,11
+Occupational Therapy,2021/22,9,6,15
+Occupational Therapy,2022/23,38,36,74
+Occupational Therapy,2023/24,7,7,14
+Occupational Therapy,2024/25,25,23,48
+Health Records Management,2020/21,37,37,74
+Health Records Management,2021/22,13,12,25
+Health Records Management,2022/23,130,77,207
+Health Records Management,2023/24,100,111,211
+Health Records Management,2024/25,61,36,97
+Health System Management,2020/21,68,40,108
+Health System Management,2021/22,55,27,82
+Health System Management,2022/23,58,72,130
+Health System Management,2023/24,44,44,88
+Health System Management,2024/25,39,33,72
+Community Health and Development,2020/21,53,75,128
+Community Health and Development,2021/22,20,19,39
+Community Health and Development,2022/23,34,83,117
+Community Health and Development,2023/24,29,28,57
+Community Health and Development,2024/25,57,51,108
+Postgraduate,2020/21,181,80,261
+Postgraduate,2021/22,280,240,520
+Postgraduate,2022/23,376,342,718
+Postgraduate,2023/24,339,309,648
+Postgraduate,2024/25,223,411,634

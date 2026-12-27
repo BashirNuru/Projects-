@@ -1,0 +1,224 @@
+university,public_or_private,region,academic_year,enrolled
+University of Nairobi,Public,Nairobi,2019/20,62963.0
+University of Nairobi,Public,Nairobi,2020/21,55488.0
+University of Nairobi,Public,Nairobi,2021/22,47693.0
+University of Nairobi,Public,Nairobi,2022/23,36251.0
+University of Nairobi,Public,Nairobi,2023/24,38512.0
+University of Nairobi,Public,Nairobi,2024/25,50643.0
+University of Nairobi,Public,Nairobi,2025/26,53462.0
+Kenyatta University,Public,Nairobi,2019/20,58319.0
+Kenyatta University,Public,Nairobi,2020/21,69652.0
+Kenyatta University,Public,Nairobi,2021/22,70223.0
+Kenyatta University,Public,Nairobi,2022/23,67905.0
+Kenyatta University,Public,Nairobi,2023/24,74132.0
+Kenyatta University,Public,Nairobi,2024/25,54813.0
+Kenyatta University,Public,Nairobi,2025/26,63866.0
+Moi University,Public,Rift Valley,2019/20,28944.0
+Moi University,Public,Rift Valley,2020/21,28605.0
+Moi University,Public,Rift Valley,2021/22,26657.0
+Moi University,Public,Rift Valley,2022/23,20919.0
+Moi University,Public,Rift Valley,2023/24,21464.0
+Moi University,Public,Rift Valley,2024/25,18912.0
+Moi University,Public,Rift Valley,2025/26,20479.0
+Egerton University,Public,Rift Valley,2019/20,16846.0
+Egerton University,Public,Rift Valley,2020/21,17989.0
+Egerton University,Public,Rift Valley,2021/22,18949.0
+Egerton University,Public,Rift Valley,2022/23,19262.0
+Egerton University,Public,Rift Valley,2023/24,17894.0
+Egerton University,Public,Rift Valley,2024/25,18185.0
+Egerton University,Public,Rift Valley,2025/26,20758.0
+Jomo Kenyatta University of Agriculture and Technology,Public,Central,2019/20,34170.0
+Jomo Kenyatta University of Agriculture and Technology,Public,Central,2020/21,36744.0
+Jomo Kenyatta University of Agriculture and Technology,Public,Central,2021/22,31712.0
+Jomo Kenyatta University of Agriculture and Technology,Public,Central,2022/23,34520.0
+Jomo Kenyatta University of Agriculture and Technology,Public,Central,2023/24,36011.0
+Jomo Kenyatta University of Agriculture and Technology,Public,Central,2024/25,34160.0
+Jomo Kenyatta University of Agriculture and Technology,Public,Central,2025/26,39040.0
+Maseno University,Public,Nyanza,2019/20,18908.0
+Maseno University,Public,Nyanza,2020/21,22851.0
+Maseno University,Public,Nyanza,2021/22,22771.0
+Maseno University,Public,Nyanza,2022/23,23912.0
+Maseno University,Public,Nyanza,2023/24,23559.0
+Maseno University,Public,Nyanza,2024/25,26525.0
+Maseno University,Public,Nyanza,2025/26,28700.0
+Masinde Muliro University of Science and Technology,Public,Western,2019/20,19032.0
+Masinde Muliro University of Science and Technology,Public,Western,2020/21,18655.0
+Masinde Muliro University of Science and Technology,Public,Western,2021/22,15917.0
+Masinde Muliro University of Science and Technology,Public,Western,2022/23,18505.0
+Masinde Muliro University of Science and Technology,Public,Western,2023/24,20052.0
+Masinde Muliro University of Science and Technology,Public,Western,2024/25,24564.0
+Masinde Muliro University of Science and Technology,Public,Western,2025/26,27608.0
+Technical University of Kenya,Public,Nairobi,2019/20,8605.0
+Technical University of Kenya,Public,Nairobi,2020/21,12067.0
+Technical University of Kenya,Public,Nairobi,2021/22,9831.0
+Technical University of Kenya,Public,Nairobi,2022/23,8007.0
+Technical University of Kenya,Public,Nairobi,2023/24,9668.0
+Technical University of Kenya,Public,Nairobi,2024/25,9080.0
+Technical University of Mombasa,Public,Coast,2019/20,9283.0
+Technical University of Mombasa,Public,Coast,2020/21,10000.0
+Technical University of Mombasa,Public,Coast,2021/22,10163.0
+Technical University of Mombasa,Public,Coast,2022/23,10475.0
+Technical University of Mombasa,Public,Coast,2023/24,10149.0
+Technical University of Mombasa,Public,Coast,2024/25,9189.0
+Dedan Kimathi University of Technology,Public,Central,2019/20,7861.0
+Dedan Kimathi University of Technology,Public,Central,2020/21,8046.0
+Dedan Kimathi University of Technology,Public,Central,2021/22,8830.0
+Dedan Kimathi University of Technology,Public,Central,2022/23,8250.0
+Dedan Kimathi University of Technology,Public,Central,2023/24,9104.0
+Dedan Kimathi University of Technology,Public,Central,2024/25,8505.0
+Chuka University,Public,Eastern,2019/20,13317.0
+Chuka University,Public,Eastern,2020/21,12745.0
+Chuka University,Public,Eastern,2021/22,15354.0
+Chuka University,Public,Eastern,2022/23,14768.0
+Chuka University,Public,Eastern,2023/24,15008.0
+Chuka University,Public,Eastern,2024/25,18511.0
+Chuka University,Public,Eastern,2025/26,22368.0
+Karatina University,Public,Central,2019/20,6123.0
+Karatina University,Public,Central,2020/21,6093.0
+Karatina University,Public,Central,2021/22,6858.0
+Karatina University,Public,Central,2022/23,7518.0
+Karatina University,Public,Central,2023/24,10055.0
+Karatina University,Public,Central,2024/25,23580.0
+Kisii University,Public,Nyanza,2019/20,11792.0
+Kisii University,Public,Nyanza,2020/21,16719.0
+Kisii University,Public,Nyanza,2021/22,18437.0
+Kisii University,Public,Nyanza,2022/23,21309.0
+Kisii University,Public,Nyanza,2023/24,27079.0
+Kisii University,Public,Nyanza,2024/25,28487.0
+Kisii University,Public,Nyanza,2025/26,31331.0
+Meru University of Science and Technology,Public,Eastern,2019/20,4943.0
+Meru University of Science and Technology,Public,Eastern,2020/21,7523.0
+Meru University of Science and Technology,Public,Eastern,2021/22,8225.0
+Meru University of Science and Technology,Public,Eastern,2022/23,9420.0
+Meru University of Science and Technology,Public,Eastern,2023/24,9721.0
+Meru University of Science and Technology,Public,Eastern,2024/25,10073.0
+Multimedia University of Kenya,Public,Nairobi,2019/20,5031.0
+Multimedia University of Kenya,Public,Nairobi,2020/21,5720.0
+Multimedia University of Kenya,Public,Nairobi,2021/22,5455.0
+Multimedia University of Kenya,Public,Nairobi,2022/23,5611.0
+Multimedia University of Kenya,Public,Nairobi,2023/24,6353.0
+Multimedia University of Kenya,Public,Nairobi,2024/25,7286.0
+South Eastern Kenya University,Public,Eastern,2019/20,7599.0
+South Eastern Kenya University,Public,Eastern,2020/21,8094.0
+South Eastern Kenya University,Public,Eastern,2021/22,8566.0
+South Eastern Kenya University,Public,Eastern,2022/23,8776.0
+South Eastern Kenya University,Public,Eastern,2023/24,7804.0
+South Eastern Kenya University,Public,Eastern,2024/25,9264.0
+Jaramogi Oginga Odinga University of Science and Technology,Public,Nyanza,2019/20,8091.0
+Jaramogi Oginga Odinga University of Science and Technology,Public,Nyanza,2020/21,6656.0
+Jaramogi Oginga Odinga University of Science and Technology,Public,Nyanza,2021/22,8247.0
+Jaramogi Oginga Odinga University of Science and Technology,Public,Nyanza,2022/23,7694.0
+Jaramogi Oginga Odinga University of Science and Technology,Public,Nyanza,2023/24,8874.0
+Jaramogi Oginga Odinga University of Science and Technology,Public,Nyanza,2024/25,8969.0
+Laikipia University,Public,Rift Valley,2019/20,5857.0
+Laikipia University,Public,Rift Valley,2020/21,8067.0
+Laikipia University,Public,Rift Valley,2021/22,7379.0
+Laikipia University,Public,Rift Valley,2022/23,7373.0
+Laikipia University,Public,Rift Valley,2023/24,7629.0
+Laikipia University,Public,Rift Valley,2024/25,8528.0
+University of Eldoret,Public,Rift Valley,2019/20,12801.0
+University of Eldoret,Public,Rift Valley,2020/21,14695.0
+University of Eldoret,Public,Rift Valley,2021/22,9907.0
+University of Eldoret,Public,Rift Valley,2022/23,11195.0
+University of Eldoret,Public,Rift Valley,2023/24,11320.0
+University of Eldoret,Public,Rift Valley,2024/25,14138.0
+University of Eldoret,Public,Rift Valley,2025/26,16158.0
+University of Kabianga,Public,Rift Valley,2019/20,6886.0
+University of Kabianga,Public,Rift Valley,2020/21,6482.0
+University of Kabianga,Public,Rift Valley,2021/22,6647.0
+University of Kabianga,Public,Rift Valley,2022/23,7785.0
+University of Kabianga,Public,Rift Valley,2023/24,9019.0
+University of Kabianga,Public,Rift Valley,2024/25,10973.0
+Pwani University,Public,Coast,2019/20,6262.0
+Pwani University,Public,Coast,2020/21,6633.0
+Pwani University,Public,Coast,2021/22,8910.0
+Pwani University,Public,Coast,2022/23,7316.0
+Pwani University,Public,Coast,2023/24,8627.0
+Pwani University,Public,Coast,2024/25,8114.0
+Maasai Mara University,Public,Rift Valley,2019/20,8538.0
+Maasai Mara University,Public,Rift Valley,2020/21,8521.0
+Maasai Mara University,Public,Rift Valley,2021/22,10564.0
+Maasai Mara University,Public,Rift Valley,2022/23,10729.0
+Maasai Mara University,Public,Rift Valley,2023/24,10438.0
+Maasai Mara University,Public,Rift Valley,2024/25,7642.0
+Kibabii University,Public,Western,2019/20,6276.0
+Kibabii University,Public,Western,2020/21,8316.0
+Kibabii University,Public,Western,2021/22,7491.0
+Kibabii University,Public,Western,2022/23,10097.0
+Kibabii University,Public,Western,2023/24,7170.0
+Kibabii University,Public,Western,2024/25,8771.0
+University of Embu,Public,Eastern,2019/20,6827.0
+University of Embu,Public,Eastern,2020/21,8127.0
+University of Embu,Public,Eastern,2021/22,9700.0
+University of Embu,Public,Eastern,2022/23,9991.0
+University of Embu,Public,Eastern,2023/24,11225.0
+University of Embu,Public,Eastern,2024/25,12752.0
+Machakos University,Public,Eastern,2019/20,6909.0
+Machakos University,Public,Eastern,2020/21,9362.0
+Machakos University,Public,Eastern,2021/22,9279.0
+Machakos University,Public,Eastern,2022/23,9172.0
+Machakos University,Public,Eastern,2023/24,9931.0
+Machakos University,Public,Eastern,2024/25,10092.0
+Murang'a University of Technology,Public,Central,2019/20,5744.0
+Murang'a University of Technology,Public,Central,2020/21,6301.0
+Murang'a University of Technology,Public,Central,2021/22,6799.0
+Murang'a University of Technology,Public,Central,2022/23,9382.0
+Murang'a University of Technology,Public,Central,2023/24,7503.0
+Murang'a University of Technology,Public,Central,2024/25,9947.0
+Rongo University,Public,Nyanza,2019/20,6031.0
+Rongo University,Public,Nyanza,2020/21,5918.0
+Rongo University,Public,Nyanza,2021/22,6434.0
+Rongo University,Public,Nyanza,2022/23,6970.0
+Rongo University,Public,Nyanza,2023/24,9142.0
+Rongo University,Public,Nyanza,2024/25,11185.0
+Kirinyaga University,Public,Central,2019/20,4611.0
+Kirinyaga University,Public,Central,2020/21,7125.0
+Kirinyaga University,Public,Central,2021/22,9452.0
+Kirinyaga University,Public,Central,2022/23,10125.0
+Kirinyaga University,Public,Central,2023/24,11395.0
+Kirinyaga University,Public,Central,2024/25,12401.0
+The Co-operative University of Kenya,Public,Nairobi,2019/20,3870.0
+The Co-operative University of Kenya,Public,Nairobi,2020/21,4701.0
+The Co-operative University of Kenya,Public,Nairobi,2021/22,4733.0
+The Co-operative University of Kenya,Public,Nairobi,2022/23,7664.0
+The Co-operative University of Kenya,Public,Nairobi,2023/24,8524.0
+The Co-operative University of Kenya,Public,Nairobi,2024/25,7384.0
+Taita Taveta University,Public,Coast,2019/20,3074.0
+Taita Taveta University,Public,Coast,2020/21,3309.0
+Taita Taveta University,Public,Coast,2021/22,3413.0
+Taita Taveta University,Public,Coast,2022/23,2970.0
+Taita Taveta University,Public,Coast,2023/24,2671.0
+Taita Taveta University,Public,Coast,2024/25,2426.0
+Taita Taveta University,Public,Coast,2025/26,3657.0
+Garissa University,Public,North Eastern,2019/20,1561.0
+Garissa University,Public,North Eastern,2020/21,1278.0
+Garissa University,Public,North Eastern,2021/22,372.0
+Garissa University,Public,North Eastern,2022/23,2697.0
+Garissa University,Public,North Eastern,2023/24,751.0
+Garissa University,Public,North Eastern,2024/25,4852.0
+Garissa University,Public,North Eastern,2025/26,5643.0
+Kaimosi Friends University,Public,Western,2019/20,
+Kaimosi Friends University,Public,Western,2020/21,
+Kaimosi Friends University,Public,Western,2021/22,
+Kaimosi Friends University,Public,Western,2022/23,3751.0
+Kaimosi Friends University,Public,Western,2023/24,4652.0
+Kaimosi Friends University,Public,Western,2024/25,5689.0
+Kaimosi Friends University,Public,Western,2025/26,7062.0
+Tharaka University,Public,Eastern,2019/20,
+Tharaka University,Public,Eastern,2020/21,
+Tharaka University,Public,Eastern,2021/22,
+Tharaka University,Public,Eastern,2022/23,3943.0
+Tharaka University,Public,Eastern,2023/24,4595.0
+Tharaka University,Public,Eastern,2024/25,5912.0
+Tom Mboya University,Public,Nyanza,2019/20,
+Tom Mboya University,Public,Nyanza,2020/21,
+Tom Mboya University,Public,Nyanza,2021/22,
+Tom Mboya University,Public,Nyanza,2022/23,933.0
+Tom Mboya University,Public,Nyanza,2023/24,5605.0
+Tom Mboya University,Public,Nyanza,2024/25,7272.0
+Constituent colleges (all public),Public,,2019/20,5766.0
+Constituent colleges (all public),Public,,2020/21,9607.0
+Constituent colleges (all public),Public,,2021/22,13514.0
+Constituent colleges (all public),Public,,2022/23,5443.0
+Constituent colleges (all public),Public,,2023/24,6950.0
+Constituent colleges (all public),Public,,2024/25,14064.0
