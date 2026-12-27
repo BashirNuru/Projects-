@@ -1,0 +1,217 @@
+metric,value
+validation_matched,122.0
+validation_total,129.0
+growth_Government_change_bn,23.382999999999996
+growth_Government_growth_pct,27.162056988860094
+growth_Government_cagr_pct,2.7058740121910674
+growth_Government_share_of_growth_pct,63.58222753969982
+growth_Government_share_2012_pct,70.18858386804835
+growth_Government_share_2021_pct,68.6646552967816
+growth_Households_change_bn,10.630000000000003
+growth_Households_growth_pct,33.33646940759558
+growth_Households_cagr_pct,3.248373022890627
+growth_Households_share_of_growth_pct,28.904720469871677
+growth_Households_share_2012_pct,25.998157373360183
+growth_Households_share_2021_pct,26.66863203848784
+growth_Aid_change_bn,2.763000000000001
+growth_Aid_growth_pct,59.07633098139835
+growth_Aid_cagr_pct,5.293271214293616
+growth_Aid_share_of_growth_pct,7.513051990428546
+growth_Aid_share_2012_pct,3.81325875859145
+growth_Aid_share_2021_pct,4.666712664730567
+growth_Total_change_bn,36.77599999999998
+growth_Total_growth_pct,29.984264294624573
+growth_Total_cagr_pct,2.956680366352593
+growth_Total_share_of_growth_pct,100.0
+growth_Total_share_2012_pct,100.0
+growth_Total_share_2021_pct,100.0
+trend_growth_pct,3.206884629329898
+covid_2020_actual,154.322
+covid_2020_trend,160.35758536420252
+covid_2020_lo,153.44511412084037
+covid_2020_hi,167.58145302421877
+covid_2020_gap_bn,-6.035585364202518
+covid_2021_actual,159.427
+covid_2021_trend,165.50006812121165
+covid_2021_lo,157.86765467586034
+covid_2021_hi,173.50148517987685
+covid_2021_gap_bn,-6.073068121211662
+covid_gap_total_bn,-12.10865348541418
+reggrowth_Eastern,54.137
+reggrowth_Central,48.522999999999996
+reggrowth_Northern,33.08099999999999
+reggrowth_Africa,30.110000000000014
+reggrowth_Western,26.516999999999996
+reggrowth_Southern,16.468000000000004
+reggrowth_IGAD,56.53399999999999
+reggrowth_EAC,51.028999999999996
+reggrowth_COMESA,46.87299999999999
+reggrowth_CENSAD,34.962999999999994
+reggrowth_ECOWAS,26.706000000000003
+reggrowth_SADC,22.323999999999998
+reggrowth_ECCAS,22.098
+reggrowth_UMA,18.727000000000004
+gdp_Africa_slope,0.0005999999999999339
+gdp_Africa_pholm,1.0
+gdp_Central_slope,0.03899999999999996
+gdp_Central_pholm,0.5415674603174604
+gdp_Eastern_slope,-0.026999999999999986
+gdp_Eastern_pholm,1.0
+gdp_Northern_slope,-0.014000000000000087
+gdp_Northern_pholm,1.0
+gdp_Southern_slope,0.08516666666666668
+gdp_Southern_pholm,0.17165674603174602
+gdp_Western_slope,0.015833333333333293
+gdp_Western_pholm,1.0
+percap_Africa_slope,1.3850000000000051
+percap_Africa_pholm,0.12456484238318684
+percap_Central_slope,1.3880000000000052
+percap_Central_pholm,0.059605007484570094
+percap_Eastern_slope,1.7079999999999984
+percap_Eastern_pholm,0.4522883250799359
+percap_Northern_slope,3.5142857142857173
+percap_Northern_pholm,0.7614395943562611
+percap_Southern_slope,-2.2205000000000013
+percap_Southern_pholm,0.7614395943562611
+percap_Western_slope,3.709142857142857
+percap_Western_pholm,0.005677910052910053
+bench_Both,12.0
+bench_Neither,16.0
+bench_15% of budget only,9.0
+bench_4% of GDP only,4.0
+bench_fisher_p,0.7533084238637833
+reg_slope,0.8386606856683706
+reg_intercept,1.1123379344043027
+reg_r2,0.45614656562153477
+reg_boot_lo,0.4958738145768417
+reg_boot_hi,1.168419965654579
+reg_p,7.976774355529969e-06
+doubling_effect,0.5813152897175016
+doubling_lo,0.3437135364874429
+doubling_hi,0.8098870049034196
+spearman,0.6602536653228638
+rob_all_n,45.0
+rob_all_slope,0.8386606856683706
+rob_all_lo,0.4705872370236868
+rob_all_hi,1.2067341343130544
+rob_all_p,7.976774355529969e-06
+rob_all_r2,0.45614656562153477
+rob_no3_n,42.0
+rob_no3_slope,0.5905781184031781
+rob_no3_lo,0.3266677020671439
+rob_no3_hi,0.8544885347392123
+rob_no3_p,1.1545260091400693e-05
+rob_no3_r2,0.3457621029547683
+rob_u300_n,34.0
+rob_u300_slope,0.9811914176463172
+rob_u300_lo,0.34467518161353383
+rob_u300_hi,1.6177076536791006
+rob_u300_p,0.0025170055563862553
+rob_u300_r2,0.28810255596067935
+rob_region_n,45.0
+rob_region_slope,0.8283711076126157
+rob_region_lo,0.451696979813378
+rob_region_hi,1.2050452354118533
+rob_region_p,1.6303509222851114e-05
+rob_region_r2,0.5189979571648504
+cv_Mean only,1.584275368156925
+cv_Linear in US$,1.2528370564865539
+cv_Log (report's form),1.2137259688351267
+"cv_Log, quadratic",1.267377039401524
+cv_Log + region,1.2352124532822555
+aid_2014_21,42.07393483709272
+aid_2020_21,-18.858471998568614
+wb_share_1416,20.98703888334995
+wb_share_1921,37.81481481481482
+hhi_1416,0.17034042438984145
+hhi_1921,0.22075720164609058
+aid_Basic_2014_21,35.49032688458973
+aid_Secondary_2014_21,57.25288831835687
+aid_Post-secondary_2014_21,39.93435448577678
+aid_basic_share_2010,48.412503076544425
+aid_basic_share_2021,44.78500551267916
+hh_Burkina Faso_w1_total,1.881
+hh_Burkina Faso_w1_urban_rural_ratio,2.0144329896907216
+hh_Burkina Faso_w1_richest_poorest_ratio,0.7558035714285714
+hh_Burkina Faso_w2_total,2.262
+hh_Burkina Faso_w2_urban_rural_ratio,2.039789350497367
+hh_Burkina Faso_w2_richest_poorest_ratio,1.0300125052105045
+hh_Côte d'Ivoire_w1_total,2.238
+hh_Côte d'Ivoire_w1_urban_rural_ratio,3.636271529888551
+hh_Côte d'Ivoire_w1_richest_poorest_ratio,0.7453722747840394
+hh_Côte d'Ivoire_w2_total,2.056
+hh_Côte d'Ivoire_w2_urban_rural_ratio,2.1531249999999997
+hh_Côte d'Ivoire_w2_richest_poorest_ratio,0.669206094627105
+hh_Ethiopia_w1_total,1.715
+hh_Ethiopia_w1_urban_rural_ratio,2.927221172022684
+hh_Ethiopia_w1_richest_poorest_ratio,1.0840824960338444
+hh_Ethiopia_w2_total,1.27
+hh_Ethiopia_w2_urban_rural_ratio,2.1941848390446523
+hh_Ethiopia_w2_richest_poorest_ratio,0.5736318407960199
+hh_Ghana_w1_total,5.913
+hh_Ghana_w1_urban_rural_ratio,1.5948545861297538
+hh_Ghana_w1_richest_poorest_ratio,0.8094550703717069
+hh_Ghana_w2_total,8.238
+hh_Ghana_w2_urban_rural_ratio,1.145934585577302
+hh_Ghana_w2_richest_poorest_ratio,0.6466966611413687
+hh_Nigeria_w1_total,4.786
+hh_Nigeria_w1_urban_rural_ratio,1.7845898922949461
+hh_Nigeria_w1_richest_poorest_ratio,1.501037037037037
+hh_Nigeria_w2_total,5.913
+hh_Nigeria_w2_urban_rural_ratio,1.5177834545097268
+hh_Nigeria_w2_richest_poorest_ratio,1.3904467680608363
+hh_Tanzania_w1_total,3.056
+hh_Tanzania_w1_urban_rural_ratio,1.520849420849421
+hh_Tanzania_w1_richest_poorest_ratio,1.6067582621611585
+hh_Tanzania_w2_total,1.135
+hh_Tanzania_w2_urban_rural_ratio,1.9965116279069768
+hh_Tanzania_w2_richest_poorest_ratio,1.5609756097560976
+ci_Côte d'Ivoire_2015_Pre-primary,0.1576360000000001
+top20_Côte d'Ivoire_2015_Pre-primary,25.361000000000004
+bottom20_Côte d'Ivoire_2015_Pre-primary,8.607
+ci_Côte d'Ivoire_2015_Primary,-0.12945600000000002
+top20_Côte d'Ivoire_2015_Primary,11.007000000000005
+bottom20_Côte d'Ivoire_2015_Primary,24.0
+ci_Côte d'Ivoire_2015_Secondary,0.21760800000000002
+top20_Côte d'Ivoire_2015_Secondary,28.072999999999993
+bottom20_Côte d'Ivoire_2015_Secondary,7.81
+ci_Côte d'Ivoire_2015_Tertiary,0.32574800000000004
+top20_Côte d'Ivoire_2015_Tertiary,36.447
+bottom20_Côte d'Ivoire_2015_Tertiary,4.621
+ci_Côte d'Ivoire_2019_Pre-primary,0.3023960000000001
+top20_Côte d'Ivoire_2019_Pre-primary,37.474
+bottom20_Côte d'Ivoire_2019_Pre-primary,6.4
+ci_Côte d'Ivoire_2019_Primary,-0.08545199999999986
+top20_Côte d'Ivoire_2019_Primary,13.293000000000006
+bottom20_Côte d'Ivoire_2019_Primary,23.375
+ci_Côte d'Ivoire_2019_Secondary,0.17364000000000002
+top20_Côte d'Ivoire_2019_Secondary,26.423000000000002
+bottom20_Côte d'Ivoire_2019_Secondary,9.042
+ci_Côte d'Ivoire_2019_Tertiary,0.563408
+top20_Côte d'Ivoire_2019_Tertiary,63.656
+bottom20_Côte d'Ivoire_2019_Tertiary,0.796
+ci_Ghana_2013_Pre-primary,-0.0886039999999999
+top20_Ghana_2013_Pre-primary,12.378
+bottom20_Ghana_2013_Pre-primary,21.538
+ci_Ghana_2013_Primary,-0.10807199999999995
+top20_Ghana_2013_Primary,12.138999999999996
+bottom20_Ghana_2013_Primary,23.054
+ci_Ghana_2013_Secondary,0.06272000000000011
+top20_Ghana_2013_Secondary,21.477000000000004
+bottom20_Ghana_2013_Secondary,15.792
+ci_Ghana_2013_Tertiary,0.47805200000000003
+top20_Ghana_2013_Tertiary,54.439
+bottom20_Ghana_2013_Tertiary,2.544
+ci_Ghana_2017_Pre-primary,-0.08881199999999989
+top20_Ghana_2017_Pre-primary,12.408000000000001
+bottom20_Ghana_2017_Pre-primary,21.59
+ci_Ghana_2017_Primary,-0.10801999999999978
+top20_Ghana_2017_Primary,12.168000000000006
+bottom20_Ghana_2017_Primary,23.111
+ci_Ghana_2017_Secondary,0.06254800000000005
+top20_Ghana_2017_Secondary,21.528000000000006
+bottom20_Ghana_2017_Secondary,15.83
+ci_Ghana_2017_Tertiary,0.47695599999999994
+top20_Ghana_2017_Tertiary,54.409
+bottom20_Ghana_2017_Tertiary,2.63
+ghana_max_diff,0.10400000000000098
