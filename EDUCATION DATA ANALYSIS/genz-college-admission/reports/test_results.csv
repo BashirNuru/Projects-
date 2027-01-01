@@ -1,0 +1,6 @@
+,cut-off 50%,cut-off 89%
+Accuracy,0.898,0.775
+Balanced accuracy,0.643,0.797
+Rejected applicants found,0.31,0.826
+Admitted applicants found,0.977,0.768
+Correct when predicting rejection,0.647,0.325
