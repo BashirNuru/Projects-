@@ -1,0 +1,6 @@
+,ROC AUC,PR AUC (rejected),Brier score,Accuracy
+Baseline (always admit),0.5,0.1187,0.1046,0.8813
+"Logistic regression, all 18 features",0.8801,0.5379,0.0749,0.8986
+"Logistic regression, 12 features",0.8802,0.538,0.0749,0.8987
+Random forest,0.8714,0.5182,0.078,0.8933
+Gradient boosting,0.8774,0.53,0.0755,0.8978
