@@ -1,0 +1,5 @@
+# Created when the Stata scripts run
+data/clean/*
+output/*
+!.gitkeep
+.DS_Store
