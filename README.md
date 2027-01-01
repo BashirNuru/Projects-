@@ -1,13 +1,13 @@
 # Data science projects by Bashir Omondi Nuru
 
-Education data, exam results, AI in education and energy access, analysed with Python. Projects are grouped into four folders. Projects inside this repository open in place; the others link to their own repositories.
+Education data, exam results, AI in education, energy access and CO2 emissions, analysed mainly with Python. Projects are grouped into four folders. Projects inside this repository open in place; the others link to their own repositories.
 
 | Folder | What it covers | Projects |
 |---|---|---|
 | 🤖 [AI AND EDUCATION](AI%20AND%20EDUCATION/) | How AI is used in teaching and learning, whether schools are ready for it, and how AI policy is being implemented | 5 |
 | 🎓 [EDUCATION DATA ANALYSIS](EDUCATION%20DATA%20ANALYSIS/) | Exam results, educational equity, school resources and education spending in Kenya, Africa, the UK and the world | 15 |
 | 🏛️ [HIGHER EDUCATION](HIGHER%20EDUCATION/) | University enrolment, graduation, time to degree and links to jobs | 1 |
-| ⚡ [ENERGY ACCESS](ENERGY%20ACCESS/) | Electricity access and off-grid renewable energy in the Global South and East Africa | 2 |
+| ⚡ [ENERGY ACCESS](ENERGY%20ACCESS/) | Electricity access, off-grid renewable energy and CO2 emissions, with a focus on Kenya and East Africa | 3 |
 
 ## 🤖 AI and Education
 
@@ -50,6 +50,7 @@ Education data, exam results, AI in education and energy access, analysed with P
 | Project | What it answers | Methods |
 |---|---|---|
 | [Offgrid renewable in the Global South, 2000–2024](ENERGY%20ACCESS/offgrid-renewable-in-the-global-south/) | How fast have off-grid renewables grown, who do they serve, and how does Kenya compare in East Africa? (IRENA data, 152 countries) | Data cleaning of an indicator hierarchy, CAGR, HHI concentration, access-quality index, k-means, PCA, log-linear projection |
+| [From global CO2 emissions to Kenyan households](ENERGY%20ACCESS/co2-emissions-and-kenyan-households/) | Who emits the most CO2, which countries are past their peak, and where is Kenya heading? Includes a household energy survey ready for fieldwork (220 countries, 1750–2020) | Stata, Julia, KoboToolbox, Gini, OLS with robust errors, k-means, rolling validation, simulation |
 | [Access to electricity, 1990–2024](https://github.com/BashirNuru/Electricity-access) | Which countries will miss SDG 7.1, and how does Kenya compare in East Africa? | World Bank data, EDA, trend projection |
 
 ## 🧪 Other data science coursework
