@@ -1,0 +1,35 @@
+{
+ "intercept": -22.81186389082806,
+ "coef": {
+  "high_school_gpa": 2.7692732132865685,
+  "sat_score": 0.004589844048100422,
+  "interview_score": 0.03732684834589064,
+  "essay_score": 0.036302605121800786,
+  "recommendation_score": 0.03649564068306766,
+  "ap_courses": 0.153915960933622,
+  "leadership_positions": 0.23641536304789768,
+  "extracurricular_count": 0.12009427562561491,
+  "volunteer_hours": 0.004579183314374605,
+  "online_certifications": 0.11860948124260647,
+  "coding_projects": 0.09038092700893095,
+  "attendance_rate": 0.017768236230600504
+ },
+ "cutoff": 0.89,
+ "test_auc": 0.8807098747682328,
+ "test": {
+  "cut-off 50%": {
+   "Accuracy": 0.898,
+   "Balanced accuracy": 0.643,
+   "Rejected applicants found": 0.31,
+   "Admitted applicants found": 0.977,
+   "Correct when predicting rejection": 0.647
+  },
+  "cut-off 89%": {
+   "Accuracy": 0.775,
+   "Balanced accuracy": 0.797,
+   "Rejected applicants found": 0.826,
+   "Admitted applicants found": 0.768,
+   "Correct when predicting rejection": 0.325
+  }
+ }
+}
